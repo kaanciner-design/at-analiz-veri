@@ -202,7 +202,7 @@ def cmd_results(dates: list[date] | None, site: Path, full_scan: bool = False) -
 
 
 # ---------------------------------------------------------------- haftalık eğitim
-GATE = {"domestic": {"top1_min": 0.27, "logloss_max": 1.95}}  # Faz 2: %31,8 / 1,842 → pay bırakılmış "bozulmadı" kapısı
+GATE = {"domestic": {"top1_min": 0.27, "logloss_max": 1.95}, "foreign": None}  # yabancı kapı: yabancı backtest sonrası  # Faz 2: %31,8 / 1,842 → pay bırakılmış "bozulmadı" kapısı
 
 
 def cmd_train(force: bool = False) -> dict:
@@ -212,8 +212,8 @@ def cmd_train(force: bool = False) -> dict:
     from horse.model.train import runners_for_prediction, train_domestic
 
     t0 = time.monotonic()
-    _, X = build_all()
-    X = runners_for_prediction(X[X.dom])
+    _, Xall = build_all()
+    X = runners_for_prediction(Xall[Xall.dom])
     cut = X.date.max() - pd.Timedelta(days=56)
     tr, ho = X[X.date <= cut], _valid_races(X[X.date > cut])
     cand, _ = train_domestic(tr)
@@ -235,8 +235,32 @@ def cmd_train(force: bool = False) -> dict:
     ver = f"{date.today():%Y.%m.%d}-a1"
     save_domestic(model, {"version": ver, "trained_until": str(X.date.max().date()), "n_rows": len(X),
                           "train_info": {k: v for k, v in tinfo.items() if k != "k_losses"}, "holdout": info["holdout"]})
-    info.update(deployed=True, version=ver, sec=round(time.monotonic() - t0))
+    info.update(deployed=True, version=ver)
+    if C.THRESHOLDS.get("foreign") and GATE.get("foreign"):
+        info["foreign"] = _train_foreign(Xall)
+    info["sec"] = round(time.monotonic() - t0)
     return info
+
+
+def _train_foreign(Xall: pd.DataFrame) -> dict:
+    """Yabancı model: aynı kapı mantığı (son 8 hafta), geçerse kaydedilir; geçmezse eski model kalır."""
+    from horse.evaluate.backtest import _valid_races, metrics, predict_month
+    from horse.model.io import save_foreign
+    from horse.model.train import runners_for_prediction, train_foreign
+    X = runners_for_prediction(Xall[~Xall.dom])
+    cut = X.date.max() - pd.Timedelta(days=56)
+    cand, _ = train_foreign(X[X.date <= cut])
+    m = metrics(predict_month(cand, _valid_races(X[X.date > cut]), dom=False), "p_sim")
+    g = GATE["foreign"]
+    out = {"holdout": {k: float(v) for k, v in m.items()}, "gate": g,
+           "passed": bool(m["top-1 isabet"] >= g["top1_min"] and m["log loss"] <= g["logloss_max"])}
+    if out["passed"]:
+        model, tinfo = train_foreign(X)
+        ver = f"{date.today():%Y.%m.%d}-f1"
+        save_foreign(model, {"version": ver, "trained_until": str(X.date.max().date()), "train_info": tinfo,
+                             "holdout": out["holdout"]})
+        out.update(deployed=True, version=ver)
+    return out
 
 
 def main(argv: list[str] | None = None) -> int:
