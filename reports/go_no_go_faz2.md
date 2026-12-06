@@ -56,3 +56,20 @@ Test maliyeti ≈ 0,15 $.
 
 Yurt içi için **GO.** Model istikrarlı, kalibre ve SPEC'teki tüm kabul ölçütlerini karşılıyor.
 Karar Kaan'ın.
+
+## Ek (2026-12-06, Faz 3 düzeltmeleri sonrası yeniden backtest)
+
+Değişiklikler: jokey/antrenör oranlarında o gün geçerli koşusu olmayan satırların 0 yazılması hatası düzeltildi (~%1 satır);
+at kimliği program PDF'indeki baba/anneden (sonuç PDF'i uzun anne adlarını kesiyordu, %0,4 satır); ilk 3 olasılığı
+harmanlanmış p_win'den Plackett-Luce ile. Aynı dönem, aynı yöntem:
+
+| | Önce | Sonra |
+|---|---|---|
+| Top-1 | %31,78 | %31,86 |
+| Kazanan ilk 3'te | %66,68 | %66,66 |
+| Log loss | 1,8424 | 1,8431 |
+| p_top3 Brier | 0,1742 | 0,1721 |
+| Derece p10-p90 kapsama | %80,1 | %80,1 |
+| Netleşen (görülmemiş dönem) | 8,8/gün, %40,6 | 8,8/gün, %40,6 |
+
+Fark gürültü düzeyinde; eşikler (T_net 0,28) aynı kaldı. Eski rapor: `backtest_domestic_v1.md`.
