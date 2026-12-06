@@ -624,8 +624,12 @@ Hiçbir anahtar koda veya Repo B'ye yazılmaz.
 - **Kabul:** `reports/backtest_*.md` + §6.6'daki GO/NO-GO soruları cevaplanmış. LLM kıyası tabloda yer alıyor. LLM belirgin şekilde daha iyiyse tahmin motoru kararı yeniden açılır. **Kaan GO der.**
 
 ### Faz 3 — Günlük Pipeline + Yayın
-- [ ] Workflow'lar, Repo B, JSON sözleşmesi, şifreleme
-- [ ] Şablon yorum katmanı (§7) + yasak kelime testi
+- [x] Workflow'lar, Repo B, JSON sözleşmesi, şifreleme: `daily.py` (program/results/train), `.github/workflows/` (daily_program 08:30+12:00+16:00, daily_results 03:30, weekly_retrain Pzt 04:00, tests), Repo A `at-analiz-veri` (özel), Repo B `at-analiz-public` + Pages, AES-256-GCM (`publish/encrypt.py`), hata → "sistem-uyarisi" Issue
+- [x] Şablon yorum katmanı (§7) + yasak kelime testi: `publish/commentary.py`, `tests/test_commentary.py`
+- [x] Canlı = backtest eşitliği: programdan üretilen satırların özellikleri geçmişteki hâliyle birebir aynı (`tests/test_upcoming.py`). At kimliği program PDF'indeki baba/anneden (sonuç PDF'i uzun anne adlarını kesiyordu)
+- [x] İlk 3 / sıra dağılımı harmanlanmış p_win'den Plackett-Luce ile (Brier 0,1720 < 0,1742; sıralamalar tutarlı)
+- [ ] Yabancı model + yayın (yabancı backtest sonrası)
+- [ ] cron-job.org tetikleyicileri
 - [ ] 14 gün **sessiz çalışma**: Her gün tahmin yayınlanır, uygulama yokken başarı geçmişi birikmeye başlar.
 - **Kabul:** 14 gün boyunca kesintisiz yayın, run_log'da kritik hata yok, dakika kullanımı bütçe içinde.
 
