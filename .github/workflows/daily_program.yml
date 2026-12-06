@@ -1,6 +1,7 @@
 name: daily_program
 # Bu hesapta `schedule` güvenilir tetiklenmiyor (SPEC §8.2): asıl tetik cron-job.org → workflow_dispatch. Cron yedek.
 on:
+  workflow_call:
   workflow_dispatch:
     inputs:
       dates:
@@ -9,8 +10,8 @@ on:
         default: ""
   schedule:
     - cron: '30 5 * * *'
-    - cron: '0 9 * * *'
-    - cron: '0 13 * * *'
+    - cron: '30 9 * * *'
+    - cron: '30 13 * * *'
 
 concurrency:
   group: pipeline
@@ -33,7 +34,7 @@ jobs:
           deploy_key: ${{ secrets.DATA_REPO_DEPLOY_KEY }}
       - name: Tahmin + yayın
         run: |
-          D="${{ inputs.dates }}"
+          D="${{ inputs.dates || '' }}"
           # 08:30 çalışması bugün + yarın; 12:00 / 16:00 (koşmaz güncellemesi) yalnız bugün
           if [ -z "$D" ] && [ "$(TZ=Europe/Istanbul date +%H)" -ge 11 ]; then D="$(TZ=Europe/Istanbul date +%F)"; fi
           python -m horse.daily program ${D:+--dates "$D"} --site site

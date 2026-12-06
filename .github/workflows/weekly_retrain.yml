@@ -1,6 +1,7 @@
 name: weekly_retrain
 # Bu hesapta `schedule` güvenilir tetiklenmiyor (SPEC §8.2): asıl tetik cron-job.org → workflow_dispatch. Cron yedek.
 on:
+  workflow_call:
   workflow_dispatch:
   schedule:
     - cron: '0 1 * * 1'

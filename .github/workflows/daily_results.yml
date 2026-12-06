@@ -1,6 +1,7 @@
 name: daily_results
 # Bu hesapta `schedule` güvenilir tetiklenmiyor (SPEC §8.2): asıl tetik cron-job.org → workflow_dispatch. Cron yedek.
 on:
+  workflow_call:
   workflow_dispatch:
     inputs:
       dates:
@@ -35,7 +36,7 @@ jobs:
           deploy_key: ${{ secrets.DATA_REPO_DEPLOY_KEY }}
       - name: Sonuçlar + başarı geçmişi
         run: |
-          D="${{ inputs.dates }}"
+          D="${{ inputs.dates || '' }}"
           python -m horse.daily results ${D:+--dates "$D"} ${{ inputs.full_scan && '--full-scan' || '' }} --site site
       - name: Commit + push
         if: always()

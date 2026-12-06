@@ -1,0 +1,34 @@
+name: tick
+# Tek dış tetik: cron-job.org her gün 03:30, 08:30, 12:30, 16:30 (TR) bu iş akışını çalıştırır.
+# 03 → sonuçlar (+ pazartesi haftalık eğitim) · 08-17 → program/yayın (12 ve 16'da yalnız bugün, koşmaz güncellemesi)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      hour: ${{ steps.t.outputs.hour }}
+      dow: ${{ steps.t.outputs.dow }}
+    steps:
+      - id: t
+        run: |
+          echo "hour=$(TZ=Europe/Istanbul date +%-H)" >> "$GITHUB_OUTPUT"
+          echo "dow=$(TZ=Europe/Istanbul date +%u)" >> "$GITHUB_OUTPUT"
+  results:
+    needs: plan
+    if: needs.plan.outputs.hour >= 2 && needs.plan.outputs.hour <= 6
+    uses: ./.github/workflows/daily_results.yml
+    secrets: inherit
+  retrain:
+    needs: [plan, results]
+    if: needs.plan.outputs.dow == '1' && needs.plan.outputs.hour >= 2 && needs.plan.outputs.hour <= 6
+    uses: ./.github/workflows/weekly_retrain.yml
+    secrets: inherit
+  program:
+    needs: plan
+    if: needs.plan.outputs.hour >= 7 && needs.plan.outputs.hour <= 20
+    uses: ./.github/workflows/daily_program.yml
+    secrets: inherit
