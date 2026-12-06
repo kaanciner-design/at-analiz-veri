@@ -46,6 +46,8 @@ def _race_type(cond: str | None) -> str | None:
 def predict_upcoming(er: pd.DataFrame, eu: pd.DataFrame, dom_model=None, for_model=None, n_sim: int = 20000) -> list[dict]:
     """er/eu: store.upcoming_day_track çıktıları (DataFrame). Dönüş: koşu nesneleri listesi (SPEC §9.1)."""
     from horse.dataset.store import load_tables
+    if er.empty or eu.empty:
+        return []
     _, hist = load_tables()
     eu = _fix_ids(eu, hist)
     races, X = build_all(extra=(er, eu))
@@ -100,8 +102,12 @@ def predict_upcoming(er: pd.DataFrame, eu: pd.DataFrame, dom_model=None, for_mod
                 "netlesen": bool(th and fav >= th["T_net"]), "acik_kosu": bool(th and fav < th["T_acik"]),
             }
             if scope == "domestic" and g._m.notna().all():
+                # pist farkı (σ_v) bütün atlara ORTAK: bireysel kısım + tek ortak sapma
                 rng = np.random.default_rng(3)
-                lt = g._m.values[None, :] + g._s.values[None, :] * rng.standard_normal((4000, n))
+                sv = m.sigma_v * m.time_scale
+                si = np.sqrt(np.maximum(g._s.values ** 2 - sv ** 2, 1e-12))
+                lt = (g._m.values[None, :] + si[None, :] * rng.standard_normal((4000, n))
+                      + sv * rng.standard_normal((4000, 1)))
                 w = np.exp(lt.min(axis=1))
                 race["winner_time"] = dict(zip(("p10", "p50", "p90"), (round(float(v), 2) for v in np.percentile(w, [10, 50, 90]))))
             runners = []

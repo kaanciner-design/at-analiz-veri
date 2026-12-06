@@ -98,7 +98,8 @@ def build_day_track(args: tuple[str, str]) -> dict:
                 e = {}
             out["runners"].append({
                 "race_id": rid, "horse_no": x["horse_no"],
-                "horse_id": horse_id(x["horse_name"], x["sire"] or e.get("sire"), x["dam"] or e.get("dam")),
+                # kimlik: program PDF'indeki baba/anne (sonuç PDF'i uzun anne adlarını bazen kesiyor → aynı ata iki kimlik)
+                "horse_id": horse_id(x["horse_name"], e.get("sire") or x["sire"], e.get("dam") or x["dam"]),
                 "horse_name": x["horse_name"], "age": x["age"], "color": x["color"], "sex": x["sex"],
                 "weight_kg": x["weight_kg"] if x["weight_kg"] is not None else e.get("weight_kg"),
                 "jockey": person_key(x["jockey"] or e.get("jockey")), "trainer": person_key(x["trainer"] or e.get("trainer")),

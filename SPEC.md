@@ -338,7 +338,7 @@ Karar (Kaan, 2026-12-06): günlük akışta yapay zekâ kullanılmaz. Analiz zat
 |---|---|---|
 | `daily_program.yml` | 08:30 | Bugünün ve yarının program + deklare PDF'lerini bulur, ayrıştırır, Model A tahminlerini üretir, şablon yorumları yazar, Repo B'ye yayınlar |
 | `odds_snapshot.yml` | Faz 0'a bağlı | Koşu öncesi oranları kaydeder, Model B tahminlerini günceller. Kaynak yoksa devre dışı |
-| `scratch_update.yml` | 12:00 ve 16:00 | Deklare/koşmaz değişikliklerini kontrol eder. Koşmaz atı çıkarıp olasılıkları yeniden normalize eder. **Yayınlanmış tahmin silinmez, sürüm notu düşülür** |
+| (`daily_program.yml`, ek tetikler) | 12:00 ve 16:00 | Yalnız bugünün programını yeniden indirir. Koşmaz kümesi değişen koşu yeniden hesaplanır, **sürüm notu düşülür**. Başlama saati geçmiş koşunun tahmini asla değişmez; o ana kadar yayınlanmamış koşu sonradan eklenmez (`daily.merge_predictions`, `tests/test_publish.py`) |
 | `daily_results.yml` | 03:30 (ertesi gün; yabancı sonuç PDF'leri ~02:50'de oluşuyor) | Sonuç + özet sonuç PDF'lerini indirir, veri setine ekler, tahminleri değerlendirir, başarı geçmişini günceller, Repo B'ye yayınlar |
 | `weekly_retrain.yml` | Pazartesi 04:00 | Modeli yeniden eğitir. Yeni model, eskisinden kötü değilse (son 8 hafta log loss) devreye alınır, değilse eski model kalır |
 | `key_rotation.yml` | Ayın 1'i | Premium şifreleme anahtarını döndürür (uygulama tarafı da güncellenmeli, bkz. §9.4) |
@@ -555,19 +555,19 @@ pipeline/   (git: at-analiz-veri)
 │   ├── evaluate/
 │   │   ├── backtest.py
 │   │   └── track_record.py
-│   ├── ai/
-│   │   └── commentary.py        # şablon cümleler (faktör → Türkçe), yasak kelime testi
+│   ├── daily.py                 # günlük komutlar: program / results / train (Actions bunları çağırır)
 │   └── publish/
+│       ├── commentary.py        # şablon cümleler (faktör → Türkçe), yasak kelime testi
 │       ├── build_json.py
 │       ├── encrypt.py
-│       └── push.py              # Repo B'ye commit
+│       └── (push: scripts/commit_push.sh, workflow içinde)
 ├── scripts/
 │   ├── backfill.py              # Mac'te bir kez: 2021→bugün indir + ayrıştır
 │   └── discover_tracks.py       # hipodrom adlarını ve rapor kalıplarını keşfet
 ├── tests/
 │   ├── fixtures/                # yıllara göre örnek PDF'ler + beklenen JSON'lar
 │   └── test_*.py
-├── data/                        # parquet (git'te). Ham PDF'ler .gitignore'da
+├── data/                        # taban parquet (sabit) + days/{tarih}_*.parquet (günlük ekler) + predictions/ + results/ (git'te). Ham PDF'ler .gitignore'da
 ├── models/                      # model dosyaları + metadata
 ├── reports/                     # backtest raporları, run_log.jsonl
 └── .github/workflows/           # §8.1'deki workflow'lar
@@ -586,7 +586,6 @@ Standart Flutter yapısı. `lib/data/` (API + şifre çözme), `lib/features/{to
 | Ad | Repo | Açıklama |
 |---|---|---|
 | `OPENROUTER_API_KEY` | yalnızca yerel `.env` | Faz 2 LLM kıyası (Actions'a konmaz) |
-| `AI_MODEL`, `AI_DAILY_BUDGET_USD` | A (variable) | |
 | `PREMIUM_KEYS` | A | key_id → base64 anahtar (JSON) |
 | `DATA_REPO_DEPLOY_KEY` | A | Repo B'ye yazma yetkili deploy key |
 | `TJK_USER_AGENT_CONTACT` | A (variable) | User-Agent'taki iletişim e-postası |

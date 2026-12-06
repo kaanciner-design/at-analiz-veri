@@ -220,7 +220,7 @@ def cmd_train(force: bool = False) -> dict:
     P = predict_month(cand, ho, dom=True)
     m = metrics(P, "p_sim")
     gate = GATE["domestic"]
-    passed = m["top1 isabet"] >= gate["top1_min"] and m["log loss"] <= gate["logloss_max"]
+    passed = m["top-1 isabet"] >= gate["top1_min"] and m["log loss"] <= gate["logloss_max"]
     info = {"cmd": "train", "holdout_from": str(cut.date() + timedelta(days=1)), "holdout": {k: float(v) for k, v in m.items()},
             "gate": gate, "passed": bool(passed)}
     old = load_domestic()

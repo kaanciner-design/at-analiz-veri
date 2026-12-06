@@ -54,6 +54,11 @@ def load(data_dir: Path = DATA, extra: tuple[pd.DataFrame, pd.DataFrame] | None 
         er, eu = extra
         races = pd.concat([races[~races.race_id.isin(er.race_id)], er], ignore_index=True)
         run = pd.concat([run[~run.race_id.isin(er.race_id)], eu], ignore_index=True)
+    for c in ("race_no", "distance_m", "prize_1", "record_time_s", "field_size"):
+        races[c] = pd.to_numeric(races[c], errors="coerce")
+    for c in ("horse_no", "age", "weight_kg", "draw", "hp", "kgs", "s20", "finish_pos", "finish_time_s", "sp_odds"):
+        run[c] = pd.to_numeric(run[c], errors="coerce")
+    run["scratched"] = run["scratched"].fillna(False).astype(bool)
     if "parse_ok" in races:  # sayfa geçişinde karışmış koşular (bkz. dataset/store.py) dışarıda
         races = races[races.parse_ok.fillna(True).astype(bool)]
         run = run[run.race_id.isin(races.race_id)]
