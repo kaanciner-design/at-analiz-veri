@@ -1,6 +1,6 @@
 {
 "date": "2026-12-06",
-"updated_at": "2026-12-06T21:04:23+03:00",
+"updated_at": "2026-12-06T21:43:49+03:00",
 "races": [
 {
 "race_id": "2026-12-06_ADANA_1",
@@ -9140,6 +9140,10499 @@
 "9": 0.0345,
 "12": 0.0188,
 "10": 0.0081
+}
+},
+{
+"race_id": "2026-12-06_BELMONTPARKABD_5",
+"date": "2026-12-06",
+"track": "BelmontParkABD",
+"track_key": "BELMONTPARKABD",
+"country": "ABD",
+"race_no": 5,
+"post_time": "22:08",
+"breed": "İngiliz",
+"race_type": "Maiden",
+"conditions": "Maiden, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "OLD TIME ROCKNROLL (USA)",
+"horse_id": "8915c986a72b",
+"jockey": "J.LEZCANO",
+"trainer": "L..RICE",
+"weight_kg": 56.0,
+"last6": "6-3332",
+"hp": 82,
+"draw": 3,
+"age": 3,
+"p_win": 0.2588,
+"p_top3": 0.6801,
+"rank": 1,
+"expected_pos": 2.82,
+"pos_dist": [
+0.257,
+0.231,
+0.192,
+0.147,
+0.106,
+0.058,
+0.009
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "DREAM MACHINE (USA)",
+"horse_id": "026c036eaaa8",
+"jockey": "F.PRAT",
+"trainer": "C.C.BROWN",
+"weight_kg": 56.0,
+"last6": "5-35",
+"hp": 57,
+"draw": 1,
+"age": 3,
+"p_win": 0.2111,
+"p_top3": 0.5979,
+"rank": 2,
+"expected_pos": 3.13,
+"pos_dist": [
+0.213,
+0.2,
+0.185,
+0.167,
+0.134,
+0.088,
+0.014
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 5,
+"horse_name": "NEWSPAPER BOY (USA)",
+"horse_id": "e349e944058a",
+"jockey": "M.FRANCO",
+"trainer": "A.W.DUTROW",
+"weight_kg": 56.0,
+"last6": null,
+"hp": 0,
+"draw": 5,
+"age": 3,
+"p_win": 0.1585,
+"p_top3": 0.4918,
+"rank": 3,
+"expected_pos": 3.56,
+"pos_dist": [
+0.159,
+0.167,
+0.166,
+0.172,
+0.169,
+0.136,
+0.031
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 2,
+"horse_name": "UTILIZE (USA)",
+"horse_id": "649c690ca526",
+"jockey": "J.R.VELAZQUEZ",
+"trainer": "T.A.PLETCHER",
+"weight_kg": 56.0,
+"last6": null,
+"hp": 0,
+"draw": 2,
+"age": 3,
+"p_win": 0.1485,
+"p_top3": 0.4642,
+"rank": 4,
+"expected_pos": 3.66,
+"pos_dist": [
+0.15,
+0.153,
+0.161,
+0.176,
+0.173,
+0.154,
+0.033
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 7,
+"horse_name": "DR. SINATRA (USA)",
+"horse_id": "7b3f6298fa79",
+"jockey": "D.DAVIS",
+"trainer": "J.P.T.II",
+"weight_kg": 56.0,
+"last6": "3-266",
+"hp": 78,
+"draw": 7,
+"age": 3,
+"p_win": 0.1089,
+"p_top3": 0.3734,
+"rank": 5,
+"expected_pos": 4.1,
+"pos_dist": [
+0.106,
+0.123,
+0.144,
+0.159,
+0.186,
+0.218,
+0.063
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 6,
+"horse_name": "OCEAN SOUND (USA)",
+"horse_id": "a695a1d0f007",
+"jockey": "E.J.ZAYAS",
+"trainer": "M.F.MEYERS",
+"weight_kg": 56.0,
+"last6": "022",
+"hp": 61,
+"draw": 6,
+"age": 3,
+"p_win": 0.0994,
+"p_top3": 0.338,
+"rank": 6,
+"expected_pos": 4.28,
+"pos_dist": [
+0.099,
+0.111,
+0.128,
+0.147,
+0.183,
+0.255,
+0.076
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "ENTICED MASTER (USA)",
+"horse_id": "efc3b9740c29",
+"jockey": "F.V.PINO",
+"trainer": "E.E.JONES",
+"weight_kg": 56.0,
+"last6": "9356",
+"hp": 50,
+"draw": 4,
+"age": 3,
+"p_win": 0.015,
+"p_top3": 0.0546,
+"rank": 7,
+"expected_pos": 6.45,
+"pos_dist": [
+0.015,
+0.016,
+0.024,
+0.032,
+0.048,
+0.092,
+0.773
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "SIR DUKE (USA)",
+"horse_id": "1c23ef09e0c3",
+"jockey": "S.MARIN",
+"scratched": true
+}
+],
+"summary": "Modelin favorisi 3 numaralı OLD TIME ROCKNROLL (USA) (kazanma olasılığı %26). 1 numaralı DREAM MACHINE (USA) (%21) favoriye yakın. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.2588,
+"1": 0.2111,
+"5": 0.1585,
+"2": 0.1485,
+"7": 0.1089,
+"6": 0.0994,
+"4": 0.015
+}
+},
+{
+"race_id": "2026-12-06_BELMONTPARKABD_6",
+"date": "2026-12-06",
+"track": "BelmontParkABD",
+"track_key": "BELMONTPARKABD",
+"country": "ABD",
+"race_no": 6,
+"post_time": "22:38",
+"breed": "İngiliz",
+"race_type": "SATIŞ KOŞUSU Şartlı",
+"conditions": "SATIŞ KOŞUSU Şartlı, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Kum",
+"field_size": 9,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "GLEN AIRY (USA)",
+"horse_id": "d4c6d9f0eb45",
+"jockey": "M.FRANCO",
+"trainer": "L..RICE",
+"weight_kg": 57.0,
+"last6": "325124",
+"hp": 92,
+"draw": 1,
+"age": 6,
+"p_win": 0.2976,
+"p_top3": 0.7165,
+"rank": 1,
+"expected_pos": 2.71,
+"pos_dist": [
+0.299,
+0.236,
+0.181,
+0.13,
+0.082,
+0.046,
+0.019,
+0.006,
+0.001
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde."
+},
+{
+"horse_no": 5,
+"horse_name": "NOBLE HERITAGE (USA)",
+"horse_id": "9584a821ebaa",
+"jockey": "K.DAVIS",
+"trainer": "J..DELGADO",
+"weight_kg": 56.0,
+"last6": "111346",
+"hp": 81,
+"draw": 5,
+"age": 3,
+"p_win": 0.189,
+"p_top3": 0.5546,
+"rank": 2,
+"expected_pos": 3.45,
+"pos_dist": [
+0.185,
+0.192,
+0.178,
+0.153,
+0.125,
+0.089,
+0.052,
+0.022,
+0.005
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 4,
+"horse_name": "GO IRISH (USA)",
+"horse_id": "8f516a39b856",
+"jockey": "J.CASTELLANO",
+"trainer": "M..KANTARMACI",
+"weight_kg": 57.0,
+"last6": "972861",
+"hp": 69,
+"draw": 4,
+"age": 5,
+"p_win": 0.1492,
+"p_top3": 0.4683,
+"rank": 3,
+"expected_pos": 3.87,
+"pos_dist": [
+0.152,
+0.151,
+0.166,
+0.159,
+0.138,
+0.109,
+0.078,
+0.037,
+0.011
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek. Handikap puanı ve son puanları alanın belirgin şekilde altında."
+},
+{
+"horse_no": 2,
+"horse_name": "INTERLOCK EMPIRE (USA)",
+"horse_id": "2960cd517829",
+"jockey": "D.DAVIS",
+"trainer": "E.IBRAHIM",
+"weight_kg": 57.0,
+"last6": "535464",
+"hp": 86,
+"draw": 2,
+"age": 6,
+"p_win": 0.0959,
+"p_top3": 0.3206,
+"rank": 4,
+"expected_pos": 4.76,
+"pos_dist": [
+0.094,
+0.104,
+0.122,
+0.128,
+0.146,
+0.147,
+0.135,
+0.09,
+0.033
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde. Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 3,
+"horse_name": "ICE TIME (USA)",
+"horse_id": "a03ba1471a97",
+"jockey": "P.PENA",
+"trainer": "N.C.FOLLETT",
+"weight_kg": 55.0,
+"last6": "161432",
+"hp": 74,
+"draw": 3,
+"age": 6,
+"p_win": 0.0923,
+"p_top3": 0.3116,
+"rank": 5,
+"expected_pos": 4.79,
+"pos_dist": [
+0.091,
+0.107,
+0.113,
+0.131,
+0.146,
+0.148,
+0.134,
+0.095,
+0.034
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "JACKSON HEIGHTS (USA)",
+"horse_id": "7035667e313a",
+"jockey": "S.MARIN",
+"trainer": "I.KANTARMACI",
+"weight_kg": 57.0,
+"last6": "474516",
+"hp": 80,
+"draw": 7,
+"age": 6,
+"p_win": 0.0725,
+"p_top3": 0.2585,
+"rank": 6,
+"expected_pos": 5.22,
+"pos_dist": [
+0.075,
+0.088,
+0.096,
+0.115,
+0.131,
+0.149,
+0.158,
+0.126,
+0.062
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 8,
+"horse_name": "TONY O (USA)",
+"horse_id": "4f5f9d1b8cf3",
+"jockey": "C.ELLIOTT",
+"trainer": "K.GUTTERSON",
+"weight_kg": 57.0,
+"last6": "541313",
+"hp": 73,
+"draw": 8,
+"age": 6,
+"p_win": 0.0516,
+"p_top3": 0.1828,
+"rank": 7,
+"expected_pos": 5.93,
+"pos_dist": [
+0.051,
+0.061,
+0.071,
+0.089,
+0.103,
+0.138,
+0.175,
+0.192,
+0.121
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Sınıf değişimi atın aleyhine."
+},
+{
+"horse_no": 6,
+"horse_name": "MATURATION (USA)",
+"horse_id": "baab6a1b3e0a",
+"jockey": "R.SILVERA",
+"trainer": "E.E.JONES",
+"weight_kg": 56.0,
+"last6": "212334",
+"hp": 66,
+"draw": 6,
+"age": 3,
+"p_win": 0.0314,
+"p_top3": 0.1134,
+"rank": 8,
+"expected_pos": 6.81,
+"pos_dist": [
+0.032,
+0.037,
+0.045,
+0.055,
+0.075,
+0.103,
+0.144,
+0.243,
+0.268
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları biraz güçlü. Handikap puanı ve son puanları alanın çok belirgin şekilde altında."
+},
+{
+"horse_no": 9,
+"horse_name": "PETROLO (USA)",
+"horse_id": "2fbe5780b965",
+"jockey": "L.R.R.J.",
+"trainer": "A.DEVAUX",
+"weight_kg": 56.0,
+"last6": "7-31-338",
+"hp": 70,
+"draw": 9,
+"age": 6,
+"p_win": 0.0205,
+"p_top3": 0.0736,
+"rank": 9,
+"expected_pos": 7.47,
+"pos_dist": [
+0.021,
+0.023,
+0.029,
+0.04,
+0.054,
+0.072,
+0.104,
+0.19,
+0.467
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük."
+}
+],
+"summary": "Model 1 numaralı GLEN AIRY (USA) atını öne çıkarıyor (kazanma olasılığı %30).",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2976,
+"5": 0.189,
+"4": 0.1492,
+"2": 0.0959,
+"3": 0.0923,
+"7": 0.0725,
+"8": 0.0516,
+"6": 0.0314,
+"9": 0.0205
+}
+},
+{
+"race_id": "2026-12-06_BELMONTPARKABD_7",
+"date": "2026-12-06",
+"track": "BelmontParkABD",
+"track_key": "BELMONTPARKABD",
+"country": "ABD",
+"race_no": 7,
+"post_time": "23:09",
+"breed": "İngiliz",
+"race_type": "Stakes/Dişi",
+"conditions": "Stakes/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 2,
+"horse_name": "MUHIMMA (USA)",
+"horse_id": "9de4607a7069",
+"jockey": "M.FRANCO",
+"trainer": "B.H.COX",
+"weight_kg": 56.0,
+"last6": "111-33",
+"hp": 94,
+"draw": 2,
+"age": 4,
+"p_win": 0.2773,
+"p_top3": 0.7161,
+"rank": 1,
+"expected_pos": 2.67,
+"pos_dist": [
+0.275,
+0.244,
+0.197,
+0.149,
+0.096,
+0.039
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "VALTELLINA (USA)",
+"horse_id": "b9fa0c0f5c8f",
+"jockey": "D.DAVIS",
+"trainer": "R..HANDAL",
+"weight_kg": 56.0,
+"last6": "5-25111",
+"hp": 93,
+"draw": 4,
+"age": 4,
+"p_win": 0.2394,
+"p_top3": 0.6651,
+"rank": 2,
+"expected_pos": 2.85,
+"pos_dist": [
+0.245,
+0.221,
+0.199,
+0.166,
+0.115,
+0.054
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline uyuyor.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 6,
+"horse_name": "DONOR ADVISED (USA)",
+"horse_id": "a2f3c5d20c3a",
+"jockey": "F.PRAT",
+"trainer": "C.C.BROWN",
+"weight_kg": 56.0,
+"last6": "153-122",
+"hp": 89,
+"draw": 6,
+"age": 4,
+"p_win": 0.1553,
+"p_top3": 0.499,
+"rank": 3,
+"expected_pos": 3.48,
+"pos_dist": [
+0.151,
+0.168,
+0.18,
+0.185,
+0.181,
+0.135
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın belirgin şekilde altında."
+},
+{
+"horse_no": 1,
+"horse_name": "SCALABLE (USA)",
+"horse_id": "fc8f2bbf0220",
+"jockey": "J.R.VELAZQUEZ",
+"trainer": "T.A.PLETCHER",
+"weight_kg": 56.0,
+"last6": "104421",
+"hp": 90,
+"draw": 1,
+"age": 5,
+"p_win": 0.135,
+"p_top3": 0.4537,
+"rank": 4,
+"expected_pos": 3.66,
+"pos_dist": [
+0.137,
+0.147,
+0.169,
+0.183,
+0.194,
+0.169
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek. Handikap puanı ve son puanları alanın biraz altında."
+},
+{
+"horse_no": 5,
+"horse_name": "ICONA MAMA (USA)",
+"horse_id": "f42a212f6199",
+"jockey": "S.MARIN",
+"trainer": "F.W.STITES",
+"weight_kg": 56.0,
+"last6": "332132",
+"hp": 92,
+"draw": 5,
+"age": 4,
+"p_win": 0.1177,
+"p_top3": 0.3966,
+"rank": 5,
+"expected_pos": 3.88,
+"pos_dist": [
+0.117,
+0.131,
+0.149,
+0.176,
+0.214,
+0.213
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "BERNIETAKESCHARGE (USA)",
+"horse_id": "79d137824731",
+"jockey": "K.CARMOUCHE",
+"trainer": "D.L.SCHETTINO",
+"weight_kg": 56.0,
+"last6": "1-25162",
+"hp": 87,
+"draw": 3,
+"age": 5,
+"p_win": 0.0753,
+"p_top3": 0.2696,
+"rank": 6,
+"expected_pos": 4.47,
+"pos_dist": [
+0.075,
+0.089,
+0.105,
+0.141,
+0.201,
+0.389
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında."
+}
+],
+"summary": "Model 2 numaralı MUHIMMA (USA) atını öne çıkarıyor (kazanma olasılığı %28). 4 numaralı VALTELLINA (USA) (%24) favoriye yakın. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"2": 0.2773,
+"4": 0.2394,
+"6": 0.1553,
+"1": 0.135,
+"5": 0.1177,
+"3": 0.0753
+}
+},
+{
+"race_id": "2026-12-06_BELMONTPARKABD_8",
+"date": "2026-12-06",
+"track": "BelmontParkABD",
+"track_key": "BELMONTPARKABD",
+"country": "ABD",
+"race_no": 8,
+"post_time": "23:40",
+"breed": "İngiliz",
+"race_type": "Comely Stakes Açık/Dişi /3",
+"conditions": "Comely Stakes Açık/Dişi /3, 3 Yaşlı İngilizler, kg",
+"distance_m": 1800,
+"surface": "Kum",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "TAP TO OPEN (USA)",
+"horse_id": "c791c0efe962",
+"jockey": "M.FRANCO",
+"trainer": "B.H.COX",
+"weight_kg": 56.0,
+"last6": "211141",
+"hp": 86,
+"draw": 1,
+"age": 3,
+"p_win": 0.3381,
+"p_top3": 0.7819,
+"rank": 1,
+"expected_pos": 2.42,
+"pos_dist": [
+0.336,
+0.26,
+0.186,
+0.119,
+0.067,
+0.028,
+0.005
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi."
+},
+{
+"horse_no": 4,
+"horse_name": "ATROPA (USA)",
+"horse_id": "0bdb4b4ac06a",
+"jockey": "F.PRAT",
+"trainer": "C..DEVAUX",
+"weight_kg": 54.5,
+"last6": "612-31",
+"hp": 79,
+"draw": 4,
+"age": 3,
+"p_win": 0.1864,
+"p_top3": 0.5764,
+"rank": 2,
+"expected_pos": 3.24,
+"pos_dist": [
+0.19,
+0.199,
+0.188,
+0.174,
+0.133,
+0.086,
+0.03
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın biraz altında."
+},
+{
+"horse_no": 6,
+"horse_name": "KAYLA'S KOMET (USA)",
+"horse_id": "95f2e17b010a",
+"jockey": "J.CASTELLANO",
+"trainer": "B.N.LEVINE",
+"weight_kg": 54.5,
+"last6": "913411",
+"hp": 80,
+"draw": 6,
+"age": 3,
+"p_win": 0.1482,
+"p_top3": 0.4849,
+"rank": 3,
+"expected_pos": 3.62,
+"pos_dist": [
+0.148,
+0.162,
+0.175,
+0.175,
+0.164,
+0.126,
+0.05
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Daha kolay koşulardan geliyor; sınıf yükseliyor."
+},
+{
+"horse_no": 3,
+"horse_name": "JUST SINGING (USA)",
+"horse_id": "69341f78254c",
+"jockey": "K.CARMOUCHE",
+"trainer": "J.K.SWEEZEY",
+"weight_kg": 54.5,
+"last6": "413-361",
+"hp": 80,
+"draw": 3,
+"age": 3,
+"p_win": 0.1174,
+"p_top3": 0.4024,
+"rank": 4,
+"expected_pos": 4.0,
+"pos_dist": [
+0.115,
+0.134,
+0.154,
+0.171,
+0.177,
+0.164,
+0.085
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "RUN WILD (USA)",
+"horse_id": "a71ec7af9287",
+"jockey": "S.MARIN",
+"trainer": "M.CLEMENT",
+"weight_kg": 54.5,
+"last6": "43115",
+"hp": 80,
+"draw": 2,
+"age": 3,
+"p_win": 0.0937,
+"p_top3": 0.3336,
+"rank": 5,
+"expected_pos": 4.35,
+"pos_dist": [
+0.094,
+0.11,
+0.129,
+0.149,
+0.18,
+0.209,
+0.129
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Sınıf değişimi atın lehine. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 5,
+"horse_name": "MS SOPHISTICATION (USA)",
+"horse_id": "942b740bd723",
+"jockey": "J.LEZCANO",
+"trainer": "J..D.J.",
+"weight_kg": 54.5,
+"last6": "221125",
+"hp": 82,
+"draw": 5,
+"age": 3,
+"p_win": 0.0847,
+"p_top3": 0.3013,
+"rank": 6,
+"expected_pos": 4.51,
+"pos_dist": [
+0.085,
+0.099,
+0.117,
+0.143,
+0.18,
+0.223,
+0.153
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 7,
+"horse_name": "IVY GIRL (USA)",
+"horse_id": "86526eaf79ac",
+"jockey": "D.DAVIS",
+"trainer": "A.J.GREEN",
+"weight_kg": 55.5,
+"last6": "118365",
+"hp": 65,
+"draw": 7,
+"age": 3,
+"p_win": 0.0314,
+"p_top3": 0.1195,
+"rank": 7,
+"expected_pos": 5.85,
+"pos_dist": [
+0.032,
+0.037,
+0.051,
+0.069,
+0.1,
+0.164,
+0.548
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Sınıf değişimi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+}
+],
+"summary": "Modelin favorisi 1 numaralı TAP TO OPEN (USA) (kazanma olasılığı %34). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.3381,
+"4": 0.1864,
+"6": 0.1482,
+"3": 0.1174,
+"2": 0.0937,
+"5": 0.0847,
+"7": 0.0314
+}
+},
+{
+"race_id": "2026-12-06_FAIRGROUNDSABD_2",
+"date": "2026-12-06",
+"track": "FairGroundsABD",
+"track_key": "FAIRGROUNDSABD",
+"country": "ABD",
+"race_no": 2,
+"post_time": "22:15",
+"breed": "İngiliz",
+"race_type": "MAIDEN SATIŞ KOŞUSU Maiden",
+"conditions": "MAIDEN SATIŞ KOŞUSU Maiden, 2 Yaşlı İngilizler, kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 2,
+"horse_name": "GURU (USA)",
+"horse_id": "da2af3de80a1",
+"jockey": "J.JOURNET",
+"trainer": "W.J.Z.J.",
+"weight_kg": 54.5,
+"last6": "6",
+"hp": 45,
+"draw": 2,
+"age": 2,
+"p_win": 0.2648,
+"p_top3": 0.6961,
+"rank": 1,
+"expected_pos": 2.73,
+"pos_dist": [
+0.262,
+0.237,
+0.198,
+0.157,
+0.103,
+0.044
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "ATTA BOY PETER ROY (USA)",
+"horse_id": "dcb74dabb90e",
+"jockey": "D.H.MAGNON",
+"trainer": "J.O.DUHON",
+"weight_kg": 54.5,
+"last6": "94",
+"hp": 23,
+"draw": 6,
+"age": 2,
+"p_win": 0.2059,
+"p_top3": 0.601,
+"rank": 2,
+"expected_pos": 3.09,
+"pos_dist": [
+0.205,
+0.197,
+0.199,
+0.174,
+0.149,
+0.077
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "STRIKE IT (USA)",
+"horse_id": "261a1444b510",
+"jockey": "C.J.HERNANDEZ",
+"trainer": "J.M.FOSTER",
+"weight_kg": 54.5,
+"last6": "4",
+"hp": 31,
+"draw": 3,
+"age": 2,
+"p_win": 0.1938,
+"p_top3": 0.5792,
+"rank": 3,
+"expected_pos": 3.16,
+"pos_dist": [
+0.197,
+0.191,
+0.191,
+0.185,
+0.149,
+0.087
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 7,
+"horse_name": "SENTRY GENTRY (USA)",
+"horse_id": "9197baa0d8db",
+"jockey": "N.A.J.",
+"trainer": "A.M.WEST",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 7,
+"age": 2,
+"p_win": 0.162,
+"p_top3": 0.5074,
+"rank": 4,
+"expected_pos": 3.43,
+"pos_dist": [
+0.16,
+0.171,
+0.177,
+0.191,
+0.177,
+0.124
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "FAST TORRENT (USA)",
+"horse_id": "362fc5a0171c",
+"jockey": "E.NIEVES",
+"trainer": "J.M.FOSTER",
+"weight_kg": 54.5,
+"last6": "40",
+"hp": 30,
+"draw": 4,
+"age": 2,
+"p_win": 0.1041,
+"p_top3": 0.3639,
+"rank": 5,
+"expected_pos": 4.02,
+"pos_dist": [
+0.107,
+0.121,
+0.136,
+0.163,
+0.227,
+0.247
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "OOPS I FORGOT (USA)",
+"horse_id": "ba72a609c11f",
+"jockey": "B.WHITACRE",
+"trainer": "K.L.HARGRAVE",
+"weight_kg": 54.5,
+"last6": "6",
+"hp": 0,
+"draw": 1,
+"age": 2,
+"p_win": 0.0694,
+"p_top3": 0.2523,
+"rank": 6,
+"expected_pos": 4.56,
+"pos_dist": [
+0.07,
+0.083,
+0.099,
+0.13,
+0.196,
+0.421
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "GOLDEN MOJO (USA)",
+"horse_id": "b717e5d8e94c",
+"jockey": "J.GRAHAM",
+"scratched": true
+}
+],
+"summary": "Model 2 numaralı GURU (USA) atını öne çıkarıyor (kazanma olasılığı %26). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"2": 0.2648,
+"6": 0.2059,
+"3": 0.1938,
+"7": 0.162,
+"4": 0.1041,
+"1": 0.0694
+}
+},
+{
+"race_id": "2026-12-06_FAIRGROUNDSABD_3",
+"date": "2026-12-06",
+"track": "FairGroundsABD",
+"track_key": "FAIRGROUNDSABD",
+"country": "ABD",
+"race_no": 3,
+"post_time": "22:45",
+"breed": "İngiliz",
+"race_type": "Maiden/Dişi",
+"conditions": "Maiden/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1100,
+"surface": "Çim",
+"field_size": 10,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": true,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "RUMOR MILL (USA)",
+"horse_id": "e5db394c6847",
+"jockey": "D.SHEEHY",
+"trainer": "W.B.CALHOUN",
+"weight_kg": 55.5,
+"last6": "4",
+"hp": 83,
+"draw": 3,
+"age": 3,
+"p_win": 0.1836,
+"p_top3": 0.5071,
+"rank": 1,
+"expected_pos": 3.85,
+"pos_dist": [
+0.183,
+0.172,
+0.152,
+0.135,
+0.111,
+0.092,
+0.071,
+0.049,
+0.026,
+0.01
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 9,
+"horse_name": "LAKOTA LADY (USA)",
+"horse_id": "0dea61841450",
+"jockey": "B.J.H.J.",
+"trainer": "N.J.HOWARD",
+"weight_kg": 55.5,
+"last6": "525423",
+"hp": 71,
+"draw": 9,
+"age": 3,
+"p_win": 0.1522,
+"p_top3": 0.4388,
+"rank": 2,
+"expected_pos": 4.27,
+"pos_dist": [
+0.153,
+0.148,
+0.138,
+0.128,
+0.117,
+0.105,
+0.088,
+0.063,
+0.042,
+0.019
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "MY SHERRONA (USA)",
+"horse_id": "acb993a07c24",
+"jockey": "J.L.ORTIZ",
+"trainer": "G.T.FORSTER",
+"weight_kg": 56.0,
+"last6": "52364-5",
+"hp": 71,
+"draw": 4,
+"age": 4,
+"p_win": 0.1518,
+"p_top3": 0.4353,
+"rank": 3,
+"expected_pos": 4.3,
+"pos_dist": [
+0.147,
+0.147,
+0.141,
+0.126,
+0.12,
+0.104,
+0.087,
+0.068,
+0.042,
+0.019
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 5,
+"horse_name": "CHARGING OVATIME (USA)",
+"horse_id": "be9d8575b4ff",
+"jockey": "K.J.COA",
+"trainer": "S.WILSON",
+"weight_kg": 55.5,
+"last6": "3-08357",
+"hp": 62,
+"draw": 5,
+"age": 3,
+"p_win": 0.1057,
+"p_top3": 0.3186,
+"rank": 4,
+"expected_pos": 5.15,
+"pos_dist": [
+0.106,
+0.106,
+0.107,
+0.111,
+0.113,
+0.113,
+0.113,
+0.101,
+0.079,
+0.051
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 1,
+"horse_name": "HEITZGIRL (USA)",
+"horse_id": "26439537f795",
+"jockey": "E.MORALES",
+"trainer": "G.D.FOLEY",
+"weight_kg": 55.5,
+"last6": "844256",
+"hp": 74,
+"draw": 1,
+"age": 3,
+"p_win": 0.105,
+"p_top3": 0.3227,
+"rank": 5,
+"expected_pos": 5.12,
+"pos_dist": [
+0.108,
+0.106,
+0.108,
+0.112,
+0.116,
+0.113,
+0.105,
+0.099,
+0.083,
+0.05
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "draw",
+"label": "Start kutusu bu mesafe için elverişli.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 7,
+"horse_name": "BOOST ME BABY (IRE)",
+"horse_id": "a36cf177dd28",
+"jockey": "A.CONCEPCION",
+"trainer": "C..DEVAUX",
+"weight_kg": 55.5,
+"last6": "7",
+"hp": 64,
+"draw": 7,
+"age": 3,
+"p_win": 0.0774,
+"p_top3": 0.2424,
+"rank": 6,
+"expected_pos": 5.88,
+"pos_dist": [
+0.079,
+0.08,
+0.084,
+0.091,
+0.101,
+0.107,
+0.118,
+0.119,
+0.12,
+0.101
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 6,
+"horse_name": "RECKLESS RIDE (USA)",
+"horse_id": "c734ebe3a22c",
+"jockey": "I.CASTILLO",
+"trainer": "P.R.-.TORRES",
+"weight_kg": 56.0,
+"last6": "4-66553",
+"hp": 62,
+"draw": 6,
+"age": 4,
+"p_win": 0.0679,
+"p_top3": 0.2171,
+"rank": 7,
+"expected_pos": 6.15,
+"pos_dist": [
+0.065,
+0.074,
+0.078,
+0.089,
+0.092,
+0.102,
+0.109,
+0.127,
+0.135,
+0.128
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Daha kolay koşulardan geliyor; sınıf yükseliyor."
+},
+{
+"horse_no": 2,
+"horse_name": "STELLAR KNICKIE (USA)",
+"horse_id": "c19e3c1b7c06",
+"jockey": "J.TALAMO",
+"trainer": "K.M.WILLIAMS",
+"weight_kg": 55.5,
+"last6": "503642",
+"hp": 63,
+"draw": 2,
+"age": 3,
+"p_win": 0.0565,
+"p_top3": 0.1877,
+"rank": 8,
+"expected_pos": 6.58,
+"pos_dist": [
+0.057,
+0.062,
+0.069,
+0.074,
+0.08,
+0.092,
+0.104,
+0.128,
+0.155,
+0.18
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 11,
+"horse_name": "RIVA RUN (USA)",
+"horse_id": "3019f604192e",
+"jockey": "M.P.J.",
+"trainer": "G.T.FORSTER",
+"weight_kg": 56.0,
+"last6": null,
+"hp": 0,
+"draw": 11,
+"age": 4,
+"p_win": 0.0554,
+"p_top3": 0.1815,
+"rank": 9,
+"expected_pos": 6.62,
+"pos_dist": [
+0.056,
+0.06,
+0.066,
+0.072,
+0.082,
+0.09,
+0.109,
+0.125,
+0.156,
+0.184
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinin belirgin şekilde gerisinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 8,
+"horse_name": "U BADGE (USA)",
+"horse_id": "b54e37619b25",
+"jockey": "S.VIVES",
+"trainer": "L.SCHULTZ",
+"weight_kg": 55.5,
+"last6": "0",
+"hp": 48,
+"draw": 8,
+"age": 3,
+"p_win": 0.0446,
+"p_top3": 0.1487,
+"rank": 10,
+"expected_pos": 7.08,
+"pos_dist": [
+0.048,
+0.046,
+0.056,
+0.062,
+0.068,
+0.083,
+0.096,
+0.122,
+0.161,
+0.259
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 10,
+"horse_name": "GRACE SO FLY (USA)",
+"horse_id": "25a6b4c718b7",
+"jockey": "C.J.HERNANDEZ",
+"scratched": true
+},
+{
+"horse_no": 12,
+"horse_name": "ALLURING GRACE (USA)",
+"horse_id": "6ecd79e901c3",
+"jockey": "I.CASTILLO",
+"scratched": true
+}
+],
+"summary": "Modelin favorisi 3 numaralı RUMOR MILL (USA) (kazanma olasılığı %18). Açık koşu: olasılıklar birbirine çok yakın, sürpriz ihtimali yüksek. Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.1836,
+"9": 0.1522,
+"4": 0.1518,
+"5": 0.1057,
+"1": 0.105,
+"7": 0.0774,
+"6": 0.0679,
+"2": 0.0565,
+"11": 0.0554,
+"8": 0.0446
+}
+},
+{
+"race_id": "2026-12-06_FAIRGROUNDSABD_4",
+"date": "2026-12-06",
+"track": "FairGroundsABD",
+"track_key": "FAIRGROUNDSABD",
+"country": "ABD",
+"race_no": 4,
+"post_time": "23:15",
+"breed": "İngiliz",
+"race_type": "OPSİYONEL SATIŞ KOŞUSU Şartlı/Dişi",
+"conditions": "OPSİYONEL SATIŞ KOŞUSU Şartlı/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1650,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "VIV'S WILD ACES (USA)",
+"horse_id": "162103946b80",
+"jockey": "A.CONCEPCION",
+"trainer": "D.TERRE",
+"weight_kg": 53.0,
+"last6": "822261",
+"hp": 71,
+"draw": 3,
+"age": 5,
+"p_win": 0.3148,
+"p_top3": 0.7643,
+"rank": 1,
+"expected_pos": 2.49,
+"pos_dist": [
+0.311,
+0.257,
+0.196,
+0.131,
+0.076,
+0.028
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 5,
+"horse_name": "WATERING (USA)",
+"horse_id": "c5362ff6ea22",
+"jockey": "J.TALAMO",
+"trainer": "G.L.III",
+"weight_kg": 54.5,
+"last6": "131841",
+"hp": 74,
+"draw": 5,
+"age": 4,
+"p_win": 0.1952,
+"p_top3": 0.5919,
+"rank": 2,
+"expected_pos": 3.12,
+"pos_dist": [
+0.202,
+0.197,
+0.193,
+0.181,
+0.142,
+0.085
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "IM SINGLED UP (USA)",
+"horse_id": "be6d09fdd4cc",
+"jockey": "C.J.HERNANDEZ",
+"trainer": "J.A.LEBLANC",
+"weight_kg": 54.5,
+"last6": "241122",
+"hp": 70,
+"draw": 6,
+"age": 6,
+"p_win": 0.168,
+"p_top3": 0.5315,
+"rank": 3,
+"expected_pos": 3.36,
+"pos_dist": [
+0.166,
+0.175,
+0.19,
+0.183,
+0.172,
+0.114
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "BLUEBERRY EYES (USA)",
+"horse_id": "94329de9f946",
+"jockey": "R.WILLIAMS",
+"trainer": "J.BROUSSARD",
+"weight_kg": 54.5,
+"last6": "312154",
+"hp": 69,
+"draw": 4,
+"age": 7,
+"p_win": 0.1401,
+"p_top3": 0.4638,
+"rank": 4,
+"expected_pos": 3.6,
+"pos_dist": [
+0.142,
+0.154,
+0.168,
+0.188,
+0.192,
+0.156
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "age_sex_equipment",
+"label": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "IZZY'S MONSTER (USA)",
+"horse_id": "9bfa00777cce",
+"jockey": "S.VIVES",
+"trainer": "E..RODRIGUEZ",
+"weight_kg": 54.5,
+"last6": "213555",
+"hp": 62,
+"draw": 1,
+"age": 6,
+"p_win": 0.0945,
+"p_top3": 0.3354,
+"rank": 5,
+"expected_pos": 4.15,
+"pos_dist": [
+0.095,
+0.114,
+0.127,
+0.165,
+0.209,
+0.29
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey tercihi atın lehine. Resmî puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "ROSIEONTHERIVER (USA)",
+"horse_id": "f7256065d2e0",
+"jockey": "J.MUDD",
+"trainer": "J.BROUSSARD",
+"weight_kg": 52.0,
+"last6": "173636",
+"hp": 66,
+"draw": 7,
+"age": 4,
+"p_win": 0.0875,
+"p_top3": 0.3131,
+"rank": 6,
+"expected_pos": 4.28,
+"pos_dist": [
+0.083,
+0.104,
+0.126,
+0.152,
+0.209,
+0.326
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Sınıf değişimi atın lehine. Handikap puanı ve son puanları alanın belirgin şekilde altında."
+},
+{
+"horse_no": 2,
+"horse_name": "PHAROAHS BABY GYAL (USA)",
+"horse_id": "c45ea824ff6e",
+"jockey": "J.MELANCON",
+"scratched": true
+}
+],
+"summary": "Model 3 numaralı VIV'S WILD ACES (USA) atını öne çıkarıyor (kazanma olasılığı %31). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.3148,
+"5": 0.1952,
+"6": 0.168,
+"4": 0.1401,
+"1": 0.0945,
+"7": 0.0875
+}
+},
+{
+"race_id": "2026-12-06_FAIRGROUNDSABD_5",
+"date": "2026-12-06",
+"track": "FairGroundsABD",
+"track_key": "FAIRGROUNDSABD",
+"country": "ABD",
+"race_no": 5,
+"post_time": "23:45",
+"breed": "İngiliz",
+"race_type": "SATIŞ KOŞUSU Şartlı",
+"conditions": "SATIŞ KOŞUSU Şartlı, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Çim",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 7,
+"horse_name": "NEWS AT NINE (USA)",
+"horse_id": "30f40a537d61",
+"jockey": "J.L.ORTIZ",
+"trainer": "W.B.CALHOUN",
+"weight_kg": 55.0,
+"last6": "124113",
+"hp": 93,
+"draw": 7,
+"age": 6,
+"p_win": 0.2195,
+"p_top3": 0.5961,
+"rank": 1,
+"expected_pos": 3.18,
+"pos_dist": [
+0.219,
+0.197,
+0.18,
+0.156,
+0.123,
+0.086,
+0.039
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 6,
+"horse_name": "WARRIOR RICHARD (USA)",
+"horse_id": "cedb68629698",
+"jockey": "I.CASTILLO",
+"trainer": "R..DIODORO",
+"weight_kg": 55.0,
+"last6": "4-32413",
+"hp": 89,
+"draw": 6,
+"age": 6,
+"p_win": 0.2019,
+"p_top3": 0.5633,
+"rank": 2,
+"expected_pos": 3.32,
+"pos_dist": [
+0.202,
+0.188,
+0.174,
+0.158,
+0.136,
+0.092,
+0.051
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı belirgin şekilde yüksek. Son koşulardaki bitiriş sıraları biraz zayıf."
+},
+{
+"horse_no": 9,
+"horse_name": "GALLO DE FUEGO (USA)",
+"horse_id": "0273e8983793",
+"jockey": "J.L.ORTIZ",
+"trainer": "J..SHARP",
+"weight_kg": 55.0,
+"last6": "248126",
+"hp": 81,
+"draw": 9,
+"age": 4,
+"p_win": 0.1617,
+"p_top3": 0.4915,
+"rank": 3,
+"expected_pos": 3.65,
+"pos_dist": [
+0.159,
+0.168,
+0.164,
+0.16,
+0.144,
+0.124,
+0.08
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın çok belirgin şekilde altında."
+},
+{
+"horse_no": 5,
+"horse_name": "FRANZ JOSEF (USA)",
+"horse_id": "43d11bd9f16f",
+"jockey": "M.P.J.",
+"trainer": "T.S.WISMER",
+"weight_kg": 55.0,
+"last6": "15-2124",
+"hp": 92,
+"draw": 5,
+"age": 8,
+"p_win": 0.1444,
+"p_top3": 0.4516,
+"rank": 4,
+"expected_pos": 3.84,
+"pos_dist": [
+0.147,
+0.151,
+0.154,
+0.156,
+0.154,
+0.138,
+0.101
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Antrenörünün son dönem başarısı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 1,
+"horse_name": "BOLD DISCOVERY (USA)",
+"horse_id": "a7912b904aa0",
+"jockey": "R.WILLIAMS",
+"trainer": "R..DIODORO",
+"weight_kg": 55.0,
+"last6": "371203",
+"hp": 88,
+"draw": 1,
+"age": 6,
+"p_win": 0.1153,
+"p_top3": 0.3684,
+"rank": 5,
+"expected_pos": 4.25,
+"pos_dist": [
+0.117,
+0.122,
+0.129,
+0.144,
+0.156,
+0.177,
+0.155
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "RUNNIN MUNNIN (USA)",
+"horse_id": "9617e7538b46",
+"jockey": "E.NIEVES",
+"trainer": "E..RODRIGUEZ",
+"weight_kg": 55.0,
+"last6": "232133",
+"hp": 86,
+"draw": 2,
+"age": 5,
+"p_win": 0.0799,
+"p_top3": 0.2721,
+"rank": 6,
+"expected_pos": 4.85,
+"pos_dist": [
+0.078,
+0.091,
+0.104,
+0.111,
+0.141,
+0.197,
+0.279
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "BIG DRINKER (USA)",
+"horse_id": "ccfdfca86fa1",
+"jockey": "B.CURTIS",
+"trainer": "J..WONG",
+"weight_kg": 55.0,
+"last6": "525314",
+"hp": 86,
+"draw": 4,
+"age": 6,
+"p_win": 0.0773,
+"p_top3": 0.2571,
+"rank": 7,
+"expected_pos": 4.91,
+"pos_dist": [
+0.078,
+0.084,
+0.095,
+0.115,
+0.146,
+0.187,
+0.295
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri rakiplerin gerisinde. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "ESCAPE ARTIST (USA)",
+"horse_id": "91ea417c18e3",
+"jockey": "A.CONCEPCION",
+"scratched": true
+},
+{
+"horse_no": 8,
+"horse_name": "FLAMINGPROPOSITION (USA)",
+"horse_id": "95916ae4f830",
+"jockey": "C.J.HERNANDEZ",
+"scratched": true
+}
+],
+"summary": "Model 7 numaralı NEWS AT NINE (USA) atını öne çıkarıyor (kazanma olasılığı %22). İlk iki at birbirine yakın görülüyor (6 numaralı WARRIOR RICHARD (USA): %20). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"7": 0.2195,
+"6": 0.2019,
+"9": 0.1617,
+"5": 0.1444,
+"1": 0.1153,
+"2": 0.0799,
+"4": 0.0773
+}
+},
+{
+"race_id": "2026-12-06_GULFSTREAMPARKABD_2",
+"date": "2026-12-06",
+"track": "GulfstreamParkABD",
+"track_key": "GULFSTREAMPARKABD",
+"country": "ABD",
+"race_no": 2,
+"post_time": "21:50",
+"breed": "İngiliz",
+"race_type": "SATIŞ KOŞUSU Şartlı/Dişi",
+"conditions": "SATIŞ KOŞUSU Şartlı/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Çim",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": true,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "MAGNETIC BEACH (USA)",
+"horse_id": "546ef47fa444",
+"jockey": "L.REYES",
+"trainer": "F.J.REGALBUTO",
+"weight_kg": 56.5,
+"last6": "215323",
+"hp": 70,
+"draw": 3,
+"age": 4,
+"p_win": 0.2,
+"p_top3": 0.5629,
+"rank": 1,
+"expected_pos": 3.3,
+"pos_dist": [
+0.2,
+0.186,
+0.177,
+0.165,
+0.136,
+0.097,
+0.039
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde. Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 5,
+"horse_name": "TON A LAUGHS (USA)",
+"horse_id": "3a61ebbe99e7",
+"jockey": "P.LOPEZ",
+"trainer": "H.MILLER",
+"weight_kg": 56.0,
+"last6": "211257",
+"hp": 68,
+"draw": 5,
+"age": 4,
+"p_win": 0.1851,
+"p_top3": 0.5345,
+"rank": 2,
+"expected_pos": 3.42,
+"pos_dist": [
+0.183,
+0.181,
+0.171,
+0.163,
+0.146,
+0.11,
+0.047
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Antrenörünün son dönem başarısı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 2,
+"horse_name": "SOUFFLE ON FIRE (USA)",
+"horse_id": "76f529050298",
+"jockey": "T.GAFFALIONE",
+"trainer": "S.A.J.J.",
+"weight_kg": 56.0,
+"last6": "573431",
+"hp": 67,
+"draw": 2,
+"age": 4,
+"p_win": 0.1816,
+"p_top3": 0.5256,
+"rank": 3,
+"expected_pos": 3.46,
+"pos_dist": [
+0.182,
+0.173,
+0.171,
+0.165,
+0.147,
+0.115,
+0.048
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı biraz yüksek. Resmî puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "THUNDER PRINCESS (USA)",
+"horse_id": "ee9a54b3baaa",
+"jockey": "D.A.HERRERA",
+"trainer": "S.PULGARIN",
+"weight_kg": 56.0,
+"last6": "332625",
+"hp": 63,
+"draw": null,
+"age": 4,
+"p_win": 0.1712,
+"p_top3": 0.5171,
+"rank": 4,
+"expected_pos": 3.52,
+"pos_dist": [
+0.171,
+0.176,
+0.17,
+0.16,
+0.15,
+0.12,
+0.053
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "LOOKS TO KILL (USA)",
+"horse_id": "c2d7b90d76d8",
+"jockey": "S.LEON",
+"trainer": "C.A.DAVID",
+"weight_kg": 55.5,
+"last6": "324611",
+"hp": 67,
+"draw": 4,
+"age": 3,
+"p_win": 0.1438,
+"p_top3": 0.4529,
+"rank": 5,
+"expected_pos": 3.79,
+"pos_dist": [
+0.145,
+0.152,
+0.156,
+0.16,
+0.163,
+0.146,
+0.078
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "WUDHOOH (USA)",
+"horse_id": "0025470eb5e5",
+"jockey": "J.E.MORELOS",
+"trainer": "E.L.DOBLES",
+"weight_kg": 56.5,
+"last6": "344365",
+"hp": 68,
+"draw": 6,
+"age": 5,
+"p_win": 0.0736,
+"p_top3": 0.249,
+"rank": 6,
+"expected_pos": 4.9,
+"pos_dist": [
+0.075,
+0.08,
+0.095,
+0.114,
+0.147,
+0.235,
+0.255
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 1,
+"horse_name": "DOROTEA DREAM (USA)",
+"horse_id": "5ccf93edfc3c",
+"jockey": "H.FIGUEROA",
+"trainer": "F.D.L.CRUZ",
+"weight_kg": 56.5,
+"last6": "78-3545",
+"hp": 64,
+"draw": 1,
+"age": 4,
+"p_win": 0.0446,
+"p_top3": 0.1581,
+"rank": 7,
+"expected_pos": 5.61,
+"pos_dist": [
+0.044,
+0.053,
+0.061,
+0.074,
+0.111,
+0.177,
+0.48
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük."
+}
+],
+"summary": "Modelin favorisi 3 numaralı MAGNETIC BEACH (USA) (kazanma olasılığı %20). Açık koşu: olasılıklar birbirine çok yakın, sürpriz ihtimali yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.2,
+"5": 0.1851,
+"2": 0.1816,
+"7": 0.1712,
+"4": 0.1438,
+"6": 0.0736,
+"1": 0.0446
+}
+},
+{
+"race_id": "2026-12-06_GULFSTREAMPARKABD_3",
+"date": "2026-12-06",
+"track": "GulfstreamParkABD",
+"track_key": "GULFSTREAMPARKABD",
+"country": "ABD",
+"race_no": 3,
+"post_time": "22:20",
+"breed": "İngiliz",
+"race_type": "MAIDEN SATIŞ KOŞUSU Maiden/Dişi",
+"conditions": "MAIDEN SATIŞ KOŞUSU Maiden/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "MO PROBABLE (USA)",
+"horse_id": "26c80c5e9acd",
+"jockey": "P.LOPEZ",
+"trainer": "K.J.BREEN",
+"weight_kg": 55.5,
+"last6": "352222",
+"hp": 55,
+"draw": 3,
+"age": 3,
+"p_win": 0.3408,
+"p_top3": 0.8216,
+"rank": 1,
+"expected_pos": 2.29,
+"pos_dist": [
+0.342,
+0.277,
+0.202,
+0.12,
+0.047,
+0.011
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "DILLY DALLY (USA)",
+"horse_id": "732831f5b223",
+"jockey": "E.GONZALEZ",
+"trainer": "J.D.BRADDY",
+"weight_kg": 55.5,
+"last6": "67235",
+"hp": 52,
+"draw": 1,
+"age": 3,
+"p_win": 0.269,
+"p_top3": 0.75,
+"rank": 2,
+"expected_pos": 2.57,
+"pos_dist": [
+0.272,
+0.261,
+0.218,
+0.151,
+0.078,
+0.021
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 2,
+"horse_name": "BASILICA LIGHT (USA)",
+"horse_id": "528a5df9c77b",
+"jockey": "J.SANTOS",
+"trainer": "C.DESOUZA",
+"weight_kg": 53.0,
+"last6": "435344",
+"hp": 60,
+"draw": 2,
+"age": 5,
+"p_win": 0.1812,
+"p_top3": 0.6072,
+"rank": 3,
+"expected_pos": 3.07,
+"pos_dist": [
+0.182,
+0.199,
+0.226,
+0.204,
+0.136,
+0.052
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük."
+},
+{
+"horse_no": 6,
+"horse_name": "WESTSIDE SUGAR (USA)",
+"horse_id": "44fb0257d67d",
+"jockey": "E.PEREZ",
+"trainer": "C.L.PEREZ",
+"weight_kg": 55.5,
+"last6": "47",
+"hp": 49,
+"draw": 6,
+"age": 3,
+"p_win": 0.0985,
+"p_top3": 0.3742,
+"rank": 4,
+"expected_pos": 3.88,
+"pos_dist": [
+0.095,
+0.122,
+0.158,
+0.22,
+0.241,
+0.164
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Sınıf değişimi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 5,
+"horse_name": "SOMETHING AWESOME (USA)",
+"horse_id": "cad9e89ae212",
+"jockey": "Y.TORRES",
+"trainer": "M.YATES",
+"weight_kg": 55.5,
+"last6": null,
+"hp": 0,
+"draw": 5,
+"age": 3,
+"p_win": 0.0619,
+"p_top3": 0.2442,
+"rank": 5,
+"expected_pos": 4.48,
+"pos_dist": [
+0.061,
+0.077,
+0.107,
+0.162,
+0.268,
+0.326
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "LADY SHARMA (USA)",
+"horse_id": "b80e939d1f76",
+"jockey": "L.REYES",
+"trainer": "F.ALANIS",
+"weight_kg": 55.5,
+"last6": "98",
+"hp": 36,
+"draw": 4,
+"age": 3,
+"p_win": 0.0485,
+"p_top3": 0.2029,
+"rank": 6,
+"expected_pos": 4.72,
+"pos_dist": [
+0.048,
+0.066,
+0.089,
+0.142,
+0.23,
+0.425
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokey tercihi atın lehine. Son yarışlarında ön sıralara pek yaklaşamamış."
+}
+],
+"summary": "Model 3 numaralı MO PROBABLE (USA) atını öne çıkarıyor (kazanma olasılığı %34). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.3408,
+"1": 0.269,
+"2": 0.1812,
+"6": 0.0985,
+"5": 0.0619,
+"4": 0.0485
+}
+},
+{
+"race_id": "2026-12-06_GULFSTREAMPARKABD_4",
+"date": "2026-12-06",
+"track": "GulfstreamParkABD",
+"track_key": "GULFSTREAMPARKABD",
+"country": "ABD",
+"race_no": 4,
+"post_time": "22:49",
+"breed": "İngiliz",
+"race_type": "Maiden/Dişi",
+"conditions": "Maiden/Dişi, 2 Yaşlı İngilizler, kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 4,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 5,
+"horse_name": "MELEYS (USA)",
+"horse_id": "236ea4ea638d",
+"jockey": "E.GONZALEZ",
+"trainer": "S.A.J.J.",
+"weight_kg": 54.5,
+"last6": "933",
+"hp": 73,
+"draw": 5,
+"age": 2,
+"p_win": 0.4054,
+"p_top3": 0.9178,
+"rank": 1,
+"expected_pos": 1.95,
+"pos_dist": [
+0.409,
+0.313,
+0.196,
+0.082
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "HELP A GIRL OUT (USA)",
+"horse_id": "206fc037426a",
+"jockey": "T.GAFFALIONE",
+"trainer": "T.A.PLETCHER",
+"weight_kg": 54.5,
+"last6": "634",
+"hp": 58,
+"draw": 6,
+"age": 2,
+"p_win": 0.2919,
+"p_top3": 0.8518,
+"rank": 2,
+"expected_pos": 2.25,
+"pos_dist": [
+0.294,
+0.305,
+0.253,
+0.148
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "MAYBE IT'S DESTINY (USA)",
+"horse_id": "dba6445eda29",
+"jockey": "P.LOPEZ",
+"trainer": "J.K.SWEEZEY",
+"weight_kg": 54.5,
+"last6": "07",
+"hp": 48,
+"draw": 7,
+"age": 2,
+"p_win": 0.1671,
+"p_top3": 0.6634,
+"rank": 3,
+"expected_pos": 2.8,
+"pos_dist": [
+0.164,
+0.209,
+0.29,
+0.337
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 1,
+"horse_name": "ARABELLA'S LEGACY (USA)",
+"horse_id": "81c0516471a2",
+"jockey": "J.ALVARADO",
+"trainer": "W.I.MOTT",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 1,
+"age": 2,
+"p_win": 0.1355,
+"p_top3": 0.567,
+"rank": 4,
+"expected_pos": 2.99,
+"pos_dist": [
+0.132,
+0.173,
+0.261,
+0.433
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 2,
+"horse_name": "BEAUTIFLY (USA)",
+"horse_id": "646812f2df1d",
+"jockey": "S.CAMACHO",
+"scratched": true
+},
+{
+"horse_no": 3,
+"horse_name": "SCANIA (USA)",
+"horse_id": "a26a8205efac",
+"jockey": "L.REYES",
+"scratched": true
+},
+{
+"horse_no": 4,
+"horse_name": "FIRST SITE (USA)",
+"horse_id": "047d4f414889",
+"jockey": "R.HUGHES",
+"scratched": true
+}
+],
+"summary": "Model 5 numaralı MELEYS (USA) atını öne çıkarıyor (kazanma olasılığı %41). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"5": 0.4054,
+"6": 0.2919,
+"7": 0.1671,
+"1": 0.1355
+}
+},
+{
+"race_id": "2026-12-06_GULFSTREAMPARKABD_5",
+"date": "2026-12-06",
+"track": "GulfstreamParkABD",
+"track_key": "GULFSTREAMPARKABD",
+"country": "ABD",
+"race_no": 5,
+"post_time": "23:18",
+"breed": "İngiliz",
+"race_type": "OPSİYONEL SATIŞ KOŞUSU Şartlı",
+"conditions": "OPSİYONEL SATIŞ KOŞUSU Şartlı, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1600,
+"surface": "Çim",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 4,
+"horse_name": "JAYHAWK (USA)",
+"horse_id": "f3801b564e5f",
+"jockey": "L.REYES",
+"trainer": "B.J.CHAPMAN",
+"weight_kg": 55.0,
+"last6": "111343",
+"hp": 94,
+"draw": 4,
+"age": 5,
+"p_win": 0.2856,
+"p_top3": 0.7101,
+"rank": 1,
+"expected_pos": 2.72,
+"pos_dist": [
+0.287,
+0.237,
+0.185,
+0.134,
+0.091,
+0.048,
+0.017
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi."
+},
+{
+"horse_no": 8,
+"horse_name": "QUIZLER (USA)",
+"horse_id": "23fb58922f6b",
+"jockey": "T.GAFFALIONE",
+"trainer": "B.J.CHAPMAN",
+"weight_kg": 55.0,
+"last6": "567213",
+"hp": 91,
+"draw": 8,
+"age": 4,
+"p_win": 0.1758,
+"p_top3": 0.5324,
+"rank": 2,
+"expected_pos": 3.46,
+"pos_dist": [
+0.172,
+0.187,
+0.173,
+0.167,
+0.135,
+0.107,
+0.058
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Son koşulardaki bitiriş sıraları biraz zayıf."
+},
+{
+"horse_no": 2,
+"horse_name": "BRIGADE COMMANDER (USA)",
+"horse_id": "ef5a9bc1314f",
+"jockey": "M.A.VASQUEZ",
+"trainer": "N.RAMSEY",
+"weight_kg": 55.0,
+"last6": "314222",
+"hp": 89,
+"draw": 2,
+"age": 6,
+"p_win": 0.1457,
+"p_top3": 0.4562,
+"rank": 3,
+"expected_pos": 3.81,
+"pos_dist": [
+0.145,
+0.149,
+0.161,
+0.16,
+0.156,
+0.138,
+0.09
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Daha kolay koşulardan geliyor; sınıf yükseliyor."
+},
+{
+"horse_no": 5,
+"horse_name": "HANDS OF TIME (USA)",
+"horse_id": "60e1b4f8ad7e",
+"jockey": "D.A.HERRERA",
+"trainer": "H.SMULLEN",
+"weight_kg": 56.0,
+"last6": "261113",
+"hp": 85,
+"draw": 5,
+"age": 4,
+"p_win": 0.1242,
+"p_top3": 0.4012,
+"rank": 4,
+"expected_pos": 4.06,
+"pos_dist": [
+0.123,
+0.135,
+0.143,
+0.152,
+0.169,
+0.156,
+0.121
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey_horse",
+"label": "Bu jokeyle daha önce iyi sonuçlar almış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "HEMLO GOLD (CAN)",
+"horse_id": "deefaaa93f1d",
+"jockey": "M.MENESES",
+"trainer": "N.J.TOMLINSON",
+"weight_kg": 55.0,
+"last6": "411632",
+"hp": 89,
+"draw": 1,
+"age": 6,
+"p_win": 0.1232,
+"p_top3": 0.4005,
+"rank": 5,
+"expected_pos": 4.07,
+"pos_dist": [
+0.126,
+0.131,
+0.144,
+0.152,
+0.161,
+0.163,
+0.123
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları biraz güçlü. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 3,
+"horse_name": "MALCOLM X (PER)",
+"horse_id": "c3c230c6db88",
+"jockey": "E.GONZALEZ",
+"trainer": "D.ZANELLI",
+"weight_kg": 56.0,
+"last6": "313714",
+"hp": 82,
+"draw": 3,
+"age": 5,
+"p_win": 0.0781,
+"p_top3": 0.2651,
+"rank": 6,
+"expected_pos": 4.83,
+"pos_dist": [
+0.078,
+0.084,
+0.102,
+0.124,
+0.151,
+0.195,
+0.265
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında."
+},
+{
+"horse_no": 6,
+"horse_name": "ORTUS (USA)",
+"horse_id": "f6704f357cf6",
+"jockey": "S.CAMACHO",
+"trainer": "L.L.LEWIS",
+"weight_kg": 55.0,
+"last6": "63-9781",
+"hp": 83,
+"draw": 6,
+"age": 7,
+"p_win": 0.0674,
+"p_top3": 0.2344,
+"rank": 7,
+"expected_pos": 5.05,
+"pos_dist": [
+0.068,
+0.076,
+0.091,
+0.11,
+0.138,
+0.192,
+0.326
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "DISTINCT (USA)",
+"horse_id": "99d5292c3baf",
+"jockey": "P.LOPEZ",
+"scratched": true
+},
+{
+"horse_no": 9,
+"horse_name": "MEGACLES (USA)",
+"horse_id": "494fae7a4dad",
+"jockey": "C.GIL",
+"scratched": true
+}
+],
+"summary": "Model 4 numaralı JAYHAWK (USA) atını öne çıkarıyor (kazanma olasılığı %29).",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"4": 0.2856,
+"8": 0.1758,
+"2": 0.1457,
+"5": 0.1242,
+"1": 0.1232,
+"3": 0.0781,
+"6": 0.0674
+}
+},
+{
+"race_id": "2026-12-06_GULFSTREAMPARKABD_6",
+"date": "2026-12-06",
+"track": "GulfstreamParkABD",
+"track_key": "GULFSTREAMPARKABD",
+"country": "ABD",
+"race_no": 6,
+"post_time": "23:49",
+"breed": "İngiliz",
+"race_type": "Maiden/Dişi",
+"conditions": "Maiden/Dişi, 2 Yaşlı İngilizler, kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 11,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": true,
+"runners": [
+{
+"horse_no": 10,
+"horse_name": "FOXTRESS (USA)",
+"horse_id": "972024b604af",
+"jockey": "P.LOPEZ",
+"trainer": "S.A.J.J.",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 10,
+"age": 2,
+"p_win": 0.145,
+"p_top3": 0.412,
+"rank": 1,
+"expected_pos": 4.62,
+"pos_dist": [
+0.142,
+0.14,
+0.131,
+0.116,
+0.109,
+0.1,
+0.083,
+0.07,
+0.057,
+0.037,
+0.016
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 9,
+"horse_name": "LADY CROSS (USA)",
+"horse_id": "7b44e97cfc19",
+"jockey": "E.PEREZ",
+"trainer": "P.R.GARCIA",
+"weight_kg": 54.5,
+"last6": "22",
+"hp": 72,
+"draw": 9,
+"age": 2,
+"p_win": 0.116,
+"p_top3": 0.3374,
+"rank": 2,
+"expected_pos": 5.2,
+"pos_dist": [
+0.118,
+0.112,
+0.108,
+0.112,
+0.103,
+0.102,
+0.094,
+0.088,
+0.073,
+0.059,
+0.033
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde pek başarılı değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "NO MO TEARS (USA)",
+"horse_id": "36b4bf9173b8",
+"jockey": "D.A.HERRERA",
+"trainer": "B.A.LYNCH",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 6,
+"age": 2,
+"p_win": 0.1048,
+"p_top3": 0.3093,
+"rank": 3,
+"expected_pos": 5.49,
+"pos_dist": [
+0.106,
+0.102,
+0.101,
+0.1,
+0.104,
+0.096,
+0.1,
+0.088,
+0.089,
+0.07,
+0.043
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 7,
+"horse_name": "STARSHIP SEPHORA (USA)",
+"horse_id": "120fe6013b72",
+"jockey": "L.REYES",
+"trainer": "J.F.D'ANGELO",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 7,
+"age": 2,
+"p_win": 0.1026,
+"p_top3": 0.3011,
+"rank": 4,
+"expected_pos": 5.55,
+"pos_dist": [
+0.096,
+0.103,
+0.102,
+0.1,
+0.102,
+0.101,
+0.098,
+0.094,
+0.087,
+0.07,
+0.046
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine pek uygun değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 11,
+"horse_name": "TROUBLESHOOT (USA)",
+"horse_id": "635afba011b9",
+"jockey": "T.GAFFALIONE",
+"trainer": "S.A.J.J.",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 11,
+"age": 2,
+"p_win": 0.0983,
+"p_top3": 0.2944,
+"rank": 5,
+"expected_pos": 5.63,
+"pos_dist": [
+0.098,
+0.097,
+0.099,
+0.099,
+0.1,
+0.1,
+0.098,
+0.094,
+0.089,
+0.076,
+0.049
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "draw",
+"label": "Start kutusu bu mesafe için elverişsiz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "THEGOVERNOR'SWIFE (USA)",
+"horse_id": "5bac5fae291b",
+"jockey": "M.MENESES",
+"trainer": "H.DOMINGUEZ",
+"weight_kg": 54.5,
+"last6": "4",
+"hp": 63,
+"draw": 2,
+"age": 2,
+"p_win": 0.0969,
+"p_top3": 0.2901,
+"rank": 6,
+"expected_pos": 5.68,
+"pos_dist": [
+0.098,
+0.096,
+0.096,
+0.1,
+0.098,
+0.097,
+0.096,
+0.095,
+0.091,
+0.082,
+0.05
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "CHAMPAGNE DREAM (USA)",
+"horse_id": "70ca6d2fc569",
+"jockey": "S.CAMACHO",
+"trainer": "T.A.PLETCHER",
+"weight_kg": 54.5,
+"last6": "5",
+"hp": 52,
+"draw": 3,
+"age": 2,
+"p_win": 0.0968,
+"p_top3": 0.2975,
+"rank": 7,
+"expected_pos": 5.64,
+"pos_dist": [
+0.097,
+0.101,
+0.1,
+0.1,
+0.097,
+0.098,
+0.094,
+0.097,
+0.085,
+0.078,
+0.054
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 8,
+"horse_name": "ROCK THEM ALL (USA)",
+"horse_id": "43eaf1f9442d",
+"jockey": "J.ALVARADO",
+"trainer": "V..B.J.",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 8,
+"age": 2,
+"p_win": 0.0965,
+"p_top3": 0.2947,
+"rank": 8,
+"expected_pos": 5.65,
+"pos_dist": [
+0.098,
+0.098,
+0.099,
+0.096,
+0.098,
+0.099,
+0.102,
+0.092,
+0.09,
+0.078,
+0.051
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "COUNTRY GIRL (USA)",
+"horse_id": "02b780fc183a",
+"jockey": "M.GUTIERREZ",
+"trainer": "B.A.LYNCH",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 5,
+"age": 2,
+"p_win": 0.0504,
+"p_top3": 0.1649,
+"rank": 9,
+"expected_pos": 7.34,
+"pos_dist": [
+0.052,
+0.052,
+0.061,
+0.063,
+0.068,
+0.072,
+0.08,
+0.094,
+0.113,
+0.147,
+0.199
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "PRETTY COOL (USA)",
+"horse_id": "99e14db0248d",
+"jockey": "S.LEON",
+"trainer": "M.E.CASSE",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 4,
+"age": 2,
+"p_win": 0.0473,
+"p_top3": 0.1537,
+"rank": 10,
+"expected_pos": 7.53,
+"pos_dist": [
+0.049,
+0.05,
+0.055,
+0.057,
+0.062,
+0.071,
+0.078,
+0.096,
+0.114,
+0.15,
+0.22
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "AVIATRIX (USA)",
+"horse_id": "23d3488f2234",
+"jockey": "N.JUAREZ",
+"trainer": "A.R.M.J.",
+"weight_kg": 54.5,
+"last6": null,
+"hp": 0,
+"draw": 1,
+"age": 2,
+"p_win": 0.0455,
+"p_top3": 0.1449,
+"rank": 11,
+"expected_pos": 7.66,
+"pos_dist": [
+0.047,
+0.049,
+0.049,
+0.056,
+0.061,
+0.063,
+0.078,
+0.092,
+0.111,
+0.154,
+0.24
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "draw",
+"label": "Start kutusu bu mesafe için elverişli.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Start kutusu bu mesafe için elverişli. Az geçmişi olduğu için bu atın tahmini belirsiz."
+}
+],
+"summary": "Model 10 numaralı FOXTRESS (USA) atını öne çıkarıyor (kazanma olasılığı %14). Açık koşu: model belirgin bir favori görmüyor, sonuç çok değişken olabilir. Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"10": 0.145,
+"9": 0.116,
+"6": 0.1048,
+"7": 0.1026,
+"11": 0.0983,
+"2": 0.0969,
+"3": 0.0968,
+"8": 0.0965,
+"5": 0.0504,
+"4": 0.0473,
+"1": 0.0455
+}
+},
+{
+"race_id": "2026-12-06_LAURELPARKABD_5",
+"date": "2026-12-06",
+"track": "LaurelParkABD",
+"track_key": "LAURELPARKABD",
+"country": "ABD",
+"race_no": 5,
+"post_time": "21:58",
+"breed": "İngiliz",
+"race_type": "OPSİYONEL SATIŞ KOŞUSU Handikap/Dişi",
+"conditions": "OPSİYONEL SATIŞ KOŞUSU Handikap/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1100,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 5,
+"horse_name": "BIG EARN (USA)",
+"horse_id": "ed9b61fa0a39",
+"jockey": "M.J.SANCHEZ",
+"trainer": "M.J.TROMBETTA",
+"weight_kg": 57.0,
+"last6": "137213",
+"hp": 63,
+"draw": 5,
+"age": 5,
+"p_win": 0.2496,
+"p_top3": 0.6825,
+"rank": 1,
+"expected_pos": 2.78,
+"pos_dist": [
+0.254,
+0.226,
+0.202,
+0.163,
+0.112,
+0.042
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi."
+},
+{
+"horse_no": 2,
+"horse_name": "DOC'S MIRACLE (USA)",
+"horse_id": "782392135962",
+"jockey": "E.ROSARIO",
+"trainer": "G.CAPUANO",
+"weight_kg": 53.0,
+"last6": "454153",
+"hp": 62,
+"draw": 2,
+"age": 3,
+"p_win": 0.2206,
+"p_top3": 0.6327,
+"rank": 2,
+"expected_pos": 2.96,
+"pos_dist": [
+0.219,
+0.214,
+0.2,
+0.181,
+0.13,
+0.056
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek. Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 1,
+"horse_name": "IN MY MEMORIES (USA)",
+"horse_id": "1159e474de21",
+"jockey": "J.BARBOSA",
+"trainer": "A..FARRIOR",
+"weight_kg": 56.0,
+"last6": "2-15472",
+"hp": 62,
+"draw": 1,
+"age": 4,
+"p_win": 0.2126,
+"p_top3": 0.6235,
+"rank": 3,
+"expected_pos": 3.0,
+"pos_dist": [
+0.216,
+0.205,
+0.202,
+0.175,
+0.14,
+0.061
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 7,
+"horse_name": "NEXT ON STAGE (USA)",
+"horse_id": "63e40d4333a5",
+"jockey": "M.CHUAN",
+"trainer": "F.ABREU",
+"weight_kg": 56.0,
+"last6": "136575",
+"hp": 62,
+"draw": 7,
+"age": 5,
+"p_win": 0.1519,
+"p_top3": 0.4892,
+"rank": 4,
+"expected_pos": 3.49,
+"pos_dist": [
+0.148,
+0.166,
+0.176,
+0.191,
+0.199,
+0.121
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "race_conditions",
+"label": "Koşu şartları lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine. Son koşulardaki bitiriş sıraları biraz zayıf."
+},
+{
+"horse_no": 4,
+"horse_name": "MALIBU HOOCH (USA)",
+"horse_id": "03dfecb2aa5e",
+"jockey": "J.A.BATISTA",
+"trainer": "H.I.MCMAHON",
+"weight_kg": 56.0,
+"last6": "4-213-86",
+"hp": 58,
+"draw": 4,
+"age": 4,
+"p_win": 0.1138,
+"p_top3": 0.3862,
+"rank": 5,
+"expected_pos": 3.87,
+"pos_dist": [
+0.114,
+0.129,
+0.144,
+0.183,
+0.245,
+0.186
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Son koşulardaki bitiriş sıraları belirgin şekilde zayıf."
+},
+{
+"horse_no": 6,
+"horse_name": "PINOTSLILGIRL (USA)",
+"horse_id": "5dd4881157cd",
+"jockey": "J.RAMOS",
+"trainer": "R.SANCHEZ- SALOMON",
+"weight_kg": 54.0,
+"last6": "411-115",
+"hp": 51,
+"draw": 6,
+"age": 5,
+"p_win": 0.0516,
+"p_top3": 0.1858,
+"rank": 6,
+"expected_pos": 4.9,
+"pos_dist": [
+0.05,
+0.061,
+0.075,
+0.106,
+0.174,
+0.534
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları biraz güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "BALLYCURRIN (USA)",
+"horse_id": "bbca3c7dd98e",
+"jockey": "A.CRUZ",
+"scratched": true
+},
+{
+"horse_no": 8,
+"horse_name": "INTEGRITY (USA)",
+"horse_id": "663f42e6732c",
+"jockey": "M.BURNHAM",
+"scratched": true
+}
+],
+"summary": "Model 5 numaralı BIG EARN (USA) atını öne çıkarıyor (kazanma olasılığı %25). 2 numaralı DOC'S MIRACLE (USA) (%22) favoriye yakın.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"5": 0.2496,
+"2": 0.2206,
+"1": 0.2126,
+"7": 0.1519,
+"4": 0.1138,
+"6": 0.0516
+}
+},
+{
+"race_id": "2026-12-06_LAURELPARKABD_6",
+"date": "2026-12-06",
+"track": "LaurelParkABD",
+"track_key": "LAURELPARKABD",
+"country": "ABD",
+"race_no": 6,
+"post_time": "22:28",
+"breed": "İngiliz",
+"race_type": "MAIDEN SATIŞ KOŞUSU Maiden/Dişi",
+"conditions": "MAIDEN SATIŞ KOŞUSU Maiden/Dişi, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 9,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 9,
+"horse_name": "KINDA KRAZY (USA)",
+"horse_id": "2c166c3c9f93",
+"jockey": "A.CRUZ",
+"trainer": "R.SANCHEZ- SALOMON",
+"weight_kg": 56.5,
+"last6": "232393",
+"hp": 60,
+"draw": 9,
+"age": 3,
+"p_win": 0.2794,
+"p_top3": 0.7149,
+"rank": 1,
+"expected_pos": 2.71,
+"pos_dist": [
+0.278,
+0.243,
+0.193,
+0.142,
+0.082,
+0.043,
+0.014,
+0.003,
+0.0
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 7,
+"horse_name": "LAW OF LORY (USA)",
+"horse_id": "cd4e81326225",
+"jockey": "M.CHUAN",
+"trainer": "J..NESS",
+"weight_kg": 56.5,
+"last6": "5743",
+"hp": 52,
+"draw": 7,
+"age": 3,
+"p_win": 0.2561,
+"p_top3": 0.6813,
+"rank": 2,
+"expected_pos": 2.84,
+"pos_dist": [
+0.253,
+0.235,
+0.194,
+0.149,
+0.099,
+0.05,
+0.017,
+0.003,
+0.001
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 2,
+"horse_name": "DARING DELIGHT (USA)",
+"horse_id": "35b87a785e9d",
+"jockey": "T.LYAPUSTINA",
+"trainer": "E.KJELSTRUP",
+"weight_kg": 57.0,
+"last6": "54-3325",
+"hp": 49,
+"draw": 2,
+"age": 4,
+"p_win": 0.1393,
+"p_top3": 0.45,
+"rank": 3,
+"expected_pos": 3.82,
+"pos_dist": [
+0.14,
+0.149,
+0.161,
+0.17,
+0.167,
+0.127,
+0.064,
+0.02,
+0.002
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "MAGGIE'S MOON (USA)",
+"horse_id": "d127c1c9f2f4",
+"jockey": "C.E.LOPEZ",
+"trainer": "D.R.DILODOVICOS.",
+"weight_kg": 56.5,
+"last6": "7264",
+"hp": 47,
+"draw": 5,
+"age": 3,
+"p_win": 0.1116,
+"p_top3": 0.3827,
+"rank": 4,
+"expected_pos": 4.18,
+"pos_dist": [
+0.109,
+0.126,
+0.148,
+0.163,
+0.174,
+0.151,
+0.09,
+0.033,
+0.005
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 1,
+"horse_name": "LAINEY JANE (USA)",
+"horse_id": "7003b8c82178",
+"jockey": "M.J.SANCHEZ",
+"trainer": "A.F.A.III",
+"weight_kg": 56.5,
+"last6": "5",
+"hp": 32,
+"draw": 1,
+"age": 3,
+"p_win": 0.1101,
+"p_top3": 0.3795,
+"rank": 5,
+"expected_pos": 4.19,
+"pos_dist": [
+0.115,
+0.124,
+0.141,
+0.161,
+0.174,
+0.154,
+0.09,
+0.036,
+0.006
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "draw",
+"label": "Start pozisyonu küçük bir artı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine pek uygun değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "FINAL MOMENT (USA)",
+"horse_id": "48d79acd9a07",
+"jockey": "Y.O.ORTIZ",
+"trainer": "C.B.PAYNE",
+"weight_kg": 55.0,
+"last6": "760068",
+"hp": 48,
+"draw": 4,
+"age": 3,
+"p_win": 0.0522,
+"p_top3": 0.1943,
+"rank": 6,
+"expected_pos": 5.48,
+"pos_dist": [
+0.053,
+0.062,
+0.079,
+0.101,
+0.138,
+0.2,
+0.201,
+0.126,
+0.04
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde. Son koşulardaki bitiriş sıraları belirgin şekilde zayıf."
+},
+{
+"horse_no": 10,
+"horse_name": "ROSIE'S FORTUNE (USA)",
+"horse_id": "bb93ba6b9600",
+"jockey": "R.RODRIGUEZ",
+"trainer": "I.G.FLORES",
+"weight_kg": 53.5,
+"last6": "864000",
+"hp": 29,
+"draw": 10,
+"age": 3,
+"p_win": 0.0243,
+"p_top3": 0.0914,
+"rank": 7,
+"expected_pos": 6.74,
+"pos_dist": [
+0.025,
+0.027,
+0.04,
+0.052,
+0.075,
+0.125,
+0.223,
+0.257,
+0.177
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "IT WAS ONLY A KISS (USA)",
+"horse_id": "c7ddd4cd0155",
+"jockey": "M.BURNHAM",
+"trainer": "C.A.FROCK",
+"weight_kg": 55.0,
+"last6": "95303",
+"hp": 20,
+"draw": 3,
+"age": 3,
+"p_win": 0.0158,
+"p_top3": 0.0599,
+"rank": 8,
+"expected_pos": 7.33,
+"pos_dist": [
+0.015,
+0.019,
+0.026,
+0.036,
+0.053,
+0.084,
+0.17,
+0.284,
+0.313
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 8,
+"horse_name": "CALL ME RED (USA)",
+"horse_id": "148be49cf833",
+"jockey": "C.MALDONADO",
+"trainer": "B.L.PLUMMER",
+"weight_kg": 57.0,
+"last6": "00",
+"hp": 31,
+"draw": 8,
+"age": 5,
+"p_win": 0.0114,
+"p_top3": 0.0459,
+"rank": 9,
+"expected_pos": 7.71,
+"pos_dist": [
+0.013,
+0.015,
+0.018,
+0.026,
+0.037,
+0.067,
+0.131,
+0.238,
+0.455
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "I'M CHILL (USA)",
+"horse_id": "59eca3078ddf",
+"jockey": "J.BARBOSA",
+"scratched": true
+},
+{
+"horse_no": 11,
+"horse_name": "PAYNTED BY NANCY (USA)",
+"horse_id": "18c0898a3114",
+"jockey": "L.M.BRICENO",
+"scratched": true
+}
+],
+"summary": "Modelin favorisi 9 numaralı KINDA KRAZY (USA) (kazanma olasılığı %28). 7 numaralı LAW OF LORY (USA) (%26) favoriye yakın. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"9": 0.2794,
+"7": 0.2561,
+"2": 0.1393,
+"5": 0.1116,
+"1": 0.1101,
+"4": 0.0522,
+"10": 0.0243,
+"3": 0.0158,
+"8": 0.0114
+}
+},
+{
+"race_id": "2026-12-06_LAURELPARKABD_7",
+"date": "2026-12-06",
+"track": "LaurelParkABD",
+"track_key": "LAURELPARKABD",
+"country": "ABD",
+"race_no": 7,
+"post_time": "22:57",
+"breed": "İngiliz",
+"race_type": "Şartlı",
+"conditions": "Şartlı, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1400,
+"surface": "Kum",
+"field_size": 5,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 7,
+"horse_name": "PLAYA DEL MAR (USA)",
+"horse_id": "31f1d8b8b8c0",
+"jockey": "J.TOLEDO",
+"trainer": "L..RICE",
+"weight_kg": 56.0,
+"last6": "211436",
+"hp": 89,
+"draw": 8,
+"age": 4,
+"p_win": 0.3177,
+"p_top3": 0.7854,
+"rank": 1,
+"expected_pos": 2.4,
+"pos_dist": [
+0.313,
+0.266,
+0.207,
+0.139,
+0.076
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline uyuyor.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın çok belirgin şekilde üzerinde. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 2,
+"horse_name": "CHATHAM UP (USA)",
+"horse_id": "3f5f3c940f90",
+"jockey": "C.E.LOPEZ",
+"trainer": "B.T.RUSSELL",
+"weight_kg": 56.0,
+"last6": "152",
+"hp": 83,
+"draw": 2,
+"age": 4,
+"p_win": 0.2205,
+"p_top3": 0.6593,
+"rank": 2,
+"expected_pos": 2.83,
+"pos_dist": [
+0.219,
+0.222,
+0.218,
+0.196,
+0.145
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline uyuyor.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Koşu koşulları atın profiline uyuyor. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "SURGICAL PRECISION (USA)",
+"horse_id": "901dc5bfc29c",
+"jockey": "S.RUSSELL",
+"trainer": "B.T.RUSSELL",
+"weight_kg": 56.0,
+"last6": "1-252",
+"hp": 82,
+"draw": 7,
+"age": 4,
+"p_win": 0.172,
+"p_top3": 0.5636,
+"rank": 3,
+"expected_pos": 3.13,
+"pos_dist": [
+0.173,
+0.184,
+0.207,
+0.216,
+0.22
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "READY AS EVER (USA)",
+"horse_id": "b0d7e4103ce3",
+"jockey": "M.J.SANCHEZ",
+"trainer": "J..NESS",
+"weight_kg": 56.0,
+"last6": "113622",
+"hp": 80,
+"draw": 1,
+"age": 5,
+"p_win": 0.1511,
+"p_top3": 0.5099,
+"rank": 4,
+"expected_pos": 3.28,
+"pos_dist": [
+0.153,
+0.171,
+0.186,
+0.226,
+0.264
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "race_conditions",
+"label": "Koşu şartları aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın belirgin şekilde altında."
+},
+{
+"horse_no": 3,
+"horse_name": "BRIGHTSHININGLIGHT (USA)",
+"horse_id": "87d4f956a467",
+"jockey": "T.LYAPUSTINA",
+"trainer": "E.KJELSTRUP",
+"weight_kg": 56.0,
+"last6": "225232",
+"hp": 82,
+"draw": 3,
+"age": 4,
+"p_win": 0.1387,
+"p_top3": 0.4818,
+"rank": 5,
+"expected_pos": 3.37,
+"pos_dist": [
+0.142,
+0.157,
+0.182,
+0.224,
+0.294
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 4,
+"horse_name": "FIGHTERTOWN (USA)",
+"horse_id": "309f0295e0d3",
+"jockey": "J.R.J.",
+"scratched": true
+},
+{
+"horse_no": 5,
+"horse_name": "CENTER (USA)",
+"horse_id": "858cfb830189",
+"jockey": "J.BARBOSA",
+"scratched": true
+},
+{
+"horse_no": 8,
+"horse_name": "PLENTYOF ROGUE (USA)",
+"horse_id": "0983c5527b46",
+"jockey": "W.HO",
+"scratched": true
+},
+{
+"horse_no": 9,
+"horse_name": "KERNESS K (USA)",
+"horse_id": "b3454e54253d",
+"jockey": "M.CHUAN",
+"scratched": true
+}
+],
+"summary": "Model 7 numaralı PLAYA DEL MAR (USA) atını öne çıkarıyor (kazanma olasılığı %32). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"7": 0.3177,
+"2": 0.2205,
+"6": 0.172,
+"1": 0.1511,
+"3": 0.1387
+}
+},
+{
+"race_id": "2026-12-06_LAURELPARKABD_8",
+"date": "2026-12-06",
+"track": "LaurelParkABD",
+"track_key": "LAURELPARKABD",
+"country": "ABD",
+"race_no": 8,
+"post_time": "23:26",
+"breed": "İngiliz",
+"race_type": "MAIDEN SATIŞ KOŞUSU Maiden",
+"conditions": "MAIDEN SATIŞ KOŞUSU Maiden, 2 Yaşlı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Kum",
+"field_size": 5,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 6,
+"horse_name": "UNIQUENESS (USA)",
+"horse_id": "14c3b1346cf3",
+"jockey": "M.CHUAN",
+"trainer": "J..NESS",
+"weight_kg": 55.5,
+"last6": "254422",
+"hp": 45,
+"draw": 6,
+"age": 2,
+"p_win": 0.5565,
+"p_top3": 0.9559,
+"rank": 1,
+"expected_pos": 1.66,
+"pos_dist": [
+0.552,
+0.286,
+0.118,
+0.037,
+0.007
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 3,
+"horse_name": "FOLLOW MY HART (USA)",
+"horse_id": "72043a4917dc",
+"jockey": "L.M.BRICENO",
+"trainer": "M.J.TROMBETTA",
+"weight_kg": 52.0,
+"last6": "5",
+"hp": 0,
+"draw": 3,
+"age": 2,
+"p_win": 0.1504,
+"p_top3": 0.6425,
+"rank": 2,
+"expected_pos": 2.95,
+"pos_dist": [
+0.148,
+0.237,
+0.257,
+0.226,
+0.131
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "race_conditions",
+"label": "Koşu şartları aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 2,
+"horse_name": "GAEL MY BOY (USA)",
+"horse_id": "37235fc08956",
+"jockey": "E.VILLASMIL",
+"trainer": "P.NAZARIO",
+"weight_kg": 55.5,
+"last6": "570",
+"hp": 31,
+"draw": 2,
+"age": 2,
+"p_win": 0.1264,
+"p_top3": 0.5792,
+"rank": 3,
+"expected_pos": 3.14,
+"pos_dist": [
+0.13,
+0.202,
+0.248,
+0.241,
+0.18
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Sınıf değişimi atın lehine. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "BOURBONONTHEPORCH (USA)",
+"horse_id": "5c1de5ef9b50",
+"jockey": "K.GOMEZ",
+"trainer": "K.M.COX",
+"weight_kg": 55.5,
+"last6": "97",
+"hp": 39,
+"draw": 7,
+"age": 2,
+"p_win": 0.1044,
+"p_top3": 0.4991,
+"rank": 4,
+"expected_pos": 3.35,
+"pos_dist": [
+0.105,
+0.171,
+0.223,
+0.266,
+0.235
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "NOT FORGOTTEN (USA)",
+"horse_id": "6f707e34d4b8",
+"jockey": "Y.O.ORTIZ",
+"trainer": "K.C.BONIFACE",
+"weight_kg": 55.5,
+"last6": "9",
+"hp": 34,
+"draw": 4,
+"age": 2,
+"p_win": 0.0624,
+"p_top3": 0.3232,
+"rank": 5,
+"expected_pos": 3.89,
+"pos_dist": [
+0.065,
+0.104,
+0.154,
+0.23,
+0.447
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "SPEED FOCUSED (USA)",
+"horse_id": "704212b886a8",
+"jockey": "C.E.LOPEZ",
+"scratched": true
+},
+{
+"horse_no": 5,
+"horse_name": "ZACK THE GREY (USA)",
+"horse_id": "3c9e3a88f1df",
+"jockey": "M.J.SANCHEZ",
+"scratched": true
+}
+],
+"summary": "Modelin favorisi 6 numaralı UNIQUENESS (USA) (kazanma olasılığı %56). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı. Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"6": 0.5565,
+"3": 0.1504,
+"2": 0.1264,
+"7": 0.1044,
+"4": 0.0624
+}
+},
+{
+"race_id": "2026-12-06_SANISIDROARJANTIN_1",
+"date": "2026-12-06",
+"track": "SanIsidroArjantin",
+"track_key": "SANISIDROARJANTIN",
+"country": "Arjantin",
+"race_no": 1,
+"post_time": "22:22",
+"breed": "İngiliz",
+"race_type": "Şartlı/Erkek",
+"conditions": "Şartlı/Erkek, 3 Yaşlı İngilizler, kg",
+"distance_m": 1000,
+"surface": "Çim",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 6,
+"horse_name": "LUNATICO PASS (ARG)",
+"horse_id": "198d8cb90249",
+"jockey": "I.MONASTEROLO",
+"trainer": "E.G.ACCOSANO",
+"weight_kg": 58.0,
+"last6": "21182",
+"hp": 0,
+"draw": 6,
+"age": 3,
+"p_win": 0.2164,
+"p_top3": 0.5835,
+"rank": 1,
+"expected_pos": 3.28,
+"pos_dist": [
+0.215,
+0.197,
+0.171,
+0.149,
+0.117,
+0.087,
+0.047,
+0.015
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "ATOMICO PASS (ARG)",
+"horse_id": "63cc654542bb",
+"jockey": "F.M.CORIA",
+"trainer": "M.D.P.DUARTE",
+"weight_kg": 56.0,
+"last6": "22151",
+"hp": 0,
+"draw": 2,
+"age": 3,
+"p_win": 0.1728,
+"p_top3": 0.5031,
+"rank": 2,
+"expected_pos": 3.68,
+"pos_dist": [
+0.171,
+0.168,
+0.164,
+0.149,
+0.136,
+0.109,
+0.072,
+0.031
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 8,
+"horse_name": "MASHAL (ARG)",
+"horse_id": "9ca1428f01ef",
+"jockey": "M.J.VALLE",
+"trainer": "J.I.MINGONI",
+"weight_kg": 53.0,
+"last6": "12",
+"hp": 0,
+"draw": 8,
+"age": 3,
+"p_win": 0.1437,
+"p_top3": 0.4373,
+"rank": 3,
+"expected_pos": 4.01,
+"pos_dist": [
+0.144,
+0.149,
+0.145,
+0.147,
+0.142,
+0.13,
+0.096,
+0.048
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde pek başarılı değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "NOVEMBER RAIN (ARG)",
+"horse_id": "7b87d38ea669",
+"jockey": "B.R.ENRIQUE",
+"trainer": "F.G.RETAMOSO",
+"weight_kg": 58.0,
+"last6": "11504",
+"hp": 0,
+"draw": 1,
+"age": 3,
+"p_win": 0.1391,
+"p_top3": 0.42,
+"rank": 4,
+"expected_pos": 4.1,
+"pos_dist": [
+0.136,
+0.14,
+0.144,
+0.144,
+0.145,
+0.134,
+0.106,
+0.051
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenörünün son dönem başarısı belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "IN MATIC (ARG)",
+"horse_id": "b3c672343127",
+"jockey": "L.M.RECUERO",
+"trainer": "C.G.IFRAN",
+"weight_kg": 56.0,
+"last6": "211",
+"hp": 0,
+"draw": 5,
+"age": 3,
+"p_win": 0.1371,
+"p_top3": 0.4193,
+"rank": 5,
+"expected_pos": 4.1,
+"pos_dist": [
+0.14,
+0.139,
+0.14,
+0.142,
+0.142,
+0.139,
+0.11,
+0.048
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "BASKO SOY (ARG)",
+"horse_id": "10ba20fc1e59",
+"jockey": "R.F.TONANEZ",
+"trainer": "H.M.PEREZ",
+"weight_kg": 53.0,
+"last6": "1",
+"hp": 0,
+"draw": 3,
+"age": 3,
+"p_win": 0.0987,
+"p_top3": 0.3191,
+"rank": 6,
+"expected_pos": 4.71,
+"pos_dist": [
+0.1,
+0.106,
+0.113,
+0.124,
+0.142,
+0.156,
+0.157,
+0.102
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre çok belirgin şekilde düşük.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "LONDON PRIDE (ARG)",
+"horse_id": "8963b982591e",
+"jockey": "K.BANEGAS",
+"trainer": "A.G.RODRIGUEZV.",
+"weight_kg": 53.0,
+"last6": "7217",
+"hp": 0,
+"draw": 4,
+"age": 3,
+"p_win": 0.052,
+"p_top3": 0.1787,
+"rank": 7,
+"expected_pos": 5.85,
+"pos_dist": [
+0.054,
+0.056,
+0.069,
+0.08,
+0.096,
+0.132,
+0.218,
+0.295
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında ön sıralara pek yaklaşamamış. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 7,
+"horse_name": "BEST SELLER (ARG)",
+"horse_id": "f0fa2467c43a",
+"jockey": "R.A.AGUIRRE",
+"trainer": "G.J.F.SANTILLANDON.",
+"weight_kg": 53.0,
+"last6": "593185",
+"hp": 0,
+"draw": 7,
+"age": 3,
+"p_win": 0.04,
+"p_top3": 0.1389,
+"rank": 8,
+"expected_pos": 6.26,
+"pos_dist": [
+0.041,
+0.044,
+0.054,
+0.064,
+0.079,
+0.115,
+0.194,
+0.409
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf. Az geçmişi olduğu için bu atın tahmini belirsiz."
+}
+],
+"summary": "Modelin favorisi 6 numaralı LUNATICO PASS (ARG) (kazanma olasılığı %22). İlk iki at birbirine yakın görülüyor (2 numaralı ATOMICO PASS (ARG): %17). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"6": 0.2164,
+"2": 0.1728,
+"8": 0.1437,
+"1": 0.1391,
+"5": 0.1371,
+"3": 0.0987,
+"4": 0.052,
+"7": 0.04
+}
+},
+{
+"race_id": "2026-12-06_SANISIDROARJANTIN_2",
+"date": "2026-12-06",
+"track": "SanIsidroArjantin",
+"track_key": "SANISIDROARJANTIN",
+"country": "Arjantin",
+"race_no": 2,
+"post_time": "22:50",
+"breed": "İngiliz",
+"race_type": "Şartlı/Dişi",
+"conditions": "Şartlı/Dişi, 4 Yaşlı İngilizler, kg",
+"distance_m": 1000,
+"surface": "Çim",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "DONA CUCHA (ARG)",
+"horse_id": "37dc96f1f1ef",
+"jockey": "M.J.VALLE",
+"trainer": "L.A.MAZZULLA",
+"weight_kg": 57.0,
+"last6": "383311",
+"hp": 0,
+"draw": 3,
+"age": 4,
+"p_win": 0.2489,
+"p_top3": 0.6784,
+"rank": 1,
+"expected_pos": 2.81,
+"pos_dist": [
+0.248,
+0.229,
+0.201,
+0.159,
+0.111,
+0.051
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "LIVE IT UP (ARG)",
+"horse_id": "16fa5e120610",
+"jockey": "I.MONASTEROLO",
+"trainer": "E.G.ACCOSANO",
+"weight_kg": 54.0,
+"last6": "116323",
+"hp": 0,
+"draw": 5,
+"age": 4,
+"p_win": 0.222,
+"p_top3": 0.6256,
+"rank": 2,
+"expected_pos": 2.99,
+"pos_dist": [
+0.218,
+0.209,
+0.198,
+0.178,
+0.131,
+0.065
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine pek uygun değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 1,
+"horse_name": "STRALDINA (ARG)",
+"horse_id": "ac72c8a2e83b",
+"jockey": "K.BANEGAS",
+"trainer": "C.P.VILLABONA",
+"weight_kg": 54.0,
+"last6": "131",
+"hp": 0,
+"draw": 1,
+"age": 4,
+"p_win": 0.2132,
+"p_top3": 0.6208,
+"rank": 3,
+"expected_pos": 3.02,
+"pos_dist": [
+0.215,
+0.211,
+0.195,
+0.173,
+0.133,
+0.074
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "MUJER PERDIDA (ARG)",
+"horse_id": "d797886a72bd",
+"jockey": "B.R.ENRIQUE",
+"trainer": "F.G.RETAMOSO",
+"weight_kg": 54.0,
+"last6": "856183",
+"hp": 0,
+"draw": 4,
+"age": 4,
+"p_win": 0.1465,
+"p_top3": 0.4807,
+"rank": 4,
+"expected_pos": 3.53,
+"pos_dist": [
+0.152,
+0.159,
+0.17,
+0.187,
+0.19,
+0.142
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde başarılı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Babasının yavruları bu zeminde başarılı. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "DESCONFIADA INC (ARG)",
+"horse_id": "d24d4c71e6bd",
+"jockey": "O.A.ALDERETE",
+"trainer": "E.G.ACCOSANO",
+"weight_kg": 54.0,
+"last6": "015217",
+"hp": 0,
+"draw": 2,
+"age": 4,
+"p_win": 0.085,
+"p_top3": 0.2994,
+"rank": 5,
+"expected_pos": 4.31,
+"pos_dist": [
+0.086,
+0.095,
+0.118,
+0.152,
+0.218,
+0.33
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı biraz yüksek. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 6,
+"horse_name": "SIZZLING HOT (ARG)",
+"horse_id": "8a47ab20d04b",
+"jockey": "S.GIL",
+"trainer": "E.G.ACCOSANO",
+"weight_kg": 54.0,
+"last6": "133853",
+"hp": 0,
+"draw": 6,
+"age": 4,
+"p_win": 0.0843,
+"p_top3": 0.2952,
+"rank": 6,
+"expected_pos": 4.34,
+"pos_dist": [
+0.081,
+0.097,
+0.117,
+0.15,
+0.217,
+0.337
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük."
+}
+],
+"summary": "Model 3 numaralı DONA CUCHA (ARG) atını öne çıkarıyor (kazanma olasılığı %25). 5 numaralı LIVE IT UP (ARG) (%22) favoriye yakın. Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.2489,
+"5": 0.222,
+"1": 0.2132,
+"4": 0.1465,
+"2": 0.085,
+"6": 0.0843
+}
+},
+{
+"race_id": "2026-12-06_SANISIDROARJANTIN_3",
+"date": "2026-12-06",
+"track": "SanIsidroArjantin",
+"track_key": "SANISIDROARJANTIN",
+"country": "Arjantin",
+"race_no": 3,
+"post_time": "23:20",
+"breed": "İngiliz",
+"race_type": "Handikap",
+"conditions": "Handikap, 4 ve Yukarı İngilizler, kg",
+"distance_m": 1300,
+"surface": "Kum",
+"field_size": 10,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 5,
+"horse_name": "EL INTERVENTOR (ARG)",
+"horse_id": "bc58cbc88a39",
+"jockey": "P.D.CARRIZO",
+"trainer": "J.C.BORDA",
+"weight_kg": 58.5,
+"last6": "121131",
+"hp": 0,
+"draw": 5,
+"age": 5,
+"p_win": 0.3014,
+"p_top3": 0.7023,
+"rank": 1,
+"expected_pos": 2.81,
+"pos_dist": [
+0.298,
+0.232,
+0.173,
+0.124,
+0.082,
+0.048,
+0.027,
+0.013,
+0.004,
+0.001
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü."
+},
+{
+"horse_no": 7,
+"horse_name": "DESPACITO (ARG)",
+"horse_id": "36e770736aa2",
+"jockey": "F.M.CORIA",
+"trainer": "N.I.PERIGA",
+"weight_kg": 60.5,
+"last6": "724392",
+"hp": 0,
+"draw": 7,
+"age": 9,
+"p_win": 0.1495,
+"p_top3": 0.4504,
+"rank": 2,
+"expected_pos": 4.12,
+"pos_dist": [
+0.151,
+0.151,
+0.148,
+0.142,
+0.121,
+0.103,
+0.085,
+0.057,
+0.03,
+0.011
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yaş ve takı durumu aleyhine."
+},
+{
+"horse_no": 8,
+"horse_name": "SENOR ROARKE (ARG)",
+"horse_id": "a9f096f5e514",
+"jockey": "R.M.ASERITO",
+"trainer": "M.I.RIZZA",
+"weight_kg": 55.5,
+"last6": "541211",
+"hp": 0,
+"draw": 8,
+"age": 5,
+"p_win": 0.1149,
+"p_top3": 0.3713,
+"rank": 3,
+"expected_pos": 4.65,
+"pos_dist": [
+0.119,
+0.125,
+0.127,
+0.128,
+0.123,
+0.119,
+0.102,
+0.081,
+0.052,
+0.022
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "CONCORD (ARG)",
+"horse_id": "5ac670f96032",
+"jockey": "A.M.GIANNETTI",
+"trainer": "R.M.VIVAS",
+"weight_kg": 57.5,
+"last6": "889463",
+"hp": 0,
+"draw": 3,
+"age": 5,
+"p_win": 0.0918,
+"p_top3": 0.3075,
+"rank": 4,
+"expected_pos": 5.16,
+"pos_dist": [
+0.093,
+0.102,
+0.113,
+0.117,
+0.121,
+0.118,
+0.113,
+0.103,
+0.077,
+0.044
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "BLACK STRIPES (ARG)",
+"horse_id": "83a82548d1ed",
+"jockey": "E.O.PAVON",
+"trainer": "C.P.VILLABONA",
+"weight_kg": 55.5,
+"last6": "241084",
+"hp": 0,
+"draw": 2,
+"age": 5,
+"p_win": 0.0796,
+"p_top3": 0.2692,
+"rank": 5,
+"expected_pos": 5.5,
+"pos_dist": [
+0.081,
+0.091,
+0.097,
+0.104,
+0.114,
+0.119,
+0.12,
+0.118,
+0.098,
+0.057
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Sınıf değişimi atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "ELABORATE (ARG)",
+"horse_id": "f993c16e01eb",
+"jockey": "J.L.PERALTA",
+"trainer": "E.D.JUAREZ",
+"weight_kg": 52.5,
+"last6": "652821",
+"hp": 0,
+"draw": 4,
+"age": 5,
+"p_win": 0.0785,
+"p_top3": 0.2624,
+"rank": 6,
+"expected_pos": 5.56,
+"pos_dist": [
+0.075,
+0.088,
+0.099,
+0.103,
+0.113,
+0.122,
+0.12,
+0.118,
+0.101,
+0.062
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Daha kolay koşulardan geliyor; sınıf yükseliyor."
+},
+{
+"horse_no": 1,
+"horse_name": "SOPLETE (ARG)",
+"horse_id": "5c3088855057",
+"jockey": "M.A.O.SOSA",
+"trainer": "O.F.FRAVEGA",
+"weight_kg": 55.5,
+"last6": "063115",
+"hp": 0,
+"draw": 1,
+"age": 5,
+"p_win": 0.0696,
+"p_top3": 0.2363,
+"rank": 7,
+"expected_pos": 5.81,
+"pos_dist": [
+0.07,
+0.08,
+0.086,
+0.096,
+0.111,
+0.113,
+0.124,
+0.122,
+0.117,
+0.08
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "draw",
+"label": "Start kutusu bu mesafe için elverişli.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Start kutusu bu mesafe için elverişli. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 10,
+"horse_name": "FANCY MODEL (ARG)",
+"horse_id": "d5a95b950b79",
+"jockey": "B.R.ENRIQUE",
+"trainer": "B.S.RIBOT",
+"weight_kg": 55.0,
+"last6": "346043",
+"hp": 0,
+"draw": 10,
+"age": 7,
+"p_win": 0.0414,
+"p_top3": 0.145,
+"rank": 8,
+"expected_pos": 6.96,
+"pos_dist": [
+0.042,
+0.048,
+0.056,
+0.064,
+0.077,
+0.09,
+0.108,
+0.135,
+0.17,
+0.211
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "age_sex_equipment",
+"label": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi."
+},
+{
+"horse_no": 6,
+"horse_name": "JARDIN SECRETO (ARG)",
+"horse_id": "c1d7c1f07f1e",
+"jockey": "W.PEREYRA",
+"trainer": "M.A.B.MEDINA",
+"weight_kg": 54.0,
+"last6": "371756",
+"hp": 0,
+"draw": 6,
+"age": 5,
+"p_win": 0.0394,
+"p_top3": 0.1371,
+"rank": 9,
+"expected_pos": 7.06,
+"pos_dist": [
+0.037,
+0.046,
+0.054,
+0.064,
+0.073,
+0.09,
+0.105,
+0.128,
+0.173,
+0.229
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 9,
+"horse_name": "QUEMETOMO (ARG)",
+"horse_id": "5dc48b64f793",
+"jockey": "R.A.AGUIRRE",
+"trainer": "A.A.BENITEZ",
+"weight_kg": 57.5,
+"last6": "741017",
+"hp": 0,
+"draw": 9,
+"age": 5,
+"p_win": 0.0338,
+"p_top3": 0.1186,
+"rank": 10,
+"expected_pos": 7.37,
+"pos_dist": [
+0.035,
+0.036,
+0.047,
+0.057,
+0.066,
+0.077,
+0.096,
+0.126,
+0.177,
+0.283
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+}
+],
+"summary": "Model 5 numaralı EL INTERVENTOR (ARG) atını öne çıkarıyor (kazanma olasılığı %30). Model favorisini rakiplerinden ayrışmış görüyor. Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"5": 0.3014,
+"7": 0.1495,
+"8": 0.1149,
+"3": 0.0918,
+"2": 0.0796,
+"4": 0.0785,
+"1": 0.0696,
+"10": 0.0414,
+"6": 0.0394,
+"9": 0.0338
+}
+},
+{
+"race_id": "2026-12-06_SANISIDROARJANTIN_4",
+"date": "2026-12-06",
+"track": "SanIsidroArjantin",
+"track_key": "SANISIDROARJANTIN",
+"country": "Arjantin",
+"race_no": 4,
+"post_time": "23:50",
+"breed": "İngiliz",
+"race_type": "Stakes",
+"conditions": "Stakes, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1400,
+"surface": "Çim",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 2,
+"horse_name": "EARTH DAY (ARG)",
+"horse_id": "6a8dea0e7340",
+"jockey": "O.A.ALDERETE",
+"trainer": "E.R.BORTULE",
+"weight_kg": 54.5,
+"last6": "221362",
+"hp": 0,
+"draw": 2,
+"age": 3,
+"p_win": 0.2608,
+"p_top3": 0.6721,
+"rank": 1,
+"expected_pos": 2.87,
+"pos_dist": [
+0.258,
+0.221,
+0.194,
+0.148,
+0.103,
+0.058,
+0.019
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 7,
+"horse_name": "MARRUECOS (ARG)",
+"horse_id": "a4a3da34a238",
+"jockey": "B.R.ENRIQUE",
+"trainer": "M.F.ALVAREZ",
+"weight_kg": 60.0,
+"last6": "262114",
+"hp": 0,
+"draw": 7,
+"age": 4,
+"p_win": 0.1899,
+"p_top3": 0.5614,
+"rank": 2,
+"expected_pos": 3.31,
+"pos_dist": [
+0.188,
+0.194,
+0.179,
+0.167,
+0.138,
+0.092,
+0.041
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 1,
+"horse_name": "ROY RIM (ARG)",
+"horse_id": "e75585e3f932",
+"jockey": "C.E.VELAZQUEZ",
+"trainer": "H.M.PEREZ",
+"weight_kg": 54.5,
+"last6": "121",
+"hp": 0,
+"draw": 1,
+"age": 3,
+"p_win": 0.175,
+"p_top3": 0.5251,
+"rank": 3,
+"expected_pos": 3.45,
+"pos_dist": [
+0.179,
+0.174,
+0.172,
+0.171,
+0.151,
+0.106,
+0.046
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "QUALICK (ARG)",
+"horse_id": "a56a079650ab",
+"jockey": "K.BANEGAS",
+"trainer": "C.P.VILLABONA",
+"weight_kg": 54.5,
+"last6": "3411",
+"hp": 0,
+"draw": 4,
+"age": 3,
+"p_win": 0.1544,
+"p_top3": 0.4873,
+"rank": 4,
+"expected_pos": 3.63,
+"pos_dist": [
+0.158,
+0.162,
+0.168,
+0.169,
+0.158,
+0.123,
+0.063
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "RIO NEW (ARG)",
+"horse_id": "73d16b804987",
+"jockey": "G.D.BORDA",
+"trainer": "A.VIGGIANO",
+"weight_kg": 60.0,
+"last6": "115555",
+"hp": 0,
+"draw": 6,
+"age": 5,
+"p_win": 0.1033,
+"p_top3": 0.3442,
+"rank": 5,
+"expected_pos": 4.32,
+"pos_dist": [
+0.102,
+0.115,
+0.127,
+0.147,
+0.174,
+0.194,
+0.141
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "class_change",
+"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı çok belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "EL ERNESTO (ARG)",
+"horse_id": "753b7711665d",
+"jockey": "K.E.MENDEZ",
+"trainer": "V.F.VILLANUEVAE.",
+"weight_kg": 60.0,
+"last6": "332315",
+"hp": 0,
+"draw": 3,
+"age": 7,
+"p_win": 0.0664,
+"p_top3": 0.2284,
+"rank": 6,
+"expected_pos": 5.01,
+"pos_dist": [
+0.065,
+0.076,
+0.087,
+0.111,
+0.153,
+0.228,
+0.279
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "MIS PADRES (ARG)",
+"horse_id": "e4385bcc806f",
+"jockey": "F.J.CORREA",
+"trainer": "C.B.CARRETTO",
+"weight_kg": 60.0,
+"last6": "341247",
+"hp": 0,
+"draw": 5,
+"age": 5,
+"p_win": 0.0502,
+"p_top3": 0.1815,
+"rank": 7,
+"expected_pos": 5.41,
+"pos_dist": [
+0.05,
+0.058,
+0.073,
+0.087,
+0.122,
+0.199,
+0.411
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlarında ön sıralara pek yaklaşamamış. Az geçmişi olduğu için bu atın tahmini belirsiz."
+}
+],
+"summary": "Modelin favorisi 2 numaralı EARTH DAY (ARG) (kazanma olasılığı %26). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"2": 0.2608,
+"7": 0.1899,
+"1": 0.175,
+"4": 0.1544,
+"6": 0.1033,
+"3": 0.0664,
+"5": 0.0502
+}
+},
+{
+"race_id": "2026-12-06_WOODBINEKANADA_1",
+"date": "2026-12-06",
+"track": "WoodbineKanada",
+"track_key": "WOODBINEKANADA",
+"country": "Kanada",
+"race_no": 1,
+"post_time": "22:03",
+"breed": "İngiliz",
+"race_type": "MAIDEN OPSİYONEL SATIŞ KOŞUSU Maiden",
+"conditions": "MAIDEN OPSİYONEL SATIŞ KOŞUSU Maiden, 2 Yaşlı İngilizler, kg",
+"distance_m": 1300,
+"surface": "Tapeta",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "MY JUSTYN THYME (CAN)",
+"horse_id": "e29a3b9cbfdf",
+"jockey": "X.FORDE",
+"trainer": "C.GRANT",
+"weight_kg": 53.5,
+"last6": "654744",
+"hp": 47,
+"draw": 1,
+"age": 2,
+"p_win": 0.2912,
+"p_top3": 0.7154,
+"rank": 1,
+"expected_pos": 2.69,
+"pos_dist": [
+0.292,
+0.238,
+0.186,
+0.136,
+0.088,
+0.046,
+0.014
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 4,
+"horse_name": "CANADIAN SIGNATURE (CAN)",
+"horse_id": "846c7fb10128",
+"jockey": "D.MORAN",
+"trainer": "R.G.HAYASHI",
+"weight_kg": 53.5,
+"last6": null,
+"hp": 0,
+"draw": 4,
+"age": 2,
+"p_win": 0.1815,
+"p_top3": 0.5478,
+"rank": 2,
+"expected_pos": 3.39,
+"pos_dist": [
+0.183,
+0.188,
+0.177,
+0.164,
+0.136,
+0.1,
+0.052
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı çok belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "MARIETTA BABE (CAN)",
+"horse_id": "0e594da0d10d",
+"jockey": "C.DOUGLAS",
+"trainer": "A.R.KATRYAN",
+"weight_kg": 50.0,
+"last6": "784433",
+"hp": 36,
+"draw": 6,
+"age": 2,
+"p_win": 0.153,
+"p_top3": 0.4765,
+"rank": 3,
+"expected_pos": 3.69,
+"pos_dist": [
+0.152,
+0.16,
+0.164,
+0.166,
+0.156,
+0.127,
+0.075
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Antrenörünün son dönem başarısı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 2,
+"horse_name": "START RUNNING (USA)",
+"horse_id": "528579640d83",
+"jockey": "R.R.MARAGH",
+"trainer": "M.E.CASSE",
+"weight_kg": 55.0,
+"last6": "6",
+"hp": 26,
+"draw": 2,
+"age": 2,
+"p_win": 0.1339,
+"p_top3": 0.4304,
+"rank": 4,
+"expected_pos": 3.92,
+"pos_dist": [
+0.134,
+0.14,
+0.157,
+0.157,
+0.164,
+0.147,
+0.101
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "LOST IN THE FIGHT (USA)",
+"horse_id": "4b44bf44b56e",
+"jockey": "P.MORAN",
+"trainer": "P.MCENTEE",
+"weight_kg": 55.0,
+"last6": "70805",
+"hp": 34,
+"draw": 3,
+"age": 2,
+"p_win": 0.0997,
+"p_top3": 0.3337,
+"rank": 5,
+"expected_pos": 4.41,
+"pos_dist": [
+0.1,
+0.109,
+0.125,
+0.145,
+0.165,
+0.184,
+0.172
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde başarılı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "CANDYCREST (CAN)",
+"horse_id": "e041b1c2fb18",
+"jockey": "J.CRAWFORD",
+"trainer": "S.MARTIN",
+"weight_kg": 53.5,
+"last6": "67",
+"hp": 35,
+"draw": 5,
+"age": 2,
+"p_win": 0.0721,
+"p_top3": 0.2522,
+"rank": 6,
+"expected_pos": 4.93,
+"pos_dist": [
+0.071,
+0.085,
+0.096,
+0.115,
+0.144,
+0.198,
+0.29
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde. Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "SHAMAN DOLL (CAN)",
+"horse_id": "98821ed75445",
+"jockey": "I.E.MOSQUEIRA",
+"trainer": "S..BRYANT",
+"weight_kg": 52.0,
+"last6": null,
+"hp": 0,
+"draw": 7,
+"age": 2,
+"p_win": 0.0685,
+"p_top3": 0.2441,
+"rank": 7,
+"expected_pos": 4.97,
+"pos_dist": [
+0.068,
+0.08,
+0.095,
+0.116,
+0.147,
+0.198,
+0.295
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenörünün son dönem başarısı biraz yüksek. Az geçmişi olduğu için bu atın tahmini belirsiz."
+}
+],
+"summary": "Modelin favorisi 1 numaralı MY JUSTYN THYME (CAN) (kazanma olasılığı %29). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2912,
+"4": 0.1815,
+"6": 0.153,
+"2": 0.1339,
+"3": 0.0997,
+"5": 0.0721,
+"7": 0.0685
+}
+},
+{
+"race_id": "2026-12-06_WOODBINEKANADA_2",
+"date": "2026-12-06",
+"track": "WoodbineKanada",
+"track_key": "WOODBINEKANADA",
+"country": "Kanada",
+"race_no": 2,
+"post_time": "22:32",
+"breed": "İngiliz",
+"race_type": "SATIŞ KOŞUSU Şartlı",
+"conditions": "SATIŞ KOŞUSU Şartlı, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Tapeta",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 8,
+"horse_name": "HOLIDAY SNOOZE (CAN)",
+"horse_id": "a5743299ff6a",
+"jockey": "R.MUNGER",
+"trainer": "D.YU",
+"weight_kg": 55.0,
+"last6": "334436",
+"hp": 82,
+"draw": 8,
+"age": 4,
+"p_win": 0.2398,
+"p_top3": 0.6324,
+"rank": 1,
+"expected_pos": 3.08,
+"pos_dist": [
+0.238,
+0.213,
+0.181,
+0.14,
+0.111,
+0.07,
+0.037,
+0.01
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "draw",
+"label": "Start pozisyonu küçük bir eksi.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Start pozisyonu küçük bir eksi."
+},
+{
+"horse_no": 3,
+"horse_name": "KING ROSSO (CAN)",
+"horse_id": "90d8ce5c360a",
+"jockey": "F.AEBLY",
+"trainer": "K.PALMER",
+"weight_kg": 55.0,
+"last6": "533632",
+"hp": 76,
+"draw": 3,
+"age": 5,
+"p_win": 0.1758,
+"p_top3": 0.5171,
+"rank": 2,
+"expected_pos": 3.6,
+"pos_dist": [
+0.179,
+0.17,
+0.168,
+0.153,
+0.129,
+0.111,
+0.066,
+0.023
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü."
+},
+{
+"horse_no": 7,
+"horse_name": "SILVER RALEIGH (USA)",
+"horse_id": "36057d4c523f",
+"jockey": "J.L.CAMPOS",
+"trainer": "R.L.MORDEN",
+"weight_kg": 55.0,
+"last6": "332144",
+"hp": 79,
+"draw": 7,
+"age": 6,
+"p_win": 0.1533,
+"p_top3": 0.4627,
+"rank": 3,
+"expected_pos": 3.86,
+"pos_dist": [
+0.153,
+0.155,
+0.155,
+0.151,
+0.143,
+0.121,
+0.086,
+0.037
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Sınıf değişimi atın aleyhine."
+},
+{
+"horse_no": 2,
+"horse_name": "CONNOR (CAN)",
+"horse_id": "f6b0c39bda23",
+"jockey": "P.MORAN",
+"trainer": "J..CAREY",
+"weight_kg": 55.0,
+"last6": "953104",
+"hp": 74,
+"draw": 2,
+"age": 5,
+"p_win": 0.1484,
+"p_top3": 0.4513,
+"rank": 4,
+"expected_pos": 3.9,
+"pos_dist": [
+0.147,
+0.152,
+0.152,
+0.155,
+0.147,
+0.123,
+0.086,
+0.037
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın biraz altında."
+},
+{
+"horse_no": 1,
+"horse_name": "LOST STAR (USA)",
+"horse_id": "74f6a253d986",
+"jockey": "J.ANDERSON",
+"trainer": "M.A.PATERSON",
+"weight_kg": 55.0,
+"last6": "201323",
+"hp": 71,
+"draw": 1,
+"age": 5,
+"p_win": 0.1152,
+"p_top3": 0.3614,
+"rank": 5,
+"expected_pos": 4.4,
+"pos_dist": [
+0.113,
+0.117,
+0.131,
+0.143,
+0.149,
+0.152,
+0.126,
+0.068
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "draw",
+"label": "Start pozisyonu küçük bir artı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "FUN FELLA (CAN)",
+"horse_id": "7ba33d35d49d",
+"jockey": "E.WILSON",
+"trainer": "S.ATTARD",
+"weight_kg": 56.0,
+"last6": "603461",
+"hp": 72,
+"draw": 4,
+"age": 4,
+"p_win": 0.0758,
+"p_top3": 0.2556,
+"rank": 6,
+"expected_pos": 5.14,
+"pos_dist": [
+0.078,
+0.085,
+0.093,
+0.107,
+0.131,
+0.163,
+0.197,
+0.147
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı biraz yüksek. Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "BOWMAN'S RUN (CAN)",
+"horse_id": "c362a9321e47",
+"jockey": "D.MORAN",
+"trainer": "J.P.L.J.",
+"weight_kg": 55.0,
+"last6": "414937",
+"hp": 77,
+"draw": 6,
+"age": 5,
+"p_win": 0.0559,
+"p_top3": 0.1923,
+"rank": 7,
+"expected_pos": 5.66,
+"pos_dist": [
+0.055,
+0.064,
+0.073,
+0.091,
+0.111,
+0.144,
+0.218,
+0.245
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf."
+},
+{
+"horse_no": 5,
+"horse_name": "QUIET VISTA (CAN)",
+"horse_id": "36b0cc592dcb",
+"jockey": "D.FUKUMOTO",
+"trainer": "A.J.CAMERON",
+"weight_kg": 55.0,
+"last6": "717-657",
+"hp": 69,
+"draw": 5,
+"age": 6,
+"p_win": 0.0357,
+"p_top3": 0.1271,
+"rank": 8,
+"expected_pos": 6.36,
+"pos_dist": [
+0.037,
+0.042,
+0.048,
+0.06,
+0.079,
+0.115,
+0.184,
+0.435
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf."
+}
+],
+"summary": "Model 8 numaralı HOLIDAY SNOOZE (CAN) atını öne çıkarıyor (kazanma olasılığı %24).",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"8": 0.2398,
+"3": 0.1758,
+"7": 0.1533,
+"2": 0.1484,
+"1": 0.1152,
+"4": 0.0758,
+"6": 0.0559,
+"5": 0.0357
+}
+},
+{
+"race_id": "2026-12-06_WOODBINEKANADA_3",
+"date": "2026-12-06",
+"track": "WoodbineKanada",
+"track_key": "WOODBINEKANADA",
+"country": "Kanada",
+"race_no": 3,
+"post_time": "23:01",
+"breed": "İngiliz",
+"race_type": "MAIDEN OPSİYONEL SATIŞ KOŞUSU Maiden",
+"conditions": "MAIDEN OPSİYONEL SATIŞ KOŞUSU Maiden, 2 Yaşlı İngilizler, kg",
+"distance_m": 1400,
+"surface": "Tapeta",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": true,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 2,
+"horse_name": "WINNING WIZARD (CAN)",
+"horse_id": "a0916294aa68",
+"jockey": "P.MORAN",
+"trainer": "K..ATTARD",
+"weight_kg": 53.5,
+"last6": "2",
+"hp": 68,
+"draw": 2,
+"age": 2,
+"p_win": 0.3111,
+"p_top3": 0.7411,
+"rank": 1,
+"expected_pos": 2.59,
+"pos_dist": [
+0.308,
+0.243,
+0.191,
+0.128,
+0.079,
+0.04,
+0.011
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "FLATTER SPUN (CAN)",
+"horse_id": "cafcabbebbe4",
+"jockey": "L.R.REYES",
+"trainer": "K..ATTARD",
+"weight_kg": 53.5,
+"last6": "3",
+"hp": 60,
+"draw": 3,
+"age": 2,
+"p_win": 0.1708,
+"p_top3": 0.5232,
+"rank": 2,
+"expected_pos": 3.5,
+"pos_dist": [
+0.171,
+0.173,
+0.179,
+0.168,
+0.14,
+0.11,
+0.058
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 8,
+"horse_name": "MY JAXSON STORM (CAN)",
+"horse_id": "2cdb2f6efdc6",
+"jockey": "X.FORDE",
+"trainer": "C.GRANT",
+"weight_kg": 53.5,
+"last6": "42",
+"hp": 59,
+"draw": 8,
+"age": 2,
+"p_win": 0.1312,
+"p_top3": 0.4323,
+"rank": 3,
+"expected_pos": 3.9,
+"pos_dist": [
+0.129,
+0.15,
+0.153,
+0.165,
+0.16,
+0.144,
+0.099
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "AVIE'S HOLIDAY (CAN)",
+"horse_id": "601bebb7b173",
+"jockey": "C.DOUGLAS",
+"trainer": "J..CARROLL",
+"weight_kg": 51.5,
+"last6": null,
+"hp": 0,
+"draw": 1,
+"age": 2,
+"p_win": 0.1298,
+"p_top3": 0.4247,
+"rank": 4,
+"expected_pos": 3.94,
+"pos_dist": [
+0.134,
+0.141,
+0.149,
+0.157,
+0.166,
+0.153,
+0.1
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Az geçmişi olduğu için bu atın tahmini belirsiz."
+},
+{
+"horse_no": 6,
+"horse_name": "AUTHENTIC GOLD (USA)",
+"horse_id": "271d1e8e6c38",
+"jockey": "R.M.HERNANDEZ",
+"trainer": "K.VASSILIEVA",
+"weight_kg": 55.0,
+"last6": "90327",
+"hp": 58,
+"draw": 6,
+"age": 2,
+"p_win": 0.128,
+"p_top3": 0.4159,
+"rank": 5,
+"expected_pos": 3.97,
+"pos_dist": [
+0.128,
+0.141,
+0.146,
+0.161,
+0.167,
+0.153,
+0.104
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokeyinin son bir yıldaki başarı oranı belirgin şekilde yüksek. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 4,
+"horse_name": "ALPHA BOND (CAN)",
+"horse_id": "ae12359a17b0",
+"jockey": "D.Z.GASKIN",
+"trainer": "R.A.JONES",
+"weight_kg": 53.5,
+"last6": "236",
+"hp": 56,
+"draw": 4,
+"age": 2,
+"p_win": 0.0655,
+"p_top3": 0.2364,
+"rank": 6,
+"expected_pos": 5.01,
+"pos_dist": [
+0.066,
+0.079,
+0.091,
+0.114,
+0.148,
+0.198,
+0.303
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 7,
+"horse_name": "SPANISH DEVIL (CAN)",
+"horse_id": "b47eb3e74063",
+"jockey": "D.MORAN",
+"trainer": "F.HUARTE",
+"weight_kg": 53.5,
+"last6": null,
+"hp": 0,
+"draw": 7,
+"age": 2,
+"p_win": 0.0637,
+"p_top3": 0.2263,
+"rank": 7,
+"expected_pos": 5.09,
+"pos_dist": [
+0.063,
+0.073,
+0.09,
+0.107,
+0.139,
+0.203,
+0.325
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde altında. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "FATHER HARRIS (CAN)",
+"horse_id": "825cd95c6817",
+"jockey": "F.AEBLY",
+"scratched": true
+}
+],
+"summary": "Modelin favorisi 2 numaralı WINNING WIZARD (CAN) (kazanma olasılığı %31). Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı. Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"2": 0.3111,
+"3": 0.1708,
+"8": 0.1312,
+"1": 0.1298,
+"6": 0.128,
+"4": 0.0655,
+"7": 0.0637
+}
+},
+{
+"race_id": "2026-12-06_WOODBINEKANADA_4",
+"date": "2026-12-06",
+"track": "WoodbineKanada",
+"track_key": "WOODBINEKANADA",
+"country": "Kanada",
+"race_no": 4,
+"post_time": "23:30",
+"breed": "İngiliz",
+"race_type": "Maiden",
+"conditions": "Maiden, 2 Yaşlı İngilizler, kg",
+"distance_m": 1300,
+"surface": "Tapeta",
+"field_size": 7,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "az_veri",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 4,
+"horse_name": "BIG TUNA (USA)",
+"horse_id": "f0ec3bbd814e",
+"jockey": "R.MUNGER",
+"trainer": "J..MATTINE",
+"weight_kg": 55.0,
+"last6": "2",
+"hp": 78,
+"draw": 4,
+"age": 2,
+"p_win": 0.2625,
+"p_top3": 0.6742,
+"rank": 1,
+"expected_pos": 2.86,
+"pos_dist": [
+0.267,
+0.224,
+0.183,
+0.14,
+0.101,
+0.061,
+0.023
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde pek başarılı değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 7,
+"horse_name": "CHARLATAN SUCCESS (CAN)",
+"horse_id": "73b866bdb76c",
+"jockey": "C.DOUGLAS",
+"trainer": "S.RITCHIE",
+"weight_kg": 51.5,
+"last6": "4623",
+"hp": 76,
+"draw": 7,
+"age": 2,
+"p_win": 0.1637,
+"p_top3": 0.501,
+"rank": 2,
+"expected_pos": 3.61,
+"pos_dist": [
+0.161,
+0.174,
+0.166,
+0.162,
+0.145,
+0.119,
+0.074
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük."
+},
+{
+"horse_no": 2,
+"horse_name": "WHATTA MOVE (CAN)",
+"horse_id": "aed7a0ed5c1a",
+"jockey": "P.MORAN",
+"trainer": "J..CARROLL",
+"weight_kg": 53.5,
+"last6": "449",
+"hp": 63,
+"draw": 2,
+"age": 2,
+"p_win": 0.1616,
+"p_top3": 0.4852,
+"rank": 3,
+"expected_pos": 3.67,
+"pos_dist": [
+0.16,
+0.163,
+0.163,
+0.163,
+0.146,
+0.127,
+0.079
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Son yarışlarında ön sıralara pek yaklaşamamış."
+},
+{
+"horse_no": 5,
+"horse_name": "DOC DOWN (CAN)",
+"horse_id": "273e688cba70",
+"jockey": "F.AEBLY",
+"trainer": "M.E.CASSE",
+"weight_kg": 53.5,
+"last6": null,
+"hp": 0,
+"draw": 5,
+"age": 2,
+"p_win": 0.1344,
+"p_top3": 0.4209,
+"rank": 4,
+"expected_pos": 3.97,
+"pos_dist": [
+0.132,
+0.142,
+0.147,
+0.152,
+0.164,
+0.15,
+0.112
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine pek uygun değil.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 3,
+"horse_name": "WISE WALKER (USA)",
+"horse_id": "f1af91394cb7",
+"jockey": "J.I.ALDERSON",
+"trainer": "D.COTEY",
+"weight_kg": 55.0,
+"last6": "026252",
+"hp": 62,
+"draw": 3,
+"age": 2,
+"p_win": 0.113,
+"p_top3": 0.364,
+"rank": 5,
+"expected_pos": 4.27,
+"pos_dist": [
+0.112,
+0.118,
+0.134,
+0.145,
+0.162,
+0.171,
+0.157
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları biraz güçlü. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "CANDY TRAIN (CAN)",
+"horse_id": "3a2c25f21312",
+"jockey": "R.W.WALCOTT",
+"trainer": "M.P.D.PAULO",
+"weight_kg": 53.5,
+"last6": "4",
+"hp": 60,
+"draw": 1,
+"age": 2,
+"p_win": 0.1011,
+"p_top3": 0.336,
+"rank": 6,
+"expected_pos": 4.43,
+"pos_dist": [
+0.103,
+0.11,
+0.123,
+0.136,
+0.153,
+0.19,
+0.184
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Pedigrisi bu zemine uygun. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 6,
+"horse_name": "PERMANENT ACCESS (CAN)",
+"horse_id": "a8d79c830674",
+"jockey": "J.L.CAMPOS",
+"trainer": "M.P.D.PAULO",
+"weight_kg": 53.5,
+"last6": "397",
+"hp": 61,
+"draw": 6,
+"age": 2,
+"p_win": 0.0637,
+"p_top3": 0.2186,
+"rank": 7,
+"expected_pos": 5.19,
+"pos_dist": [
+0.065,
+0.07,
+0.084,
+0.101,
+0.129,
+0.181,
+0.371
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde zayıf."
+}
+],
+"summary": "Modelin favorisi 4 numaralı BIG TUNA (USA) (kazanma olasılığı %26). Alanda az koşmuş atlar var; tahminler daha belirsiz.",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"4": 0.2625,
+"7": 0.1637,
+"2": 0.1616,
+"5": 0.1344,
+"3": 0.113,
+"1": 0.1011,
+"6": 0.0637
+}
+},
+{
+"race_id": "2026-12-06_WOODBINEKANADA_5",
+"date": "2026-12-06",
+"track": "WoodbineKanada",
+"track_key": "WOODBINEKANADA",
+"country": "Kanada",
+"race_no": 5,
+"post_time": "23:59",
+"breed": "İngiliz",
+"race_type": "Maiden",
+"conditions": "Maiden, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1700,
+"surface": "Tapeta",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.06-f1"
+},
+"data_quality": "normal",
+"base_time_s": null,
+"netlesen": false,
+"acik_kosu": false,
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "VERY SPECIAL (CAN)",
+"horse_id": "26ec81bb628e",
+"jockey": "F.AEBLY",
+"trainer": "K..ATTARD",
+"weight_kg": 55.0,
+"last6": "323072",
+"hp": 74,
+"draw": 1,
+"age": 3,
+"p_win": 0.2352,
+"p_top3": 0.6233,
+"rank": 1,
+"expected_pos": 3.11,
+"pos_dist": [
+0.229,
+0.21,
+0.185,
+0.144,
+0.114,
+0.074,
+0.037,
+0.008
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 3,
+"horse_name": "SAM'S ROCKET (USA)",
+"horse_id": "c45965f3e939",
+"jockey": "P.MORAN",
+"trainer": "D.GITTENS",
+"weight_kg": 56.0,
+"last6": "77-2",
+"hp": 64,
+"draw": 3,
+"age": 4,
+"p_win": 0.1826,
+"p_top3": 0.5259,
+"rank": 2,
+"expected_pos": 3.52,
+"pos_dist": [
+0.188,
+0.173,
+0.165,
+0.159,
+0.133,
+0.103,
+0.063,
+0.016
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "BEYOND ADVERSITY (USA)",
+"horse_id": "33dc33dc75be",
+"jockey": "J.CRAWFORD",
+"trainer": "K.RANFORD",
+"weight_kg": 56.0,
+"last6": "342252",
+"hp": 78,
+"draw": 5,
+"age": 5,
+"p_win": 0.1729,
+"p_top3": 0.5092,
+"rank": 3,
+"expected_pos": 3.62,
+"pos_dist": [
+0.176,
+0.168,
+0.165,
+0.153,
+0.138,
+0.112,
+0.067,
+0.021
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden çok belirgin şekilde iyi.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden çok belirgin şekilde iyi. Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "HOLY MACKINAW (CAN)",
+"horse_id": "7c2a15c74a54",
+"jockey": "R.MUNGER",
+"trainer": "C.D.PHILLIPS",
+"weight_kg": 55.0,
+"last6": null,
+"hp": 0,
+"draw": 2,
+"age": 3,
+"p_win": 0.132,
+"p_top3": 0.4157,
+"rank": 4,
+"expected_pos": 4.09,
+"pos_dist": [
+0.128,
+0.141,
+0.147,
+0.145,
+0.154,
+0.146,
+0.101,
+0.038
+],
+"time_s": null,
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 4,
+"horse_name": "TORONTO CITY (CAN)",
+"horse_id": "1ac9208fdb7c",
+"jockey": "D.Z.GASKIN",
+"trainer": "C.A.GORDON",
+"weight_kg": 56.0,
+"last6": "333334",
+"hp": 74,
+"draw": 4,
+"age": 4,
+"p_win": 0.1073,
+"p_top3": 0.3458,
+"rank": 5,
+"expected_pos": 4.47,
+"pos_dist": [
+0.111,
+0.115,
+0.121,
+0.139,
+0.147,
+0.16,
+0.143,
+0.064
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki başarı oranı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Antrenörünün son dönem başarısı rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 7,
+"horse_name": "SUPER TOM (CAN)",
+"horse_id": "d7dd0772c5de",
+"jockey": "C.DOUGLAS",
+"trainer": "A.R.KATRYAN",
+"weight_kg": 54.0,
+"last6": "254425",
+"hp": 73,
+"draw": 7,
+"age": 4,
+"p_win": 0.0883,
+"p_top3": 0.2968,
+"rank": 6,
+"expected_pos": 4.81,
+"pos_dist": [
+0.087,
+0.1,
+0.11,
+0.122,
+0.141,
+0.168,
+0.18,
+0.091
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "MYSTIC PATH (CAN)",
+"horse_id": "25a0905fce15",
+"jockey": "L.CONTRERAS",
+"trainer": "J..CARROLL",
+"weight_kg": 55.0,
+"last6": "7772",
+"hp": 64,
+"draw": 8,
+"age": 3,
+"p_win": 0.0584,
+"p_top3": 0.2016,
+"rank": 7,
+"expected_pos": 5.53,
+"pos_dist": [
+0.058,
+0.066,
+0.077,
+0.095,
+0.115,
+0.154,
+0.251,
+0.183
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı belirgin şekilde yüksek. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "WU TANG KING (CAN)",
+"horse_id": "fd8c41afba20",
+"jockey": "X.FORDE",
+"trainer": "C.GRANT",
+"weight_kg": 55.0,
+"last6": "87666",
+"hp": 47,
+"draw": 6,
+"age": 3,
+"p_win": 0.0232,
+"p_top3": 0.0817,
+"rank": 8,
+"expected_pos": 6.85,
+"pos_dist": [
+0.024,
+0.027,
+0.031,
+0.043,
+0.058,
+0.083,
+0.156,
+0.579
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Son yarışlarında ön sıralara pek yaklaşamamış."
+}
+],
+"summary": "Modelin favorisi 1 numaralı VERY SPECIAL (CAN) (kazanma olasılığı %24).",
+"published_at": "2026-12-06T21:43:49+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2352,
+"3": 0.1826,
+"5": 0.1729,
+"2": 0.132,
+"4": 0.1073,
+"7": 0.0883,
+"8": 0.0584,
+"6": 0.0232
 }
 }
 ]
