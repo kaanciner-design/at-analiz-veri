@@ -12,7 +12,7 @@ RE_COUNTRY = re.compile(r"\s*\((?:[A-Z]{2,3})\)\s*$")
 
 def ascii_key(s: str | None) -> str:
     """Karşılaştırma anahtarı: Türkçe karakterler ASCII, büyük harf, tek boşluk, noktalama sade."""
-    if not s:
+    if not isinstance(s, str) or not s:  # None / NaN (yabancıda eksik baba-anne)
         return ""
     s = s.translate(_TR).upper()
     s = re.sub(r"[^A-Z0-9()' ]+", " ", s)
@@ -34,7 +34,7 @@ def horse_id(name: str | None, sire: str | None, dam: str | None) -> str:
 
 def person_key(s: str | None) -> str:
     """Jokey/antrenör: 'A.KURŞUN' → 'A.KURSUN'. Sahip kısaltmaları olduğu gibi (ASCII)."""
-    if not s:
+    if not isinstance(s, str) or not s:
         return ""
     return re.sub(r"\s+", "", s.translate(_TR).upper())
 

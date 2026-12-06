@@ -629,7 +629,7 @@ Hiçbir anahtar koda veya Repo B'ye yazılmaz.
 - [x] Şablon yorum katmanı (§7) + yasak kelime testi: `publish/commentary.py`, `tests/test_commentary.py`
 - [x] Canlı = backtest eşitliği: programdan üretilen satırların özellikleri geçmişteki hâliyle birebir aynı (`tests/test_upcoming.py`). At kimliği program PDF'indeki baba/anneden (sonuç PDF'i uzun anne adlarını kesiyordu)
 - [x] İlk 3 / sıra dağılımı harmanlanmış p_win'den Plackett-Luce ile (Brier 0,1720 < 0,1742; sıralamalar tutarlı)
-- [ ] Yabancı model + yayın (yabancı backtest sonrası)
+- [x] Yabancı model + yayın (backtest 2026-12-06: top-1 %27,7, naif %23; model 2026.12.06-f1)
 - [ ] cron-job.org tetikleyicileri
 - [ ] 14 gün **sessiz çalışma**: Her gün tahmin yayınlanır, uygulama yokken başarı geçmişi birikmeye başlar.
 - **Kabul:** 14 gün boyunca kesintisiz yayın, run_log'da kritik hata yok, dakika kullanımı bütçe içinde.

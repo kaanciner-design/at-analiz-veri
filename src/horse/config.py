@@ -106,6 +106,6 @@ def country_of(track_key: str) -> str:
 # (SPEC §15.6: eşik oynanmaz); yalnızca yeni bir backtest raporuyla ve Kaan onayıyla güncellenir.
 THRESHOLDS = {
     "domestic": {"T_net": 0.28, "T_acik": 0.226},
-    "foreign": None,  # yabancı backtest bitince
+    "foreign": {"T_net": 0.31, "T_acik": 0.206},  # yabancı backtest 2026-12-06 (reports/backtest_foreign.md), seçim penceresi ≤2026-04-19
 }
 TZ = "Europe/Istanbul"

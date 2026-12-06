@@ -203,7 +203,7 @@ def cmd_results(dates: list[date] | None, site: Path, full_scan: bool = False) -
 
 
 # ---------------------------------------------------------------- haftalık eğitim
-GATE = {"domestic": {"top1_min": 0.27, "logloss_max": 1.95}, "foreign": None}  # yabancı kapı: yabancı backtest sonrası  # Faz 2: %31,8 / 1,842 → pay bırakılmış "bozulmadı" kapısı
+GATE = {"domestic": {"top1_min": 0.27, "logloss_max": 1.95}, "foreign": {"top1_min": 0.24, "logloss_max": 1.97}}  # yabancı backtest %27,7 / 1,910 → aynı mantıkla pay bırakılmış kapı  # Faz 2: %31,8 / 1,842 → pay bırakılmış "bozulmadı" kapısı
 
 
 def cmd_train(force: bool = False) -> dict:

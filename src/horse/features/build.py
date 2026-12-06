@@ -156,7 +156,10 @@ def _person_rates(run: pd.DataFrame, key: list[str], window: str, prefix: str, k
     Sonucu henüz belli olmayan (gelecek) koşular için de doğru çalışır.
     """
     W = int(pd.Timedelta(window).days)
-    codes = run[key].astype(str).agg("\x1f".join, axis=1) if len(key) > 1 else run[key[0]].astype(str)
+    # Eksik anahtar (ör. yabancıda bilinmeyen baba) eskiden olduğu gibi "nan" grubuna düşer; yeni pandas'ta
+    # astype(str) string dtype'ta NaN'ı korumuyor ve join hata veriyordu.
+    keys = run[key].astype(object).where(run[key].notna(), "nan").astype(str)
+    codes = keys.agg("\x1f".join, axis=1) if len(key) > 1 else keys[key[0]]
     code = pd.factorize(codes)[0].astype(np.int64)
     day = (run["date"].values.astype("datetime64[D]").astype(np.int64) + 1_000_000).astype(np.int64)
     valid = (run.status.isna() & ~run.scratched.astype(bool) & run.finish_pos.notna()).values
