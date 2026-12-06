@@ -48,6 +48,7 @@ def free_ids(races: list[dict]) -> set[str]:
 
 def write_day(site: Path, ds: str, races: list[dict], keys: dict | None) -> dict:
     v1 = site / "v1"
+    races = [r | {"track": C.display_track(r["track"], r.get("country"))} for r in races]
     free = free_ids(races)
     tracks: dict[str, dict] = {}
     for r in races:
@@ -81,7 +82,7 @@ def write_profiles(site: Path, races: list[dict], hist: pd.DataFrame, hraces: pd
     n = 0
     for hid, g in h.groupby("horse_id"):
         g = g.tail(n_last).iloc[::-1]
-        rows = [{"date": str(x.date)[:10], "track": x.track, "distance_m": None if pd.isna(x.distance_m) else int(x.distance_m),
+        rows = [{"date": str(x.date)[:10], "track": C.display_track(x.track), "distance_m": None if pd.isna(x.distance_m) else int(x.distance_m),
                  "surface": x.surface, "race_type": (x.conditions or "").split(",")[0] or None,
                  "pos": None if pd.isna(x.finish_pos) else int(x.finish_pos), "status": x.status,
                  "time_s": None if pd.isna(x.finish_time_s) else round(float(x.finish_time_s), 2),

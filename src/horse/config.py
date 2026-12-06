@@ -1,4 +1,5 @@
 """Sabitler: hipodrom adları (TJK CDN dosya adındaki biçimiyle), tarih sınırları."""
+import re
 from datetime import date
 
 ARCHIVE_START = date(2021, 8, 25)      # Faz 0: ilk arşiv günü
@@ -100,6 +101,23 @@ def country_of(track_key: str) -> str:
         if track_key.endswith(c.replace(" ", "")):
             return c
     return "?"
+
+
+_DISPLAY = {_key(t, c): t for c, ts in _FOREIGN_RAW.items() for t in ts}
+
+
+def display_track(track: str, country: str | None = None) -> str:
+    """Yayın/uygulama için okunur hipodrom adı: "BelmontParkABD" → "Belmont Park (ABD)". Yurt içi aynen kalır.
+    Yalnız Repo B'ye yazarken kullanılır; veri ve tahmin dosyalarındaki iç ad (CDN adı) değişmez."""
+    c = country or country_of(track)
+    if c in ("TR", "?") or not track:
+        return track
+    name = _DISPLAY.get(track)
+    if name is None:
+        base = track[: -len(c.replace(" ", ""))] if track.endswith(c.replace(" ", "")) else track
+        name = re.sub(r"(?<=[a-zçğıöşü])(?=[A-ZÇĞİÖŞÜ])", " ", base).strip() or track
+    c = {"Guney Afrika": "Güney Afrika", "GuneyAfrika": "Güney Afrika", "BirleşikKrallık": "Birleşik Krallık"}.get(c, c)
+    return f"{name} ({c})"
 
 
 # Faz 2 backtest'inde seçim penceresinde belirlenen eşikler (reports/go_no_go_faz2.md). Haftalık eğitimde DEĞİŞMEZ

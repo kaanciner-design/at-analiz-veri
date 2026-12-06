@@ -12,6 +12,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from .. import config as C
 from ..publish.jsonsafe import dumps as jdumps
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -53,7 +54,7 @@ def evaluate_day(ds: str, races: pd.DataFrame, runners: pd.DataFrame) -> dict | 
         mk = rr[~rr.scratched.astype(bool)]
         mfav = int(mk.loc[mk.sp_odds.idxmin()].horse_no) if mk.sp_odds.notna().all() and len(mk) else None
         out.append({
-            "race_id": p["race_id"], "track": p["track"], "race_no": p["race_no"], "country": p["country"],
+            "race_id": p["race_id"], "track": C.display_track(p["track"], p.get("country")), "race_no": p["race_no"], "country": p["country"],
             "scope": "domestic" if p["country"] == "TR" else "foreign",
             "netlesen": p.get("netlesen", False), "acik_kosu": p.get("acik_kosu", False),
             "published_at": p.get("published_at"), "revisions": p.get("revisions", []),
