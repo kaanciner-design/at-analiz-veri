@@ -42,3 +42,12 @@ def test_merge_rules(tmp_path, monkeypatch):
     assert not any(x["scratched"] for x in k1["runners"])
     assert k2["published_at"].startswith("2026-12-07T08:30") and "3 numara koşmaz" in k2["revisions"][0]["note"]
     assert k2["initial_p"] == {"1": 0.25, "2": 0.25, "3": 0.25, "4": 0.25}
+
+
+def test_program_json_has_no_predictions(tmp_path):
+    rs = [_race("A", 1), _race("A", 2)]
+    B.write_day(tmp_path, "2026-12-07", rs, None)
+    prog = json.loads((tmp_path / "v1/days/2026-12-07/program.json").read_text())
+    assert len(prog["races"]) == 2
+    txt = json.dumps(prog)
+    assert "p_win" not in txt and "factors" not in txt and "H1" in txt

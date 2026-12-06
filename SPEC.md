@@ -377,6 +377,7 @@ v1/
 ├── profiles/                        # analiz katmanı (herkese açık): horses/{horse_id}.json, jockeys/, tracks/
 ├── days/
 │   └── 2026-12-05/
+│       ├── program.json             # tüm koşuların at listesi (tahminsiz, herkese açık)
 │       ├── index.json               # hipodromlar, koşu listesi, saatler, ücretsiz koşular, açık koşu rozetleri, netleşen koşuların sadece track+race_no listesi (at bilgisi yok)
 │       ├── free.json                # ücretsiz koşuların tam tahminleri
 │       └── premium.enc              # diğer koşuların tam tahminleri (AES-256-GCM)

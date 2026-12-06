@@ -2,6 +2,7 @@
 
 days/{tarih}/index.json  : koşu listesi, ücretsiz koşular, açık koşu rozetleri, netleşen koşuların yalnız hipodrom+no listesi
 days/{tarih}/free.json   : ücretsiz koşuların (her hipodromun 1. koşusu) tam tahminleri
+days/{tarih}/program.json: tüm koşuların at listesi (no, ad, jokey, kilo, son 6, HP; tahmin yok)
 days/{tarih}/premium.enc : diğer koşular, AES-256-GCM
 results/{tarih}.json     : sonuçlanan günün tüm tahminleri + sonuçlar (şifresiz)
 track_record/            : başarı geçmişi (yalnızca canlı yayın tahminleri; backtest karıştırılmaz)
@@ -59,6 +60,11 @@ def write_day(site: Path, ds: str, races: list[dict], keys: dict | None) -> dict
            "counts": {"races": len(races), "free": len(free), "netlesen": sum(bool(r.get("netlesen")) for r in races)}}
     _w(v1 / "days" / ds / "index.json", idx)
     _w(v1 / "days" / ds / "free.json", {"date": ds, "races": [r for r in races if r["race_id"] in free]})
+    # program (herkese açık, SPEC §10.3): tüm koşuların atları; tahmin/olasılık/faktör YOK
+    keep = ("horse_no", "horse_name", "horse_id", "jockey", "trainer", "weight_kg", "last6", "hp", "age", "draw", "scratched")
+    _w(v1 / "days" / ds / "program.json", {"date": ds, "races": [
+        {"race_id": r["race_id"], "runners": sorted(({k: x.get(k) for k in keep} for x in r["runners"]),
+                                                    key=lambda x: x["horse_no"])} for r in races]})
     prem = [r for r in races if r["race_id"] not in free]
     if keys is not None:
         _w(v1 / "days" / ds / "premium.enc", encrypt_json({"date": ds, "races": prem}, keys))
