@@ -1,0 +1,47 @@
+name: daily_program
+# Bu hesapta `schedule` güvenilir tetiklenmiyor (SPEC §8.2): asıl tetik cron-job.org → workflow_dispatch. Cron yedek.
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: "Virgülle tarihler (boş = varsayılan)"
+        required: false
+        default: ""
+  schedule:
+    - cron: '30 5 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 13 * * *'
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+env:
+  TJK_USER_AGENT_CONTACT: ${{ vars.TJK_USER_AGENT_CONTACT }}
+  PREMIUM_KEYS: ${{ secrets.PREMIUM_KEYS }}
+  PYTHONPATH: src
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          deploy_key: ${{ secrets.DATA_REPO_DEPLOY_KEY }}
+      - name: Tahmin + yayın
+        run: |
+          D="${{ inputs.dates }}"
+          # 08:30 çalışması bugün + yarın; 12:00 / 16:00 (koşmaz güncellemesi) yalnız bugün
+          if [ -z "$D" ] && [ "$(TZ=Europe/Istanbul date +%H)" -ge 11 ]; then D="$(TZ=Europe/Istanbul date +%F)"; fi
+          python -m horse.daily program ${D:+--dates "$D"} --site site
+      - name: Commit + push
+        if: always()
+        run: scripts/commit_push.sh "${{ github.workflow }} ${{ github.run_id }}"
+      - name: Uyarı
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/alert.sh "${{ job.status }}" "${{ github.workflow }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

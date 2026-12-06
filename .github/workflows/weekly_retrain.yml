@@ -1,0 +1,36 @@
+name: weekly_retrain
+# Bu hesapta `schedule` güvenilir tetiklenmiyor (SPEC §8.2): asıl tetik cron-job.org → workflow_dispatch. Cron yedek.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 * * 1'
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+env:
+  TJK_USER_AGENT_CONTACT: ${{ vars.TJK_USER_AGENT_CONTACT }}
+  PREMIUM_KEYS: ${{ secrets.PREMIUM_KEYS }}
+  PYTHONPATH: src
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          deploy_key: ${{ secrets.DATA_REPO_DEPLOY_KEY }}
+      - name: Eğitim + kalite kapısı
+        run: python -m horse.daily train
+      - name: Commit + push
+        if: always()
+        run: scripts/commit_push.sh "${{ github.workflow }} ${{ github.run_id }}"
+      - name: Uyarı
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/alert.sh "${{ job.status }}" "${{ github.workflow }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

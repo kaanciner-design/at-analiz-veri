@@ -1,0 +1,14 @@
+.venv/
+cache/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.pytest_cache/
+.claude/
+site/
+# büyük / yeniden üretilebilir
+data/backtest_*.parquet
+data/features.parquet
+reports/*.log
+reports/backfill.out
