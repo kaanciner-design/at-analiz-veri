@@ -22,6 +22,7 @@ import pandas as pd
 
 from horse import config as C
 from horse.publish.encrypt import encrypt_json
+from .jsonsafe import dumps as jdumps
 
 MIN_APP_VERSION = "1.0.0"
 KEEP_DAYS = 3  # manifest'te listelenen gelecek/güncel gün sayısı değil; days/ klasöründe tutulacak geçmiş gün
@@ -33,7 +34,7 @@ def now_tr() -> str:
 
 def _w(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    path.write_text(jdumps(obj, separators=(",", ":")), encoding="utf-8")
 
 
 def free_ids(races: list[dict]) -> set[str]:

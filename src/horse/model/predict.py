@@ -118,7 +118,7 @@ def predict_upcoming(er: pd.DataFrame, eu: pd.DataFrame, dom_model=None, for_mod
                 runners.append({
                     "horse_no": int(row.horse_no), "horse_name": row.horse_name, "horse_id": row.horse_id,
                     "jockey": row.get("jockey_name") or row.jockey, "trainer": row.get("trainer_name") or row.trainer,
-                    "weight_kg": _rnd(row.weight_kg, 1), "last6": row.last6,
+                    "weight_kg": _rnd(row.weight_kg, 1), "last6": row.last6 if isinstance(row.last6, str) else None,
                     "hp": None if pd.isna(row.hp) else int(row.hp), "draw": None if pd.isna(row.draw) else int(row.draw),
                     "age": None if pd.isna(row.age) else int(row.age),
                     "p_win": round(float(row.p_win), 4), "p_top3": round(float(pl["p_top3"][j]), 4),

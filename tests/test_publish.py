@@ -51,3 +51,10 @@ def test_program_json_has_no_predictions(tmp_path):
     assert len(prog["races"]) == 2
     txt = json.dumps(prog)
     assert "p_win" not in txt and "factors" not in txt and "H1" in txt
+
+
+def test_json_nan_null():
+    import json
+    from horse.publish.jsonsafe import dumps
+    s = dumps({"a": float("nan"), "b": [1.0, float("inf")], "c": "x"})
+    assert json.loads(s) == {"a": None, "b": [1.0, None], "c": "x"}

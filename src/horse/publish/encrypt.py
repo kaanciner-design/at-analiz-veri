@@ -13,6 +13,7 @@ import os
 from pathlib import Path
 
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from .jsonsafe import dumps as jdumps
 
 
 def load_keys() -> dict | None:
@@ -32,7 +33,7 @@ def encrypt_json(obj, keys: dict) -> dict:
     kid = keys["active"]
     key = base64.b64decode(keys["keys"][kid])
     nonce = os.urandom(12)
-    ct = AESGCM(key).encrypt(nonce, json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode(), None)
+    ct = AESGCM(key).encrypt(nonce, jdumps(obj, separators=(",", ":")).encode(), None)
     return {"key_id": kid, "nonce": base64.b64encode(nonce).decode(), "ciphertext": base64.b64encode(ct).decode()}
 
 

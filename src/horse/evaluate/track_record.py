@@ -12,6 +12,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from ..publish.jsonsafe import dumps as jdumps
 
 ROOT = Path(__file__).resolve().parents[3]
 PRED = ROOT / "data" / "predictions"
@@ -69,7 +70,7 @@ def evaluate_day(ds: str, races: pd.DataFrame, runners: pd.DataFrame) -> dict | 
         })
     doc = {"date": ds, "races": out}
     RES.mkdir(parents=True, exist_ok=True)
-    (RES / f"{ds}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=0), encoding="utf-8")
+    (RES / f"{ds}.json").write_text(jdumps(doc, indent=0), encoding="utf-8")
     return doc
 
 

@@ -27,6 +27,7 @@ import pandas as pd
 from horse import config as C
 from horse.fetch import discover
 from horse.fetch import tjk_cdn as T
+from .publish.jsonsafe import dumps as jdumps
 
 ROOT = T.ROOT
 PRED = ROOT / "data" / "predictions"
@@ -88,7 +89,7 @@ def merge_predictions(ds: str, new: list[dict], t: datetime) -> tuple[list[dict]
         stats["revised"] += 1
     races = sorted(out.values(), key=lambda r: (r["country"] != "TR", r["track"], r["race_no"]))
     PRED.mkdir(parents=True, exist_ok=True)
-    pf.write_text(json.dumps({"date": ds, "updated_at": stamp, "races": races}, ensure_ascii=False, indent=0), encoding="utf-8")
+    pf.write_text(jdumps({"date": ds, "updated_at": stamp, "races": races}, indent=0), encoding="utf-8")
     return races, stats
 
 
