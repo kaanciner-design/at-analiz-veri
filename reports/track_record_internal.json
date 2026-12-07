@@ -1,0 +1,84 @@
+{
+ "summary": {
+  "updated_at": "2026-12-07T03:31:24+03:00",
+  "scopes": {
+   "domestic": {
+    "all_time": {
+     "races": 16,
+     "top1_hit": 0.125,
+     "top3_hit": 0.6875,
+     "time_in_range": 0.75,
+     "log_loss": 2.0607,
+     "netlesen": {
+      "races": 8,
+      "top1_hit": 0.125
+     }
+    },
+    "last_30d": {
+     "races": 16,
+     "top1_hit": 0.125,
+     "top3_hit": 0.6875,
+     "time_in_range": 0.75,
+     "log_loss": 2.0607,
+     "netlesen": {
+      "races": 8,
+      "top1_hit": 0.125
+     }
+    },
+    "last_90d": {
+     "races": 16,
+     "top1_hit": 0.125,
+     "top3_hit": 0.6875,
+     "time_in_range": 0.75,
+     "log_loss": 2.0607,
+     "netlesen": {
+      "races": 8,
+      "top1_hit": 0.125
+     }
+    }
+   },
+   "foreign": {
+    "all_time": {
+     "races": 26,
+     "top1_hit": 0.3077,
+     "top3_hit": 0.6538,
+     "time_in_range": null,
+     "log_loss": 1.6427,
+     "netlesen": {
+      "races": 7,
+      "top1_hit": 0.2857
+     }
+    },
+    "last_30d": {
+     "races": 26,
+     "top1_hit": 0.3077,
+     "top3_hit": 0.6538,
+     "time_in_range": null,
+     "log_loss": 1.6427,
+     "netlesen": {
+      "races": 7,
+      "top1_hit": 0.2857
+     }
+    },
+    "last_90d": {
+     "races": 26,
+     "top1_hit": 0.3077,
+     "top3_hit": 0.6538,
+     "time_in_range": null,
+     "log_loss": 1.6427,
+     "netlesen": {
+      "races": 7,
+      "top1_hit": 0.2857
+     }
+    }
+   }
+  },
+  "first_published_date": "2026-12-06",
+  "note": "Yalnızca yayın tarihinden itibaren canlı yayınlanan tahminler. Geçmiş veri testi (backtest) dahil değildir."
+ },
+ "market": {
+  "races_with_market": 42,
+  "market_fav_top1": 0.3333,
+  "model_top1_same_races": 0.2381
+ }
+}
