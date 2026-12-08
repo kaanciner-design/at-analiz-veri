@@ -1,0 +1,7501 @@
+{
+"date": "2026-12-07",
+"races": [
+{
+"race_id": "2026-12-07_BURSA_1",
+"track": "Bursa",
+"race_no": 1,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "DİSU BEY",
+"p_win": 0.2219,
+"p_top3": 0.6034,
+"rank": 1,
+"time_s": {
+"p10": 89.63,
+"p50": 93.09,
+"p90": 96.68
+},
+"initial_p_win": 0.2219
+},
+{
+"horse_no": 4,
+"horse_name": "ÇOLAK ARİF",
+"p_win": 0.2215,
+"p_top3": 0.6053,
+"rank": 2,
+"time_s": {
+"p10": 90.14,
+"p50": 93.24,
+"p90": 96.44
+},
+"initial_p_win": 0.2215
+},
+{
+"horse_no": 7,
+"horse_name": "ROSSİMAN",
+"p_win": 0.1853,
+"p_top3": 0.5344,
+"rank": 3,
+"time_s": {
+"p10": 90.09,
+"p50": 92.84,
+"p90": 95.68
+},
+"initial_p_win": 0.1853
+},
+{
+"horse_no": 10,
+"horse_name": "KIZNEŞESİ",
+"p_win": 0.1299,
+"p_top3": 0.4113,
+"rank": 4,
+"time_s": {
+"p10": 90.96,
+"p50": 94.04,
+"p90": 97.21
+},
+"initial_p_win": 0.1299
+},
+{
+"horse_no": 1,
+"horse_name": "SERTESEN",
+"p_win": 0.0642,
+"p_top3": 0.2234,
+"rank": 5,
+"time_s": {
+"p10": 91.16,
+"p50": 94.92,
+"p90": 98.84
+},
+"initial_p_win": 0.0642
+},
+{
+"horse_no": 8,
+"horse_name": "İCLAL HANIM",
+"p_win": 0.0568,
+"p_top3": 0.1971,
+"rank": 6,
+"time_s": {
+"p10": 89.59,
+"p50": 95.39,
+"p90": 101.55
+},
+"initial_p_win": 0.0568
+},
+{
+"horse_no": 3,
+"horse_name": "CABALLO",
+"p_win": 0.0484,
+"p_top3": 0.1696,
+"rank": 7,
+"time_s": {
+"p10": 91.69,
+"p50": 94.3,
+"p90": 96.99
+},
+"initial_p_win": 0.0484
+},
+{
+"horse_no": 6,
+"horse_name": "MERCAN KONAK",
+"p_win": 0.0261,
+"p_top3": 0.0926,
+"rank": 8,
+"time_s": {
+"p10": 91.46,
+"p50": 98.59,
+"p90": 106.28
+},
+"initial_p_win": 0.0261
+},
+{
+"horse_no": 12,
+"horse_name": "UZUN SUDE",
+"p_win": 0.0155,
+"p_top3": 0.0538,
+"rank": 9,
+"time_s": {
+"p10": 92.94,
+"p50": 96.37,
+"p90": 99.92
+},
+"initial_p_win": 0.0155
+},
+{
+"horse_no": 5,
+"horse_name": "GÖLGESER",
+"p_win": 0.015,
+"p_top3": 0.0563,
+"rank": 10,
+"time_s": {
+"p10": 93.29,
+"p50": 97.83,
+"p90": 102.6
+},
+"initial_p_win": 0.015
+},
+{
+"horse_no": 9,
+"horse_name": "FIRTINA BİÇEN",
+"p_win": 0.0125,
+"p_top3": 0.0444,
+"rank": 11,
+"time_s": {
+"p10": 93.48,
+"p50": 96.81,
+"p90": 100.27
+},
+"initial_p_win": 0.0125
+},
+{
+"horse_no": 11,
+"horse_name": "OĞUZKANI",
+"p_win": 0.0027,
+"p_top3": 0.0086,
+"rank": 12,
+"time_s": {
+"p10": 96.21,
+"p50": 100.66,
+"p90": 105.31
+},
+"initial_p_win": 0.0027
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 7,
+"pos": 1,
+"time_s": 92.52,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 2,
+"time_s": 92.97,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 3,
+"time_s": 93.29,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 4,
+"time_s": 93.37,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 5,
+"time_s": 93.41,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 6,
+"time_s": 94.22,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 7,
+"time_s": 94.93,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 8,
+"time_s": 96.54,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 9,
+"time_s": 97.01,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 10,
+"time_s": 97.38,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 11,
+"time_s": 98.83,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": null,
+"time_s": null,
+"status": "Derecesiz"
+}
+],
+"winner_no": 7,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": true,
+"log_loss": 1.6856,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_BURSA_2",
+"track": "Bursa",
+"race_no": 2,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 9,
+"horse_name": "BABA ÇAKMAK",
+"p_win": 0.2537,
+"p_top3": 0.6391,
+"rank": 1,
+"time_s": {
+"p10": 148.09,
+"p50": 153.54,
+"p90": 159.18
+},
+"initial_p_win": 0.2537
+},
+{
+"horse_no": 4,
+"horse_name": "KARANİMO",
+"p_win": 0.1602,
+"p_top3": 0.4659,
+"rank": 2,
+"time_s": {
+"p10": 149.47,
+"p50": 154.67,
+"p90": 160.05
+},
+"initial_p_win": 0.1602
+},
+{
+"horse_no": 8,
+"horse_name": "SANCAR EFESİ",
+"p_win": 0.1221,
+"p_top3": 0.3854,
+"rank": 3,
+"time_s": {
+"p10": 149.53,
+"p50": 153.95,
+"p90": 158.51
+},
+"initial_p_win": 0.1221
+},
+{
+"horse_no": 2,
+"horse_name": "AÇAKIZ",
+"p_win": 0.1149,
+"p_top3": 0.3597,
+"rank": 4,
+"time_s": {
+"p10": 149.54,
+"p50": 155.93,
+"p90": 162.6
+},
+"initial_p_win": 0.1149
+},
+{
+"horse_no": 5,
+"horse_name": "DAMLA SUYU",
+"p_win": 0.1025,
+"p_top3": 0.3335,
+"rank": 5,
+"time_s": {
+"p10": 149.91,
+"p50": 154.61,
+"p90": 159.45
+},
+"initial_p_win": 0.1025
+},
+{
+"horse_no": 7,
+"horse_name": "HAS TARKAN",
+"p_win": 0.0793,
+"p_top3": 0.2549,
+"rank": 6,
+"time_s": {
+"p10": 151.1,
+"p50": 158.56,
+"p90": 166.39
+},
+"initial_p_win": 0.0793
+},
+{
+"horse_no": 1,
+"horse_name": "ESKİ TOPRAK",
+"p_win": 0.0767,
+"p_top3": 0.2519,
+"rank": 7,
+"time_s": {
+"p10": 150.19,
+"p50": 156.13,
+"p90": 162.3
+},
+"initial_p_win": 0.0767
+},
+{
+"horse_no": 6,
+"horse_name": "FETTAHZADE",
+"p_win": 0.05,
+"p_top3": 0.1673,
+"rank": 8,
+"time_s": {
+"p10": 150.63,
+"p50": 157.81,
+"p90": 165.32
+},
+"initial_p_win": 0.05
+},
+{
+"horse_no": 10,
+"horse_name": "ARLİNHAN",
+"p_win": 0.018,
+"p_top3": 0.0612,
+"rank": 9,
+"time_s": {
+"p10": 153.04,
+"p50": 158.55,
+"p90": 164.26
+},
+"initial_p_win": 0.018
+},
+{
+"horse_no": 3,
+"horse_name": "TOPRAK BEYİ",
+"p_win": 0.0124,
+"p_top3": 0.0463,
+"rank": 10,
+"time_s": {
+"p10": 157.24,
+"p50": 166.21,
+"p90": 175.68
+},
+"initial_p_win": 0.0124
+},
+{
+"horse_no": 11,
+"horse_name": "GÖKTÜRK BEY",
+"p_win": 0.0103,
+"p_top3": 0.0348,
+"rank": 11,
+"time_s": {
+"p10": 154.0,
+"p50": 160.53,
+"p90": 167.34
+},
+"initial_p_win": 0.0103
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": 152.73,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 2,
+"time_s": 153.7,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 3,
+"time_s": 154.63,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": 154.89,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 5,
+"time_s": 155.35,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 6,
+"time_s": 156.76,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 7,
+"time_s": 160.5,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 8,
+"time_s": 162.2,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 9,
+"time_s": 163.2,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 10,
+"time_s": 163.25,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 11,
+"time_s": 176.15,
+"status": null
+}
+],
+"winner_no": 1,
+"winner_model_rank": 7,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": true,
+"log_loss": 2.568,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_BURSA_3",
+"track": "Bursa",
+"race_no": 3,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "ŞENSOY",
+"p_win": 0.1874,
+"p_top3": 0.5169,
+"rank": 1,
+"time_s": {
+"p10": 90.91,
+"p50": 93.83,
+"p90": 96.84
+},
+"initial_p_win": 0.1874
+},
+{
+"horse_no": 3,
+"horse_name": "ASLAN ARAS",
+"p_win": 0.1533,
+"p_top3": 0.4493,
+"rank": 2,
+"time_s": {
+"p10": 90.58,
+"p50": 93.7,
+"p90": 96.92
+},
+"initial_p_win": 0.1533
+},
+{
+"horse_no": 4,
+"horse_name": "ÇAKIRYELE",
+"p_win": 0.1447,
+"p_top3": 0.4302,
+"rank": 3,
+"time_s": {
+"p10": 90.94,
+"p50": 93.97,
+"p90": 97.11
+},
+"initial_p_win": 0.1447
+},
+{
+"horse_no": 5,
+"horse_name": "KRAL YENİKÖYLÜ",
+"p_win": 0.1218,
+"p_top3": 0.3631,
+"rank": 4,
+"time_s": {
+"p10": 91.51,
+"p50": 94.98,
+"p90": 98.58
+},
+"initial_p_win": 0.1218
+},
+{
+"horse_no": 1,
+"horse_name": "BARLABEY",
+"p_win": 0.1145,
+"p_top3": 0.3541,
+"rank": 5,
+"time_s": {
+"p10": 90.31,
+"p50": 95.2,
+"p90": 100.36
+},
+"initial_p_win": 0.1145
+},
+{
+"horse_no": 7,
+"horse_name": "SERT GÖZ",
+"p_win": 0.1132,
+"p_top3": 0.3516,
+"rank": 6,
+"time_s": {
+"p10": 91.76,
+"p50": 95.32,
+"p90": 99.02
+},
+"initial_p_win": 0.1132
+},
+{
+"horse_no": 8,
+"horse_name": "TİRİLYELİ",
+"p_win": 0.1028,
+"p_top3": 0.3232,
+"rank": 7,
+"time_s": {
+"p10": 91.54,
+"p50": 96.1,
+"p90": 100.89
+},
+"initial_p_win": 0.1028
+},
+{
+"horse_no": 6,
+"horse_name": "MESUT REİS",
+"p_win": 0.0232,
+"p_top3": 0.0789,
+"rank": 8,
+"time_s": {
+"p10": 94.73,
+"p50": 99.46,
+"p90": 104.42
+},
+"initial_p_win": 0.0232
+},
+{
+"horse_no": 9,
+"horse_name": "AYDONAT",
+"p_win": 0.0183,
+"p_top3": 0.0623,
+"rank": 9,
+"time_s": {
+"p10": 94.06,
+"p50": 98.13,
+"p90": 102.38
+},
+"initial_p_win": 0.0183
+},
+{
+"horse_no": 12,
+"horse_name": "GECE PERİSİ",
+"p_win": 0.0117,
+"p_top3": 0.0399,
+"rank": 10,
+"time_s": {
+"p10": 93.86,
+"p50": 99.1,
+"p90": 104.64
+},
+"initial_p_win": 0.0117
+},
+{
+"horse_no": 10,
+"horse_name": "AYZIT",
+"p_win": 0.0051,
+"p_top3": 0.0166,
+"rank": 11,
+"time_s": {
+"p10": 97.94,
+"p50": 102.92,
+"p90": 108.15
+},
+"initial_p_win": 0.0051
+},
+{
+"horse_no": 11,
+"horse_name": "DİKKALDIRIM",
+"p_win": 0.004,
+"p_top3": 0.014,
+"rank": 12,
+"time_s": {
+"p10": 95.25,
+"p50": 99.98,
+"p90": 104.94
+},
+"initial_p_win": 0.004
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 8,
+"pos": 1,
+"time_s": 93.27,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 2,
+"time_s": 93.28,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 3,
+"time_s": 93.75,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 4,
+"time_s": 93.97,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 5,
+"time_s": 94.29,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 6,
+"time_s": 94.84,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 7,
+"time_s": 95.0,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 8,
+"time_s": 95.75,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 9,
+"time_s": 100.83,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 10,
+"time_s": 103.77,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 11,
+"time_s": 104.5,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 12,
+"time_s": 105.28,
+"status": null
+}
+],
+"winner_no": 8,
+"winner_model_rank": 7,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": true,
+"log_loss": 2.275,
+"parse_ok": true,
+"_market_fav": 8
+},
+{
+"race_id": "2026-12-07_BURSA_4",
+"track": "Bursa",
+"race_no": 4,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 10,
+"horse_name": "QUEEN OF ALBANY",
+"p_win": 0.2547,
+"p_top3": 0.6328,
+"rank": 1,
+"time_s": {
+"p10": 86.62,
+"p50": 89.01,
+"p90": 91.46
+},
+"initial_p_win": 0.2547
+},
+{
+"horse_no": 2,
+"horse_name": "SHENRON",
+"p_win": 0.1381,
+"p_top3": 0.4115,
+"rank": 2,
+"time_s": {
+"p10": 86.86,
+"p50": 89.19,
+"p90": 91.58
+},
+"initial_p_win": 0.1381
+},
+{
+"horse_no": 6,
+"horse_name": "RISING PEARL",
+"p_win": 0.1279,
+"p_top3": 0.3894,
+"rank": 3,
+"time_s": {
+"p10": 87.42,
+"p50": 89.91,
+"p90": 92.47
+},
+"initial_p_win": 0.1279
+},
+{
+"horse_no": 5,
+"horse_name": "MY DEAR DREAM",
+"p_win": 0.0997,
+"p_top3": 0.3137,
+"rank": 4,
+"time_s": {
+"p10": 87.27,
+"p50": 89.37,
+"p90": 91.51
+},
+"initial_p_win": 0.0997
+},
+{
+"horse_no": 3,
+"horse_name": "FLOWING FLOOD",
+"p_win": 0.0867,
+"p_top3": 0.2782,
+"rank": 5,
+"time_s": {
+"p10": 87.78,
+"p50": 90.52,
+"p90": 93.35
+},
+"initial_p_win": 0.0867
+},
+{
+"horse_no": 1,
+"horse_name": "LADY CLASSMAN",
+"p_win": 0.084,
+"p_top3": 0.2734,
+"rank": 6,
+"time_s": {
+"p10": 87.17,
+"p50": 89.63,
+"p90": 92.16
+},
+"initial_p_win": 0.084
+},
+{
+"horse_no": 7,
+"horse_name": "SELLYGIRL",
+"p_win": 0.0839,
+"p_top3": 0.2762,
+"rank": 7,
+"time_s": {
+"p10": 87.33,
+"p50": 89.71,
+"p90": 92.16
+},
+"initial_p_win": 0.0839
+},
+{
+"horse_no": 4,
+"horse_name": "MY CHAKRA",
+"p_win": 0.0678,
+"p_top3": 0.2236,
+"rank": 8,
+"time_s": {
+"p10": 87.53,
+"p50": 90.06,
+"p90": 92.66
+},
+"initial_p_win": 0.0678
+},
+{
+"horse_no": 12,
+"horse_name": "PERA CORDELIA",
+"p_win": 0.0188,
+"p_top3": 0.0654,
+"rank": 9,
+"time_s": {
+"p10": 89.07,
+"p50": 92.55,
+"p90": 96.16
+},
+"initial_p_win": 0.0188
+},
+{
+"horse_no": 8,
+"horse_name": "CANFEDA GÜÇLÜBEY",
+"p_win": 0.0153,
+"p_top3": 0.0526,
+"rank": 10,
+"time_s": {
+"p10": 89.27,
+"p50": 92.22,
+"p90": 95.27
+},
+"initial_p_win": 0.0153
+},
+{
+"horse_no": 13,
+"horse_name": "TROJAN QUEEN",
+"p_win": 0.0113,
+"p_top3": 0.0396,
+"rank": 11,
+"time_s": {
+"p10": 88.32,
+"p50": 91.67,
+"p90": 95.14
+},
+"initial_p_win": 0.0113
+},
+{
+"horse_no": 11,
+"horse_name": "BULUTKAR",
+"p_win": 0.0077,
+"p_top3": 0.0283,
+"rank": 12,
+"time_s": {
+"p10": 89.22,
+"p50": 91.83,
+"p90": 94.51
+},
+"initial_p_win": 0.0077
+},
+{
+"horse_no": 9,
+"horse_name": "GECE İZ",
+"p_win": 0.0042,
+"p_top3": 0.0154,
+"rank": 13,
+"time_s": {
+"p10": 91.21,
+"p50": 94.76,
+"p90": 98.45
+},
+"initial_p_win": 0.0042
+}
+],
+"late_scratches": [
+13
+],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": 89.13,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 2,
+"time_s": 89.17,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 3,
+"time_s": 89.88,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 4,
+"time_s": 90.08,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 5,
+"time_s": 90.27,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 6,
+"time_s": 91.16,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 7,
+"time_s": 91.51,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 8,
+"time_s": 91.6,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 9,
+"time_s": 91.74,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 10,
+"time_s": 93.94,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 11,
+"time_s": 96.09,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 12,
+"time_s": 109.76,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 1,
+"winner_model_rank": 6,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": true,
+"log_loss": 2.4657,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_BURSA_5",
+"track": "Bursa",
+"race_no": 5,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 3,
+"horse_name": "CORAL REEFS",
+"p_win": 0.2538,
+"p_top3": 0.6572,
+"rank": 1,
+"time_s": {
+"p10": 86.44,
+"p50": 88.57,
+"p90": 90.75
+},
+"initial_p_win": 0.2538
+},
+{
+"horse_no": 2,
+"horse_name": "BRAVE ATHENA",
+"p_win": 0.2413,
+"p_top3": 0.6348,
+"rank": 2,
+"time_s": {
+"p10": 86.5,
+"p50": 88.69,
+"p90": 90.93
+},
+"initial_p_win": 0.2413
+},
+{
+"horse_no": 8,
+"horse_name": "COLLECTOR MAN",
+"p_win": 0.1235,
+"p_top3": 0.3982,
+"rank": 3,
+"time_s": {
+"p10": 86.95,
+"p50": 89.75,
+"p90": 92.64
+},
+"initial_p_win": 0.1235
+},
+{
+"horse_no": 6,
+"horse_name": "TODAY IS A GIFT",
+"p_win": 0.0973,
+"p_top3": 0.3178,
+"rank": 4,
+"time_s": {
+"p10": 87.08,
+"p50": 89.35,
+"p90": 91.69
+},
+"initial_p_win": 0.0973
+},
+{
+"horse_no": 7,
+"horse_name": "PERSIAN MEMO",
+"p_win": 0.0794,
+"p_top3": 0.2673,
+"rank": 5,
+"time_s": {
+"p10": 87.23,
+"p50": 89.96,
+"p90": 92.76
+},
+"initial_p_win": 0.0794
+},
+{
+"horse_no": 1,
+"horse_name": "MAYBACK",
+"p_win": 0.0579,
+"p_top3": 0.2024,
+"rank": 6,
+"time_s": {
+"p10": 87.2,
+"p50": 90.17,
+"p90": 93.24
+},
+"initial_p_win": 0.0579
+},
+{
+"horse_no": 4,
+"horse_name": "I LOVE SPEED",
+"p_win": 0.0457,
+"p_top3": 0.1638,
+"rank": 7,
+"time_s": {
+"p10": 87.52,
+"p50": 90.35,
+"p90": 93.27
+},
+"initial_p_win": 0.0457
+},
+{
+"horse_no": 10,
+"horse_name": "MESYON",
+"p_win": 0.0358,
+"p_top3": 0.1255,
+"rank": 8,
+"time_s": {
+"p10": 87.71,
+"p50": 90.47,
+"p90": 93.32
+},
+"initial_p_win": 0.0358
+},
+{
+"horse_no": 9,
+"horse_name": "LAST BREATH",
+"p_win": 0.0337,
+"p_top3": 0.1193,
+"rank": 9,
+"time_s": {
+"p10": 88.12,
+"p50": 92.12,
+"p90": 96.29
+},
+"initial_p_win": 0.0337
+},
+{
+"horse_no": 5,
+"horse_name": "SUGAR STORM",
+"p_win": 0.0266,
+"p_top3": 0.0972,
+"rank": 10,
+"time_s": {
+"p10": 87.77,
+"p50": 90.49,
+"p90": 93.3
+},
+"initial_p_win": 0.0266
+},
+{
+"horse_no": 11,
+"horse_name": "MOON ASH",
+"p_win": 0.0051,
+"p_top3": 0.0164,
+"rank": 11,
+"time_s": {
+"p10": 90.27,
+"p50": 94.22,
+"p90": 98.33
+},
+"initial_p_win": 0.0051
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": 89.33,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": 89.37,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 3,
+"time_s": 89.79,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": 90.47,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 5,
+"time_s": 90.98,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 6,
+"time_s": 91.03,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 7,
+"time_s": 91.16,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 8,
+"time_s": 91.61,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 9,
+"time_s": 92.23,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 10,
+"time_s": 92.26,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 11,
+"time_s": 93.1,
+"status": null
+}
+],
+"winner_no": 2,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": true,
+"log_loss": 1.4218,
+"parse_ok": true,
+"_market_fav": 6
+},
+{
+"race_id": "2026-12-07_BURSA_6",
+"track": "Bursa",
+"race_no": 6,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "STEEL STRONG",
+"p_win": 0.2266,
+"p_top3": 0.6111,
+"rank": 1,
+"time_s": {
+"p10": 120.29,
+"p50": 123.38,
+"p90": 126.56
+},
+"initial_p_win": 0.2266
+},
+{
+"horse_no": 8,
+"horse_name": "KRAL DAYI",
+"p_win": 0.2003,
+"p_top3": 0.5655,
+"rank": 2,
+"time_s": {
+"p10": 120.52,
+"p50": 123.52,
+"p90": 126.6
+},
+"initial_p_win": 0.2003
+},
+{
+"horse_no": 4,
+"horse_name": "CAN ALUŞ",
+"p_win": 0.1956,
+"p_top3": 0.555,
+"rank": 3,
+"time_s": {
+"p10": 120.5,
+"p50": 123.54,
+"p90": 126.66
+},
+"initial_p_win": 0.1956
+},
+{
+"horse_no": 6,
+"horse_name": "OSULLIVAN",
+"p_win": 0.1323,
+"p_top3": 0.4162,
+"rank": 4,
+"time_s": {
+"p10": 120.53,
+"p50": 124.13,
+"p90": 127.84
+},
+"initial_p_win": 0.1323
+},
+{
+"horse_no": 3,
+"horse_name": "GOLDEN SAIL",
+"p_win": 0.0962,
+"p_top3": 0.3185,
+"rank": 5,
+"time_s": {
+"p10": 121.3,
+"p50": 125.08,
+"p90": 128.99
+},
+"initial_p_win": 0.0962
+},
+{
+"horse_no": 2,
+"horse_name": "RICO PASHA",
+"p_win": 0.0504,
+"p_top3": 0.1799,
+"rank": 6,
+"time_s": {
+"p10": 121.74,
+"p50": 125.19,
+"p90": 128.74
+},
+"initial_p_win": 0.0504
+},
+{
+"horse_no": 9,
+"horse_name": "COLLECTER",
+"p_win": 0.0387,
+"p_top3": 0.1346,
+"rank": 7,
+"time_s": {
+"p10": 121.85,
+"p50": 125.52,
+"p90": 129.31
+},
+"initial_p_win": 0.0387
+},
+{
+"horse_no": 1,
+"horse_name": "LOST TREASURE",
+"p_win": 0.0317,
+"p_top3": 0.1167,
+"rank": 8,
+"time_s": {
+"p10": 121.87,
+"p50": 125.26,
+"p90": 128.75
+},
+"initial_p_win": 0.0317
+},
+{
+"horse_no": 5,
+"horse_name": "GRAND MISSION",
+"p_win": 0.0204,
+"p_top3": 0.0741,
+"rank": 9,
+"time_s": {
+"p10": 121.65,
+"p50": 125.97,
+"p90": 130.45
+},
+"initial_p_win": 0.0204
+},
+{
+"horse_no": 10,
+"horse_name": "TAYLOLO",
+"p_win": 0.0078,
+"p_top3": 0.0284,
+"rank": 10,
+"time_s": {
+"p10": 127.5,
+"p50": 133.94,
+"p90": 140.71
+},
+"initial_p_win": 0.0078
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": 123.58,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": 124.16,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 3,
+"time_s": 124.19,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 4,
+"time_s": 124.22,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 5,
+"time_s": 125.07,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 6,
+"time_s": 125.47,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 7,
+"time_s": 126.95,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 8,
+"time_s": 128.14,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 9,
+"time_s": 133.24,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 10,
+"time_s": 134.4,
+"status": null
+}
+],
+"winner_no": 4,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": true,
+"log_loss": 1.6317,
+"parse_ok": true,
+"_market_fav": 8
+},
+{
+"race_id": "2026-12-07_BURSA_7",
+"track": "Bursa",
+"race_no": 7,
+"country": "TR",
+"scope": "domestic",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 3,
+"horse_name": "SEZGİNAĞA",
+"p_win": 0.4228,
+"p_top3": 0.8612,
+"rank": 1,
+"time_s": {
+"p10": 90.32,
+"p50": 92.99,
+"p90": 95.74
+},
+"initial_p_win": 0.4228
+},
+{
+"horse_no": 7,
+"horse_name": "YEDİKAPILI",
+"p_win": 0.1906,
+"p_top3": 0.6195,
+"rank": 2,
+"time_s": {
+"p10": 90.02,
+"p50": 94.26,
+"p90": 98.69
+},
+"initial_p_win": 0.1906
+},
+{
+"horse_no": 1,
+"horse_name": "BAŞKATAY",
+"p_win": 0.1307,
+"p_top3": 0.4778,
+"rank": 3,
+"time_s": {
+"p10": 91.36,
+"p50": 94.1,
+"p90": 96.92
+},
+"initial_p_win": 0.1307
+},
+{
+"horse_no": 2,
+"horse_name": "KALEMEYDAN",
+"p_win": 0.0938,
+"p_top3": 0.3618,
+"rank": 4,
+"time_s": {
+"p10": 91.23,
+"p50": 94.42,
+"p90": 97.72
+},
+"initial_p_win": 0.0938
+},
+{
+"horse_no": 4,
+"horse_name": "SONKARINCA",
+"p_win": 0.0501,
+"p_top3": 0.2093,
+"rank": 5,
+"time_s": {
+"p10": 92.0,
+"p50": 95.73,
+"p90": 99.6
+},
+"initial_p_win": 0.0501
+},
+{
+"horse_no": 6,
+"horse_name": "YARIKKAYA FIRTINASI",
+"p_win": 0.0316,
+"p_top3": 0.1321,
+"rank": 6,
+"time_s": {
+"p10": 93.93,
+"p50": 98.95,
+"p90": 104.23
+},
+"initial_p_win": 0.0316
+},
+{
+"horse_no": 5,
+"horse_name": "TUĞRA ÇINAR",
+"p_win": 0.0223,
+"p_top3": 0.0931,
+"rank": 7,
+"time_s": {
+"p10": 94.89,
+"p50": 99.63,
+"p90": 104.61
+},
+"initial_p_win": 0.0223
+},
+{
+"horse_no": 8,
+"horse_name": "ADA PERİSİ",
+"p_win": 0.0218,
+"p_top3": 0.0936,
+"rank": 8,
+"time_s": {
+"p10": 92.96,
+"p50": 97.79,
+"p90": 102.87
+},
+"initial_p_win": 0.0218
+},
+{
+"horse_no": 12,
+"horse_name": "TURNA ŞAH",
+"p_win": 0.0131,
+"p_top3": 0.0551,
+"rank": 9,
+"time_s": {
+"p10": 93.98,
+"p50": 97.4,
+"p90": 100.95
+},
+"initial_p_win": 0.0131
+},
+{
+"horse_no": 10,
+"horse_name": "CIVILTI",
+"p_win": 0.0104,
+"p_top3": 0.0427,
+"rank": 10,
+"time_s": {
+"p10": 94.26,
+"p50": 98.77,
+"p90": 103.49
+},
+"initial_p_win": 0.0104
+},
+{
+"horse_no": 9,
+"horse_name": "ALTIN HANÇER",
+"p_win": 0.0086,
+"p_top3": 0.0364,
+"rank": 11,
+"time_s": {
+"p10": 94.83,
+"p50": 99.46,
+"p90": 104.32
+},
+"initial_p_win": 0.0086
+},
+{
+"horse_no": 11,
+"horse_name": "ECRİNCAN",
+"p_win": 0.0041,
+"p_top3": 0.0175,
+"rank": 12,
+"time_s": {
+"p10": 96.1,
+"p50": 103.22,
+"p90": 110.88
+},
+"initial_p_win": 0.0041
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 3,
+"pos": 1,
+"time_s": 93.04,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": 94.23,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 3,
+"time_s": 94.3,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 4,
+"time_s": 95.2,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": 95.98,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 6,
+"time_s": 96.36,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 7,
+"time_s": 96.46,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 8,
+"time_s": 97.64,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 9,
+"time_s": 100.81,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 10,
+"time_s": 103.32,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 11,
+"time_s": 106.94,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 12,
+"time_s": 107.21,
+"status": null
+}
+],
+"winner_no": 3,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": true,
+"log_loss": 0.8608,
+"parse_ok": true,
+"_market_fav": 3
+},
+{
+"race_id": "2026-12-07_BURSA_8",
+"track": "Bursa",
+"race_no": 8,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 6,
+"horse_name": "GRANDE TEMPESTA",
+"p_win": 0.1478,
+"p_top3": 0.415,
+"rank": 1,
+"time_s": {
+"p10": 116.38,
+"p50": 119.89,
+"p90": 123.51
+},
+"initial_p_win": 0.1478
+},
+{
+"horse_no": 3,
+"horse_name": "BOLD RUNNER",
+"p_win": 0.1399,
+"p_top3": 0.4009,
+"rank": 2,
+"time_s": {
+"p10": 115.88,
+"p50": 119.92,
+"p90": 124.09
+},
+"initial_p_win": 0.1399
+},
+{
+"horse_no": 9,
+"horse_name": "PERSONA NON GRATA",
+"p_win": 0.1367,
+"p_top3": 0.3861,
+"rank": 3,
+"time_s": {
+"p10": 116.65,
+"p50": 120.07,
+"p90": 123.58
+},
+"initial_p_win": 0.1367
+},
+{
+"horse_no": 4,
+"horse_name": "CALLATIS",
+"p_win": 0.1239,
+"p_top3": 0.3688,
+"rank": 4,
+"time_s": {
+"p10": 115.94,
+"p50": 119.28,
+"p90": 122.72
+},
+"initial_p_win": 0.1239
+},
+{
+"horse_no": 10,
+"horse_name": "EMEĞİN KARŞILIĞI",
+"p_win": 0.0894,
+"p_top3": 0.269,
+"rank": 5,
+"time_s": {
+"p10": 116.76,
+"p50": 119.48,
+"p90": 122.26
+},
+"initial_p_win": 0.0894
+},
+{
+"horse_no": 12,
+"horse_name": "DIAMOND CROWN",
+"p_win": 0.088,
+"p_top3": 0.2695,
+"rank": 6,
+"time_s": {
+"p10": 116.17,
+"p50": 120.44,
+"p90": 124.87
+},
+"initial_p_win": 0.088
+},
+{
+"horse_no": 2,
+"horse_name": "ALPS FIRE",
+"p_win": 0.074,
+"p_top3": 0.2294,
+"rank": 7,
+"time_s": {
+"p10": 116.5,
+"p50": 120.37,
+"p90": 124.37
+},
+"initial_p_win": 0.074
+},
+{
+"horse_no": 7,
+"horse_name": "İŞİN ASLI",
+"p_win": 0.0427,
+"p_top3": 0.1418,
+"rank": 8,
+"time_s": {
+"p10": 117.26,
+"p50": 120.9,
+"p90": 124.66
+},
+"initial_p_win": 0.0427
+},
+{
+"horse_no": 8,
+"horse_name": "DRAGON OF SONG",
+"p_win": 0.0416,
+"p_top3": 0.1361,
+"rank": 9,
+"time_s": {
+"p10": 117.53,
+"p50": 121.74,
+"p90": 126.11
+},
+"initial_p_win": 0.0416
+},
+{
+"horse_no": 1,
+"horse_name": "KAVALA GÜCÜ",
+"p_win": 0.0403,
+"p_top3": 0.1316,
+"rank": 10,
+"time_s": {
+"p10": 118.38,
+"p50": 128.11,
+"p90": 138.63
+},
+"initial_p_win": 0.0403
+},
+{
+"horse_no": 5,
+"horse_name": "VISERRA",
+"p_win": 0.0274,
+"p_top3": 0.0877,
+"rank": 11,
+"time_s": {
+"p10": 117.47,
+"p50": 123.06,
+"p90": 128.92
+},
+"initial_p_win": 0.0274
+},
+{
+"horse_no": 13,
+"horse_name": "LORD OF NORTH",
+"p_win": 0.0193,
+"p_top3": 0.0663,
+"rank": 12,
+"time_s": {
+"p10": 116.68,
+"p50": 120.7,
+"p90": 124.85
+},
+"initial_p_win": 0.0193
+},
+{
+"horse_no": 11,
+"horse_name": "LIGHT OF MY WORLD",
+"p_win": 0.011,
+"p_top3": 0.0379,
+"rank": 13,
+"time_s": {
+"p10": 118.61,
+"p50": 124.07,
+"p90": 129.78
+},
+"initial_p_win": 0.011
+},
+{
+"horse_no": 14,
+"horse_name": "SHARP SWORD",
+"p_win": 0.0102,
+"p_top3": 0.0348,
+"rank": 14,
+"time_s": {
+"p10": 118.84,
+"p50": 124.87,
+"p90": 131.21
+},
+"initial_p_win": 0.0102
+},
+{
+"horse_no": 15,
+"horse_name": "ASYA MİLA",
+"p_win": 0.0076,
+"p_top3": 0.0253,
+"rank": 15,
+"time_s": {
+"p10": 119.17,
+"p50": 124.49,
+"p90": 130.04
+},
+"initial_p_win": 0.0076
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": 118.16,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 2,
+"time_s": 118.18,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 3,
+"time_s": 118.84,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 4,
+"time_s": 118.92,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": 118.94,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": 121.95,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 7,
+"time_s": 122.16,
+"status": null
+},
+{
+"horse_no": 15,
+"pos": 8,
+"time_s": 123.62,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 9,
+"time_s": 125.26,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 10,
+"time_s": 126.52,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 11,
+"time_s": 127.54,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 12,
+"time_s": 127.66,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 13,
+"time_s": 128.02,
+"status": null
+},
+{
+"horse_no": 14,
+"pos": 14,
+"time_s": 128.85,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 15,
+"time_s": 133.66,
+"status": null
+}
+],
+"winner_no": 4,
+"winner_model_rank": 4,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": true,
+"log_loss": 2.0881,
+"parse_ok": true,
+"_market_fav": 6
+},
+{
+"race_id": "2026-12-07_SANLIURFA_1",
+"track": "Şanlıurfa",
+"race_no": 1,
+"country": "TR",
+"scope": "domestic",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "PRESIDENTS HORSE",
+"p_win": 0.3921,
+"p_top3": 0.8515,
+"rank": 1,
+"time_s": {
+"p10": 93.42,
+"p50": 96.28,
+"p90": 99.23
+},
+"initial_p_win": 0.3921
+},
+{
+"horse_no": 1,
+"horse_name": "ASİLBOY",
+"p_win": 0.2797,
+"p_top3": 0.7615,
+"rank": 2,
+"time_s": {
+"p10": 93.96,
+"p50": 96.98,
+"p90": 100.1
+},
+"initial_p_win": 0.2797
+},
+{
+"horse_no": 3,
+"horse_name": "APOHİKO",
+"p_win": 0.0747,
+"p_top3": 0.312,
+"rank": 3,
+"time_s": {
+"p10": 94.62,
+"p50": 99.21,
+"p90": 104.03
+},
+"initial_p_win": 0.0747
+},
+{
+"horse_no": 4,
+"horse_name": "DESERT MASTER",
+"p_win": 0.0635,
+"p_top3": 0.261,
+"rank": 4,
+"time_s": {
+"p10": 95.54,
+"p50": 100.41,
+"p90": 105.54
+},
+"initial_p_win": 0.0635
+},
+{
+"horse_no": 7,
+"horse_name": "KUZGUN GÖKMEN",
+"p_win": 0.0465,
+"p_top3": 0.1979,
+"rank": 5,
+"time_s": {
+"p10": 95.54,
+"p50": 100.03,
+"p90": 104.73
+},
+"initial_p_win": 0.0465
+},
+{
+"horse_no": 5,
+"horse_name": "HOPE HEAD",
+"p_win": 0.0429,
+"p_top3": 0.1797,
+"rank": 6,
+"time_s": {
+"p10": 94.36,
+"p50": 100.11,
+"p90": 106.21
+},
+"initial_p_win": 0.0429
+},
+{
+"horse_no": 9,
+"horse_name": "REXBOLT",
+"p_win": 0.0425,
+"p_top3": 0.186,
+"rank": 7,
+"time_s": {
+"p10": 96.28,
+"p50": 101.36,
+"p90": 106.7
+},
+"initial_p_win": 0.0425
+},
+{
+"horse_no": 10,
+"horse_name": "SHADOW KING",
+"p_win": 0.0315,
+"p_top3": 0.1361,
+"rank": 8,
+"time_s": {
+"p10": 95.66,
+"p50": 101.28,
+"p90": 107.22
+},
+"initial_p_win": 0.0315
+},
+{
+"horse_no": 6,
+"horse_name": "KOCA ÖMER",
+"p_win": 0.0175,
+"p_top3": 0.0735,
+"rank": 9,
+"time_s": {
+"p10": 97.25,
+"p50": 102.82,
+"p90": 108.71
+},
+"initial_p_win": 0.0175
+},
+{
+"horse_no": 8,
+"horse_name": "REAL GENERAL",
+"p_win": 0.009,
+"p_top3": 0.0407,
+"rank": 10,
+"time_s": {
+"p10": 101.55,
+"p50": 108.9,
+"p90": 116.79
+},
+"initial_p_win": 0.009
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": 93.11,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": 93.5,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": 94.98,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 4,
+"time_s": 96.24,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 5,
+"time_s": 96.91,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": 105.41,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 7,
+"time_s": 105.7,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 8,
+"time_s": 107.02,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 9,
+"time_s": 109.25,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": null,
+"time_s": null,
+"status": "Derecesiz"
+}
+],
+"winner_no": 4,
+"winner_model_rank": 4,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": false,
+"log_loss": 2.7566,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_SANLIURFA_2",
+"track": "Şanlıurfa",
+"race_no": 2,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 3,
+"horse_name": "ÇELİ BEZA",
+"p_win": 0.2357,
+"p_top3": 0.6244,
+"rank": 1,
+"time_s": {
+"p10": 121.19,
+"p50": 126.13,
+"p90": 131.29
+},
+"initial_p_win": 0.2357
+},
+{
+"horse_no": 7,
+"horse_name": "ATOM CEMİL",
+"p_win": 0.2323,
+"p_top3": 0.627,
+"rank": 2,
+"time_s": {
+"p10": 122.09,
+"p50": 127.17,
+"p90": 132.46
+},
+"initial_p_win": 0.2323
+},
+{
+"horse_no": 1,
+"horse_name": "CHAIN BREAKER",
+"p_win": 0.1313,
+"p_top3": 0.4148,
+"rank": 3,
+"time_s": {
+"p10": 124.06,
+"p50": 131.53,
+"p90": 139.45
+},
+"initial_p_win": 0.1313
+},
+{
+"horse_no": 5,
+"horse_name": "EVERYTHING ALRIGHT",
+"p_win": 0.1253,
+"p_top3": 0.3985,
+"rank": 4,
+"time_s": {
+"p10": 121.36,
+"p50": 126.37,
+"p90": 131.58
+},
+"initial_p_win": 0.1253
+},
+{
+"horse_no": 8,
+"horse_name": "KATANA BOY",
+"p_win": 0.083,
+"p_top3": 0.2769,
+"rank": 5,
+"time_s": {
+"p10": 121.37,
+"p50": 128.65,
+"p90": 136.38
+},
+"initial_p_win": 0.083
+},
+{
+"horse_no": 2,
+"horse_name": "DESERT FEVER",
+"p_win": 0.0704,
+"p_top3": 0.2366,
+"rank": 6,
+"time_s": {
+"p10": 122.93,
+"p50": 127.97,
+"p90": 133.22
+},
+"initial_p_win": 0.0704
+},
+{
+"horse_no": 4,
+"horse_name": "AZMİN ZAFERİ",
+"p_win": 0.0643,
+"p_top3": 0.2224,
+"rank": 7,
+"time_s": {
+"p10": 123.71,
+"p50": 128.76,
+"p90": 134.02
+},
+"initial_p_win": 0.0643
+},
+{
+"horse_no": 6,
+"horse_name": "STORM BLOOD",
+"p_win": 0.0374,
+"p_top3": 0.1283,
+"rank": 8,
+"time_s": {
+"p10": 123.59,
+"p50": 130.9,
+"p90": 138.65
+},
+"initial_p_win": 0.0374
+},
+{
+"horse_no": 9,
+"horse_name": "ZIZKA",
+"p_win": 0.0203,
+"p_top3": 0.0711,
+"rank": 9,
+"time_s": {
+"p10": 129.89,
+"p50": 138.8,
+"p90": 148.32
+},
+"initial_p_win": 0.0203
+}
+],
+"late_scratches": [
+6
+],
+"result": [
+{
+"horse_no": 9,
+"pos": 1,
+"time_s": 119.72,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": 121.38,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 3,
+"time_s": 122.41,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 4,
+"time_s": 123.63,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 5,
+"time_s": 124.62,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 6,
+"time_s": 124.81,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 7,
+"time_s": 126.87,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 8,
+"time_s": 130.6,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 9,
+"winner_model_rank": 8,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": false,
+"log_loss": 3.859,
+"parse_ok": true,
+"_market_fav": 1
+},
+{
+"race_id": "2026-12-07_SANLIURFA_3",
+"track": "Şanlıurfa",
+"race_no": 3,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 12,
+"horse_name": "BLOODSHOT",
+"p_win": 0.2101,
+"p_top3": 0.5506,
+"rank": 1,
+"time_s": {
+"p10": 89.9,
+"p50": 94.64,
+"p90": 99.63
+},
+"initial_p_win": 0.2101
+},
+{
+"horse_no": 4,
+"horse_name": "SMALL BURGAZ",
+"p_win": 0.1509,
+"p_top3": 0.4308,
+"rank": 2,
+"time_s": {
+"p10": 91.57,
+"p50": 94.56,
+"p90": 97.65
+},
+"initial_p_win": 0.1509
+},
+{
+"horse_no": 7,
+"horse_name": "ROYALGUARD",
+"p_win": 0.1401,
+"p_top3": 0.4174,
+"rank": 3,
+"time_s": {
+"p10": 91.16,
+"p50": 95.78,
+"p90": 100.63
+},
+"initial_p_win": 0.1401
+},
+{
+"horse_no": 5,
+"horse_name": "AYHAN IN MY HEART",
+"p_win": 0.1148,
+"p_top3": 0.3463,
+"rank": 4,
+"time_s": {
+"p10": 90.96,
+"p50": 95.32,
+"p90": 99.89
+},
+"initial_p_win": 0.1148
+},
+{
+"horse_no": 13,
+"horse_name": "MANY MORE",
+"p_win": 0.0971,
+"p_top3": 0.3044,
+"rank": 5,
+"time_s": {
+"p10": 92.78,
+"p50": 97.52,
+"p90": 102.51
+},
+"initial_p_win": 0.0971
+},
+{
+"horse_no": 3,
+"horse_name": "NOBLE STORM",
+"p_win": 0.0682,
+"p_top3": 0.2178,
+"rank": 6,
+"time_s": {
+"p10": 92.19,
+"p50": 95.17,
+"p90": 98.24
+},
+"initial_p_win": 0.0682
+},
+{
+"horse_no": 8,
+"horse_name": "MY MOON",
+"p_win": 0.0556,
+"p_top3": 0.183,
+"rank": 7,
+"time_s": {
+"p10": 92.06,
+"p50": 96.24,
+"p90": 100.62
+},
+"initial_p_win": 0.0556
+},
+{
+"horse_no": 9,
+"horse_name": "NIGHT KING",
+"p_win": 0.0498,
+"p_top3": 0.1626,
+"rank": 8,
+"time_s": {
+"p10": 91.85,
+"p50": 95.84,
+"p90": 100.0
+},
+"initial_p_win": 0.0498
+},
+{
+"horse_no": 10,
+"horse_name": "CEMO CAN",
+"p_win": 0.039,
+"p_top3": 0.1308,
+"rank": 9,
+"time_s": {
+"p10": 92.26,
+"p50": 96.43,
+"p90": 100.79
+},
+"initial_p_win": 0.039
+},
+{
+"horse_no": 2,
+"horse_name": "MY ARES",
+"p_win": 0.0238,
+"p_top3": 0.0844,
+"rank": 10,
+"time_s": {
+"p10": 92.97,
+"p50": 97.16,
+"p90": 101.54
+},
+"initial_p_win": 0.0238
+},
+{
+"horse_no": 11,
+"horse_name": "SUPER SHOW",
+"p_win": 0.022,
+"p_top3": 0.0717,
+"rank": 11,
+"time_s": {
+"p10": 92.75,
+"p50": 97.0,
+"p90": 101.45
+},
+"initial_p_win": 0.022
+},
+{
+"horse_no": 6,
+"horse_name": "RAHAT OLL",
+"p_win": 0.0196,
+"p_top3": 0.0694,
+"rank": 12,
+"time_s": {
+"p10": 93.84,
+"p50": 99.09,
+"p90": 104.63
+},
+"initial_p_win": 0.0196
+},
+{
+"horse_no": 1,
+"horse_name": "KAREEM BUGHRA",
+"p_win": 0.009,
+"p_top3": 0.0306,
+"rank": 13,
+"time_s": {
+"p10": 94.52,
+"p50": 99.3,
+"p90": 104.32
+},
+"initial_p_win": 0.009
+}
+],
+"late_scratches": [
+1
+],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": 90.75,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 2,
+"time_s": 92.22,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 3,
+"time_s": 92.4,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 4,
+"time_s": 92.5,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 5,
+"time_s": 92.73,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 6,
+"time_s": 93.45,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 7,
+"time_s": 95.22,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 8,
+"time_s": 95.23,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 9,
+"time_s": 96.58,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 10,
+"time_s": 96.78,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 11,
+"time_s": 101.41,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 12,
+"time_s": 115.62,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 4,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": false,
+"log_loss": 1.8821,
+"parse_ok": true,
+"_market_fav": 10
+},
+{
+"race_id": "2026-12-07_SANLIURFA_4",
+"track": "Şanlıurfa",
+"race_no": 4,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 3,
+"horse_name": "BİÇERROZA",
+"p_win": 0.2528,
+"p_top3": 0.6187,
+"rank": 1,
+"time_s": {
+"p10": 101.17,
+"p50": 104.95,
+"p90": 108.88
+},
+"initial_p_win": 0.2528
+},
+{
+"horse_no": 6,
+"horse_name": "ÖMERİNOĞLU",
+"p_win": 0.1424,
+"p_top3": 0.4149,
+"rank": 2,
+"time_s": {
+"p10": 101.71,
+"p50": 105.3,
+"p90": 109.02
+},
+"initial_p_win": 0.1424
+},
+{
+"horse_no": 8,
+"horse_name": "KÜÇÜK BOZTEPE",
+"p_win": 0.1012,
+"p_top3": 0.3137,
+"rank": 3,
+"time_s": {
+"p10": 101.72,
+"p50": 106.01,
+"p90": 110.47
+},
+"initial_p_win": 0.1012
+},
+{
+"horse_no": 7,
+"horse_name": "BÖRÜTAY",
+"p_win": 0.0768,
+"p_top3": 0.244,
+"rank": 4,
+"time_s": {
+"p10": 102.33,
+"p50": 107.42,
+"p90": 112.75
+},
+"initial_p_win": 0.0768
+},
+{
+"horse_no": 14,
+"horse_name": "GÜVENABİ",
+"p_win": 0.0649,
+"p_top3": 0.2103,
+"rank": 5,
+"time_s": {
+"p10": 102.86,
+"p50": 106.9,
+"p90": 111.1
+},
+"initial_p_win": 0.0649
+},
+{
+"horse_no": 4,
+"horse_name": "İLKAYOĞLU",
+"p_win": 0.0645,
+"p_top3": 0.2138,
+"rank": 6,
+"time_s": {
+"p10": 102.39,
+"p50": 106.73,
+"p90": 111.27
+},
+"initial_p_win": 0.0645
+},
+{
+"horse_no": 9,
+"horse_name": "UMUDUM DENİZ",
+"p_win": 0.0526,
+"p_top3": 0.1704,
+"rank": 7,
+"time_s": {
+"p10": 103.05,
+"p50": 107.12,
+"p90": 111.34
+},
+"initial_p_win": 0.0526
+},
+{
+"horse_no": 1,
+"horse_name": "MUCİT TAY",
+"p_win": 0.0515,
+"p_top3": 0.1683,
+"rank": 8,
+"time_s": {
+"p10": 102.98,
+"p50": 110.92,
+"p90": 119.48
+},
+"initial_p_win": 0.0515
+},
+{
+"horse_no": 2,
+"horse_name": "BERATKIZ",
+"p_win": 0.0458,
+"p_top3": 0.1526,
+"rank": 9,
+"time_s": {
+"p10": 103.94,
+"p50": 109.62,
+"p90": 115.62
+},
+"initial_p_win": 0.0458
+},
+{
+"horse_no": 5,
+"horse_name": "KRALDOĞAN",
+"p_win": 0.0425,
+"p_top3": 0.1399,
+"rank": 10,
+"time_s": {
+"p10": 105.71,
+"p50": 112.3,
+"p90": 119.3
+},
+"initial_p_win": 0.0425
+},
+{
+"horse_no": 11,
+"horse_name": "BIÇKIN KRAL",
+"p_win": 0.0411,
+"p_top3": 0.1364,
+"rank": 11,
+"time_s": {
+"p10": 103.03,
+"p50": 108.25,
+"p90": 113.75
+},
+"initial_p_win": 0.0411
+},
+{
+"horse_no": 13,
+"horse_name": "TAŞPINAR",
+"p_win": 0.0305,
+"p_top3": 0.1026,
+"rank": 12,
+"time_s": {
+"p10": 103.38,
+"p50": 108.79,
+"p90": 114.47
+},
+"initial_p_win": 0.0305
+},
+{
+"horse_no": 12,
+"horse_name": "HAMDİ AĞA",
+"p_win": 0.0193,
+"p_top3": 0.0666,
+"rank": 13,
+"time_s": {
+"p10": 104.07,
+"p50": 109.64,
+"p90": 115.52
+},
+"initial_p_win": 0.0193
+},
+{
+"horse_no": 10,
+"horse_name": "ÇILGIN HEME",
+"p_win": 0.0141,
+"p_top3": 0.048,
+"rank": 14,
+"time_s": {
+"p10": 102.64,
+"p50": 108.45,
+"p90": 114.59
+},
+"initial_p_win": 0.0141
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 6,
+"pos": 1,
+"time_s": 101.4,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 2,
+"time_s": 102.52,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": 102.95,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 4,
+"time_s": 103.13,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 5,
+"time_s": 103.15,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 6,
+"time_s": 103.27,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 7,
+"time_s": 104.83,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 8,
+"time_s": 105.31,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 9,
+"time_s": 107.41,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 10,
+"time_s": 109.75,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 11,
+"time_s": 110.16,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 12,
+"time_s": 110.82,
+"status": null
+},
+{
+"horse_no": 14,
+"pos": 13,
+"time_s": 113.58,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 14,
+"time_s": 123.54,
+"status": null
+}
+],
+"winner_no": 6,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": false,
+"log_loss": 1.9491,
+"parse_ok": true,
+"_market_fav": 3
+},
+{
+"race_id": "2026-12-07_SANLIURFA_5",
+"track": "Şanlıurfa",
+"race_no": 5,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "ÇAKAL ÇÖKERTEN",
+"p_win": 0.2236,
+"p_top3": 0.581,
+"rank": 1,
+"time_s": {
+"p10": 85.5,
+"p50": 88.75,
+"p90": 92.13
+},
+"initial_p_win": 0.2236
+},
+{
+"horse_no": 5,
+"horse_name": "KARAMAHMUTOĞLU",
+"p_win": 0.1477,
+"p_top3": 0.4313,
+"rank": 2,
+"time_s": {
+"p10": 86.35,
+"p50": 89.67,
+"p90": 93.11
+},
+"initial_p_win": 0.1477
+},
+{
+"horse_no": 11,
+"horse_name": "MAÇKA BEY",
+"p_win": 0.1352,
+"p_top3": 0.3988,
+"rank": 3,
+"time_s": {
+"p10": 86.18,
+"p50": 89.52,
+"p90": 92.99
+},
+"initial_p_win": 0.1352
+},
+{
+"horse_no": 8,
+"horse_name": "KIRDOĞAN",
+"p_win": 0.1011,
+"p_top3": 0.3159,
+"rank": 4,
+"time_s": {
+"p10": 85.64,
+"p50": 90.36,
+"p90": 95.33
+},
+"initial_p_win": 0.1011
+},
+{
+"horse_no": 6,
+"horse_name": "KAUÇUKÇU",
+"p_win": 0.0856,
+"p_top3": 0.2751,
+"rank": 5,
+"time_s": {
+"p10": 85.24,
+"p50": 90.78,
+"p90": 96.67
+},
+"initial_p_win": 0.0856
+},
+{
+"horse_no": 10,
+"horse_name": "AMİRSOYLU",
+"p_win": 0.0852,
+"p_top3": 0.2717,
+"rank": 6,
+"time_s": {
+"p10": 85.89,
+"p50": 90.02,
+"p90": 94.36
+},
+"initial_p_win": 0.0852
+},
+{
+"horse_no": 2,
+"horse_name": "ALEMİCİHAN",
+"p_win": 0.0837,
+"p_top3": 0.2626,
+"rank": 7,
+"time_s": {
+"p10": 85.03,
+"p50": 91.26,
+"p90": 97.94
+},
+"initial_p_win": 0.0837
+},
+{
+"horse_no": 3,
+"horse_name": "ATEŞATAR",
+"p_win": 0.0389,
+"p_top3": 0.1295,
+"rank": 8,
+"time_s": {
+"p10": 86.54,
+"p50": 92.3,
+"p90": 98.45
+},
+"initial_p_win": 0.0389
+},
+{
+"horse_no": 4,
+"horse_name": "BİLDENBİR",
+"p_win": 0.0324,
+"p_top3": 0.1081,
+"rank": 9,
+"time_s": {
+"p10": 85.7,
+"p50": 95.82,
+"p90": 107.13
+},
+"initial_p_win": 0.0324
+},
+{
+"horse_no": 12,
+"horse_name": "DOKTOR MEMO",
+"p_win": 0.0298,
+"p_top3": 0.0972,
+"rank": 10,
+"time_s": {
+"p10": 86.9,
+"p50": 91.88,
+"p90": 97.14
+},
+"initial_p_win": 0.0298
+},
+{
+"horse_no": 7,
+"horse_name": "KAVİM",
+"p_win": 0.0155,
+"p_top3": 0.0542,
+"rank": 11,
+"time_s": {
+"p10": 87.92,
+"p50": 96.14,
+"p90": 105.13
+},
+"initial_p_win": 0.0155
+},
+{
+"horse_no": 9,
+"horse_name": "ALMİNA",
+"p_win": 0.0127,
+"p_top3": 0.0443,
+"rank": 12,
+"time_s": {
+"p10": 88.99,
+"p50": 95.97,
+"p90": 103.51
+},
+"initial_p_win": 0.0127
+},
+{
+"horse_no": 13,
+"horse_name": "TUMBUL ALİCAN",
+"p_win": 0.0085,
+"p_top3": 0.0304,
+"rank": 13,
+"time_s": {
+"p10": 88.95,
+"p50": 94.88,
+"p90": 101.21
+},
+"initial_p_win": 0.0085
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 8,
+"pos": 1,
+"time_s": 85.2,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": 86.63,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 3,
+"time_s": 86.75,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 4,
+"time_s": 87.88,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 5,
+"time_s": 88.14,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 6,
+"time_s": 88.44,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 7,
+"time_s": 89.35,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 8,
+"time_s": 89.96,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 9,
+"time_s": 91.03,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 10,
+"time_s": 93.8,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 11,
+"time_s": 95.43,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 12,
+"time_s": 115.08,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 13,
+"time_s": 123.67,
+"status": null
+}
+],
+"winner_no": 8,
+"winner_model_rank": 4,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": false,
+"log_loss": 2.2915,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_SANLIURFA_6",
+"track": "Şanlıurfa",
+"race_no": 6,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "PEKALP",
+"p_win": 0.2321,
+"p_top3": 0.5909,
+"rank": 1,
+"time_s": {
+"p10": 139.65,
+"p50": 149.56,
+"p90": 160.17
+},
+"initial_p_win": 0.2321
+},
+{
+"horse_no": 1,
+"horse_name": "GREEN MILE",
+"p_win": 0.147,
+"p_top3": 0.4336,
+"rank": 2,
+"time_s": {
+"p10": 139.93,
+"p50": 148.26,
+"p90": 157.09
+},
+"initial_p_win": 0.147
+},
+{
+"horse_no": 6,
+"horse_name": "OLGUNADAM",
+"p_win": 0.1132,
+"p_top3": 0.3538,
+"rank": 3,
+"time_s": {
+"p10": 141.43,
+"p50": 148.21,
+"p90": 155.33
+},
+"initial_p_win": 0.1132
+},
+{
+"horse_no": 9,
+"horse_name": "CİNDERELLA",
+"p_win": 0.1053,
+"p_top3": 0.3289,
+"rank": 4,
+"time_s": {
+"p10": 142.6,
+"p50": 148.91,
+"p90": 155.5
+},
+"initial_p_win": 0.1053
+},
+{
+"horse_no": 4,
+"horse_name": "CENGEBEY",
+"p_win": 0.102,
+"p_top3": 0.3164,
+"rank": 5,
+"time_s": {
+"p10": 140.7,
+"p50": 147.6,
+"p90": 154.84
+},
+"initial_p_win": 0.102
+},
+{
+"horse_no": 5,
+"horse_name": "MEGA STAR",
+"p_win": 0.0852,
+"p_top3": 0.27,
+"rank": 6,
+"time_s": {
+"p10": 141.94,
+"p50": 149.61,
+"p90": 157.68
+},
+"initial_p_win": 0.0852
+},
+{
+"horse_no": 2,
+"horse_name": "YALNIZ BABA",
+"p_win": 0.0791,
+"p_top3": 0.2548,
+"rank": 7,
+"time_s": {
+"p10": 142.3,
+"p50": 151.83,
+"p90": 162.0
+},
+"initial_p_win": 0.0791
+},
+{
+"horse_no": 10,
+"horse_name": "KARAŞİMŞEK",
+"p_win": 0.0615,
+"p_top3": 0.2019,
+"rank": 8,
+"time_s": {
+"p10": 141.78,
+"p50": 149.44,
+"p90": 157.5
+},
+"initial_p_win": 0.0615
+},
+{
+"horse_no": 3,
+"horse_name": "BAŞ ALP",
+"p_win": 0.056,
+"p_top3": 0.186,
+"rank": 9,
+"time_s": {
+"p10": 138.44,
+"p50": 151.76,
+"p90": 166.37
+},
+"initial_p_win": 0.056
+},
+{
+"horse_no": 8,
+"horse_name": "TARGUTAY",
+"p_win": 0.0184,
+"p_top3": 0.0639,
+"rank": 10,
+"time_s": {
+"p10": 151.28,
+"p50": 167.95,
+"p90": 186.45
+},
+"initial_p_win": 0.0184
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 7,
+"pos": 1,
+"time_s": 138.95,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 2,
+"time_s": 141.01,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 3,
+"time_s": 142.49,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 4,
+"time_s": 142.99,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 5,
+"time_s": 149.19,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": 155.0,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 7,
+"time_s": 155.63,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 8,
+"time_s": 155.68,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 9,
+"time_s": 156.31,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 10,
+"time_s": 265.87,
+"status": null
+}
+],
+"winner_no": 7,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": false,
+"log_loss": 1.4604,
+"parse_ok": true,
+"_market_fav": 7
+},
+{
+"race_id": "2026-12-07_SANLIURFA_7",
+"track": "Şanlıurfa",
+"race_no": 7,
+"country": "TR",
+"scope": "domestic",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 5,
+"horse_name": "KLIMMORE",
+"p_win": 0.3665,
+"p_top3": 0.8225,
+"rank": 1,
+"time_s": {
+"p10": 92.87,
+"p50": 95.41,
+"p90": 98.01
+},
+"initial_p_win": 0.3665
+},
+{
+"horse_no": 1,
+"horse_name": "GLACIUS BOREAS",
+"p_win": 0.1972,
+"p_top3": 0.6146,
+"rank": 2,
+"time_s": {
+"p10": 93.89,
+"p50": 96.48,
+"p90": 99.14
+},
+"initial_p_win": 0.1972
+},
+{
+"horse_no": 9,
+"horse_name": "VIA SISTINO",
+"p_win": 0.1645,
+"p_top3": 0.5405,
+"rank": 3,
+"time_s": {
+"p10": 93.42,
+"p50": 96.68,
+"p90": 100.05
+},
+"initial_p_win": 0.1645
+},
+{
+"horse_no": 4,
+"horse_name": "KING ATEROK",
+"p_win": 0.1308,
+"p_top3": 0.4627,
+"rank": 4,
+"time_s": {
+"p10": 93.86,
+"p50": 97.15,
+"p90": 100.57
+},
+"initial_p_win": 0.1308
+},
+{
+"horse_no": 2,
+"horse_name": "BERNARDO",
+"p_win": 0.0484,
+"p_top3": 0.1867,
+"rank": 5,
+"time_s": {
+"p10": 95.12,
+"p50": 100.27,
+"p90": 105.69
+},
+"initial_p_win": 0.0484
+},
+{
+"horse_no": 3,
+"horse_name": "JER",
+"p_win": 0.0449,
+"p_top3": 0.1756,
+"rank": 6,
+"time_s": {
+"p10": 95.34,
+"p50": 99.5,
+"p90": 103.84
+},
+"initial_p_win": 0.0449
+},
+{
+"horse_no": 6,
+"horse_name": "REBEL VAGABOND",
+"p_win": 0.0187,
+"p_top3": 0.0747,
+"rank": 7,
+"time_s": {
+"p10": 97.0,
+"p50": 103.09,
+"p90": 109.56
+},
+"initial_p_win": 0.0187
+},
+{
+"horse_no": 8,
+"horse_name": "SUPPRESSOR",
+"p_win": 0.0157,
+"p_top3": 0.0648,
+"rank": 8,
+"time_s": {
+"p10": 95.93,
+"p50": 101.6,
+"p90": 107.62
+},
+"initial_p_win": 0.0157
+},
+{
+"horse_no": 7,
+"horse_name": "SHOWA HİROHİTO",
+"p_win": 0.0133,
+"p_top3": 0.058,
+"rank": 9,
+"time_s": {
+"p10": 95.27,
+"p50": 103.19,
+"p90": 111.78
+},
+"initial_p_win": 0.0133
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": 92.06,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 2,
+"time_s": 93.34,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 3,
+"time_s": 93.88,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 4,
+"time_s": 94.44,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": 96.04,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 6,
+"time_s": 99.38,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 7,
+"time_s": 100.08,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 8,
+"time_s": 103.72,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 9,
+"time_s": 117.25,
+"status": null
+}
+],
+"winner_no": 1,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": false,
+"log_loss": 1.6235,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_SANLIURFA_8",
+"track": "Şanlıurfa",
+"race_no": 8,
+"country": "TR",
+"scope": "domestic",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-06T12:03:16+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 3,
+"horse_name": "THE REAL HERO",
+"p_win": 0.1397,
+"p_top3": 0.3958,
+"rank": 1,
+"time_s": {
+"p10": 90.65,
+"p50": 94.61,
+"p90": 98.76
+},
+"initial_p_win": 0.1397
+},
+{
+"horse_no": 12,
+"horse_name": "KİNG İHSAN",
+"p_win": 0.125,
+"p_top3": 0.3614,
+"rank": 2,
+"time_s": {
+"p10": 90.98,
+"p50": 94.07,
+"p90": 97.26
+},
+"initial_p_win": 0.125
+},
+{
+"horse_no": 11,
+"horse_name": "BROMANCE",
+"p_win": 0.1235,
+"p_top3": 0.3501,
+"rank": 3,
+"time_s": {
+"p10": 91.6,
+"p50": 95.21,
+"p90": 98.97
+},
+"initial_p_win": 0.1235
+},
+{
+"horse_no": 6,
+"horse_name": "MY BRAVE SON",
+"p_win": 0.1039,
+"p_top3": 0.3072,
+"rank": 4,
+"time_s": {
+"p10": 91.25,
+"p50": 94.44,
+"p90": 97.74
+},
+"initial_p_win": 0.1039
+},
+{
+"horse_no": 1,
+"horse_name": "ŞİMENDİFER",
+"p_win": 0.0997,
+"p_top3": 0.3002,
+"rank": 5,
+"time_s": {
+"p10": 91.02,
+"p50": 94.88,
+"p90": 98.91
+},
+"initial_p_win": 0.0997
+},
+{
+"horse_no": 10,
+"horse_name": "RAND ROWER",
+"p_win": 0.0973,
+"p_top3": 0.289,
+"rank": 6,
+"time_s": {
+"p10": 91.72,
+"p50": 94.7,
+"p90": 97.77
+},
+"initial_p_win": 0.0973
+},
+{
+"horse_no": 4,
+"horse_name": "DİPLOMAT ZAFER",
+"p_win": 0.065,
+"p_top3": 0.2049,
+"rank": 7,
+"time_s": {
+"p10": 92.06,
+"p50": 95.1,
+"p90": 98.24
+},
+"initial_p_win": 0.065
+},
+{
+"horse_no": 15,
+"horse_name": "ARTAX",
+"p_win": 0.0474,
+"p_top3": 0.1511,
+"rank": 8,
+"time_s": {
+"p10": 91.79,
+"p50": 98.72,
+"p90": 106.19
+},
+"initial_p_win": 0.0474
+},
+{
+"horse_no": 7,
+"horse_name": "ANDROMEDA STAR",
+"p_win": 0.0462,
+"p_top3": 0.1482,
+"rank": 9,
+"time_s": {
+"p10": 91.51,
+"p50": 95.74,
+"p90": 100.16
+},
+"initial_p_win": 0.0462
+},
+{
+"horse_no": 2,
+"horse_name": "SPEEDING BULLET",
+"p_win": 0.0407,
+"p_top3": 0.1303,
+"rank": 10,
+"time_s": {
+"p10": 92.2,
+"p50": 96.26,
+"p90": 100.51
+},
+"initial_p_win": 0.0407
+},
+{
+"horse_no": 5,
+"horse_name": "MY SİXTH SENSE",
+"p_win": 0.0312,
+"p_top3": 0.0989,
+"rank": 11,
+"time_s": {
+"p10": 93.0,
+"p50": 96.86,
+"p90": 100.89
+},
+"initial_p_win": 0.0312
+},
+{
+"horse_no": 8,
+"horse_name": "I RO",
+"p_win": 0.0265,
+"p_top3": 0.0871,
+"rank": 12,
+"time_s": {
+"p10": 92.5,
+"p50": 95.55,
+"p90": 98.71
+},
+"initial_p_win": 0.0265
+},
+{
+"horse_no": 9,
+"horse_name": "BATIMERT",
+"p_win": 0.0256,
+"p_top3": 0.079,
+"rank": 13,
+"time_s": {
+"p10": 92.71,
+"p50": 96.83,
+"p90": 101.13
+},
+"initial_p_win": 0.0256
+},
+{
+"horse_no": 13,
+"horse_name": "KARA ÇİÇİN",
+"p_win": 0.0163,
+"p_top3": 0.0571,
+"rank": 14,
+"time_s": {
+"p10": 93.69,
+"p50": 98.95,
+"p90": 104.5
+},
+"initial_p_win": 0.0163
+},
+{
+"horse_no": 14,
+"horse_name": "BERHUDAR",
+"p_win": 0.0119,
+"p_top3": 0.0396,
+"rank": 15,
+"time_s": {
+"p10": 93.95,
+"p50": 98.44,
+"p90": 103.15
+},
+"initial_p_win": 0.0119
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 12,
+"pos": 1,
+"time_s": 89.78,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": 90.16,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 3,
+"time_s": 90.89,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 4,
+"time_s": 91.74,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 5,
+"time_s": 91.94,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 6,
+"time_s": 92.28,
+"status": null
+},
+{
+"horse_no": 14,
+"pos": 7,
+"time_s": 93.52,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 8,
+"time_s": 93.54,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 9,
+"time_s": 95.3,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 10,
+"time_s": 96.07,
+"status": null
+},
+{
+"horse_no": 15,
+"pos": 11,
+"time_s": 99.13,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 12,
+"time_s": 100.56,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 13,
+"time_s": 101.38,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 14,
+"time_s": 102.22,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 15,
+"time_s": 102.34,
+"status": null
+}
+],
+"winner_no": 12,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": false,
+"log_loss": 2.0793,
+"parse_ok": true,
+"_market_fav": 12
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_1",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 1,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "PROSEWRITER (IRE)",
+"p_win": 0.4268,
+"p_top3": 0.8834,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.4268
+},
+{
+"horse_no": 3,
+"horse_name": "PEROLA (FR)",
+"p_win": 0.2224,
+"p_top3": 0.699,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2224
+},
+{
+"horse_no": 2,
+"horse_name": "ALBERTILINI (IRE)",
+"p_win": 0.1121,
+"p_top3": 0.4408,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1121
+},
+{
+"horse_no": 5,
+"horse_name": "CICI'S SECRET (GB)",
+"p_win": 0.0948,
+"p_top3": 0.3768,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0948
+},
+{
+"horse_no": 6,
+"horse_name": "EASTON ARROW (IRE)",
+"p_win": 0.0895,
+"p_top3": 0.3597,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0895
+},
+{
+"horse_no": 4,
+"horse_name": "AU POINT (GB)",
+"p_win": 0.0545,
+"p_top3": 0.2404,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0545
+}
+],
+"late_scratches": [
+5,
+6
+],
+"result": [
+{
+"horse_no": 3,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+},
+{
+"horse_no": 5,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 3,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.2997,
+"parse_ok": true,
+"_market_fav": 1
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_2",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 2,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "FAHIDI (IRE)",
+"p_win": 0.2536,
+"p_top3": 0.6506,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2536
+},
+{
+"horse_no": 3,
+"horse_name": "JOSEPH (GB)",
+"p_win": 0.1921,
+"p_top3": 0.5494,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1921
+},
+{
+"horse_no": 1,
+"horse_name": "GREAT BEDWYN (GB)",
+"p_win": 0.1318,
+"p_top3": 0.4127,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1318
+},
+{
+"horse_no": 4,
+"horse_name": "EDUCATOR (GB)",
+"p_win": 0.1209,
+"p_top3": 0.3929,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1209
+},
+{
+"horse_no": 7,
+"horse_name": "RAINTOWN (IRE)",
+"p_win": 0.1068,
+"p_top3": 0.3514,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.1068
+},
+{
+"horse_no": 6,
+"horse_name": "CHARLIE'S CHOICE (GB)",
+"p_win": 0.1065,
+"p_top3": 0.3467,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.1065
+},
+{
+"horse_no": 5,
+"horse_name": "THINTHREAD (GB)",
+"p_win": 0.0883,
+"p_top3": 0.2964,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0883
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 7,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 2,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.372,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_3",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 3,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "FAROUCHE (GB)",
+"p_win": 0.2862,
+"p_top3": 0.6797,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2862
+},
+{
+"horse_no": 5,
+"horse_name": "MYSTIC SHADOW (GB)",
+"p_win": 0.1405,
+"p_top3": 0.4195,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1405
+},
+{
+"horse_no": 2,
+"horse_name": "BET YOU CAN'T (IRE)",
+"p_win": 0.117,
+"p_top3": 0.3677,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.117
+},
+{
+"horse_no": 3,
+"horse_name": "MARK'S QUEEN (IRE)",
+"p_win": 0.0925,
+"p_top3": 0.3014,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0925
+},
+{
+"horse_no": 4,
+"horse_name": "MESOLITHIC (GB)",
+"p_win": 0.0772,
+"p_top3": 0.2513,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0772
+},
+{
+"horse_no": 10,
+"horse_name": "ZORYA (GB)",
+"p_win": 0.0628,
+"p_top3": 0.2119,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0628
+},
+{
+"horse_no": 1,
+"horse_name": "ATINA SUPERIORE (GB)",
+"p_win": 0.0615,
+"p_top3": 0.2102,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0615
+},
+{
+"horse_no": 6,
+"horse_name": "SCARLETT'S SPELL (IRE)",
+"p_win": 0.0599,
+"p_top3": 0.2031,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0599
+},
+{
+"horse_no": 9,
+"horse_name": "PRINCESS LYDIA (GB)",
+"p_win": 0.056,
+"p_top3": 0.1923,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.056
+},
+{
+"horse_no": 8,
+"horse_name": "PARISIENNE LOVE (GB)",
+"p_win": 0.0465,
+"p_top3": 0.163,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0465
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 6,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 10,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 6,
+"winner_model_rank": 8,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": null,
+"log_loss": 2.8152,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_4",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 4,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "JAHAMI (GB)",
+"p_win": 0.3477,
+"p_top3": 0.7792,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.3477
+},
+{
+"horse_no": 3,
+"horse_name": "LADY PERDITA (GB)",
+"p_win": 0.2004,
+"p_top3": 0.5951,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2004
+},
+{
+"horse_no": 6,
+"horse_name": "ANOTHER SKY (GB)",
+"p_win": 0.1413,
+"p_top3": 0.4639,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1413
+},
+{
+"horse_no": 8,
+"horse_name": "MARY CARR (GB)",
+"p_win": 0.0709,
+"p_top3": 0.2536,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0709
+},
+{
+"horse_no": 4,
+"horse_name": "SACRED MOMENT (IRE)",
+"p_win": 0.0671,
+"p_top3": 0.2495,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0671
+},
+{
+"horse_no": 7,
+"horse_name": "GARDEN MAZE (GB)",
+"p_win": 0.0516,
+"p_top3": 0.2013,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0516
+},
+{
+"horse_no": 5,
+"horse_name": "TROPIKS (GB)",
+"p_win": 0.0457,
+"p_top3": 0.1697,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0457
+},
+{
+"horse_no": 9,
+"horse_name": "PALANOVA (GB)",
+"p_win": 0.0381,
+"p_top3": 0.144,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0381
+},
+{
+"horse_no": 1,
+"horse_name": "CATALISTIC (IRE)",
+"p_win": 0.0374,
+"p_top3": 0.1437,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0374
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 9,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 2,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.0566,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_5",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 5,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "URUMITA (IRE)",
+"p_win": 0.2233,
+"p_top3": 0.6119,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2233
+},
+{
+"horse_no": 3,
+"horse_name": "BIRKACRE BROW (GB)",
+"p_win": 0.2094,
+"p_top3": 0.5948,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2094
+},
+{
+"horse_no": 2,
+"horse_name": "GO GO GIRL (GB)",
+"p_win": 0.2092,
+"p_top3": 0.592,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.2092
+},
+{
+"horse_no": 5,
+"horse_name": "NAVAL COP (GB)",
+"p_win": 0.139,
+"p_top3": 0.4368,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.139
+},
+{
+"horse_no": 6,
+"horse_name": "HALLIWELL STREAM (IRE)",
+"p_win": 0.0816,
+"p_top3": 0.277,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0816
+},
+{
+"horse_no": 7,
+"horse_name": "WOPBOPALOOMOP (GB)",
+"p_win": 0.0782,
+"p_top3": 0.2748,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0782
+},
+{
+"horse_no": 4,
+"horse_name": "ROMEO GUEST (GB)",
+"p_win": 0.0594,
+"p_top3": 0.2126,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0594
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 7,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 7,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 7,
+"winner_model_rank": 6,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": null,
+"log_loss": 2.5486,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_6",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 6,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 6,
+"horse_name": "DOVE TALE (GER)",
+"p_win": 0.2307,
+"p_top3": 0.6188,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2307
+},
+{
+"horse_no": 1,
+"horse_name": "AMADA MILA (CHI)",
+"p_win": 0.2127,
+"p_top3": 0.5855,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2127
+},
+{
+"horse_no": 3,
+"horse_name": "SHE COMMANDS (IRE)",
+"p_win": 0.1423,
+"p_top3": 0.4382,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1423
+},
+{
+"horse_no": 4,
+"horse_name": "BLACK CHIFFON (GB)",
+"p_win": 0.1254,
+"p_top3": 0.4052,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1254
+},
+{
+"horse_no": 7,
+"horse_name": "SIBLING RIVELRY (GB)",
+"p_win": 0.1061,
+"p_top3": 0.3504,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.1061
+},
+{
+"horse_no": 2,
+"horse_name": "LADY DORA MAE (IRE)",
+"p_win": 0.1005,
+"p_top3": 0.3279,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.1005
+},
+{
+"horse_no": 5,
+"horse_name": "CHARMAINE (GB)",
+"p_win": 0.0823,
+"p_top3": 0.274,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0823
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 3,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 7,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 3,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.9498,
+"parse_ok": true,
+"_market_fav": 3
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_7",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 7,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T16:31:42+03:00",
+"note": "2 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "AURORA MAJESTY (IRE)",
+"p_win": 0.2689,
+"p_top3": 0.7529,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2465
+},
+{
+"horse_no": 3,
+"horse_name": "BROADWAY ACT (IRE)",
+"p_win": 0.2588,
+"p_top3": 0.7383,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2029
+},
+{
+"horse_no": 5,
+"horse_name": "THE WATCHER (IRE)",
+"p_win": 0.2565,
+"p_top3": 0.7301,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.2205
+},
+{
+"horse_no": 4,
+"horse_name": "DAPPER GUEST (IRE)",
+"p_win": 0.1543,
+"p_top3": 0.5391,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1859
+},
+{
+"horse_no": 6,
+"horse_name": "ONE MORE (IRE)",
+"p_win": 0.0615,
+"p_top3": 0.2397,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0508
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 1,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.3134,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_8",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 8,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T16:31:42+03:00",
+"note": "7 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "STOCK MARKET (GB)",
+"p_win": 0.1788,
+"p_top3": 0.4781,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.1587
+},
+{
+"horse_no": 11,
+"horse_name": "SIR RODNEYREDBLOOD (GB)",
+"p_win": 0.1512,
+"p_top3": 0.4299,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1572
+},
+{
+"horse_no": 5,
+"horse_name": "ROMAN SPRING (IRE)",
+"p_win": 0.1208,
+"p_top3": 0.3637,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.0999
+},
+{
+"horse_no": 6,
+"horse_name": "MY MATE MACKLEY (GB)",
+"p_win": 0.1013,
+"p_top3": 0.3052,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0803
+},
+{
+"horse_no": 8,
+"horse_name": "SOLID BOND (IRE)",
+"p_win": 0.1001,
+"p_top3": 0.3007,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0851
+},
+{
+"horse_no": 2,
+"horse_name": "WALKING ON CLOUDS (IRE)",
+"p_win": 0.0803,
+"p_top3": 0.2502,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.073
+},
+{
+"horse_no": 3,
+"horse_name": "FAITHFUL DREAM (GB)",
+"p_win": 0.0613,
+"p_top3": 0.2002,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0767
+},
+{
+"horse_no": 10,
+"horse_name": "NORDIC GLORY (IRE)",
+"p_win": 0.0609,
+"p_top3": 0.1952,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0576
+},
+{
+"horse_no": 9,
+"horse_name": "TWILIGHT MADNESS (GB)",
+"p_win": 0.0589,
+"p_top3": 0.1934,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0544
+},
+{
+"horse_no": 12,
+"horse_name": "LAHINA BAY (IRE)",
+"p_win": 0.0575,
+"p_top3": 0.184,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0557
+},
+{
+"horse_no": 4,
+"horse_name": "WILD ACT (GB)",
+"p_win": 0.029,
+"p_top3": 0.0993,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0313
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 11,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 1,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.7216,
+"parse_ok": true,
+"_market_fav": 9
+},
+{
+"race_id": "2026-12-07_LINGFIELDBIRLESIKKRALLIK_9",
+"track": "Lingfield (Birleşik Krallık)",
+"race_no": 9,
+"country": "Birleşik Krallık",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T16:31:42+03:00",
+"note": "4 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 1,
+"horse_name": "BEAUMADIER (IRE)",
+"p_win": 0.3457,
+"p_top3": 0.8404,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.3038
+},
+{
+"horse_no": 3,
+"horse_name": "BRAVE NATION (IRE)",
+"p_win": 0.2453,
+"p_top3": 0.7438,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1847
+},
+{
+"horse_no": 2,
+"horse_name": "DIOMED SPIRIT (GB)",
+"p_win": 0.2278,
+"p_top3": 0.7097,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.19
+},
+{
+"horse_no": 6,
+"horse_name": "RECON MISSION (IRE)",
+"p_win": 0.105,
+"p_top3": 0.4009,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0815
+},
+{
+"horse_no": 5,
+"horse_name": "MICK'S SPIRIT (GB)",
+"p_win": 0.0762,
+"p_top3": 0.3053,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0563
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 2,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.4793,
+"parse_ok": true,
+"_market_fav": 3
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_1",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 1,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "EMAAR (FR)",
+"p_win": 0.1478,
+"p_top3": 0.4121,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.1478
+},
+{
+"horse_no": 3,
+"horse_name": "JOYPHORIA (FR)",
+"p_win": 0.1103,
+"p_top3": 0.3201,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1103
+},
+{
+"horse_no": 5,
+"horse_name": "NOUS TROIS (FR)",
+"p_win": 0.0805,
+"p_top3": 0.2417,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.0805
+},
+{
+"horse_no": 12,
+"horse_name": "TEMADIVA (FR)",
+"p_win": 0.0785,
+"p_top3": 0.2353,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0785
+},
+{
+"horse_no": 11,
+"horse_name": "MARIZONA (FR)",
+"p_win": 0.0749,
+"p_top3": 0.226,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0749
+},
+{
+"horse_no": 4,
+"horse_name": "FANTASTIC FIGHTER (FR)",
+"p_win": 0.0748,
+"p_top3": 0.2231,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0748
+},
+{
+"horse_no": 10,
+"horse_name": "KAILALI (FR)",
+"p_win": 0.0663,
+"p_top3": 0.2044,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0663
+},
+{
+"horse_no": 8,
+"horse_name": "MON COEUR ALLEMAND (FR)",
+"p_win": 0.065,
+"p_top3": 0.2004,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.065
+},
+{
+"horse_no": 9,
+"horse_name": "MARANELLO (FR)",
+"p_win": 0.0649,
+"p_top3": 0.1967,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0649
+},
+{
+"horse_no": 2,
+"horse_name": "PEGASUS D'AZUR (FR)",
+"p_win": 0.0644,
+"p_top3": 0.1966,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0644
+},
+{
+"horse_no": 13,
+"horse_name": "CHARLES KEN (FR)",
+"p_win": 0.0616,
+"p_top3": 0.1946,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0616
+},
+{
+"horse_no": 1,
+"horse_name": "I AM MAELIA (FR)",
+"p_win": 0.0599,
+"p_top3": 0.1861,
+"rank": 12,
+"time_s": null,
+"initial_p_win": 0.0599
+},
+{
+"horse_no": 6,
+"horse_name": "GHENGIS KHAN (FR)",
+"p_win": 0.0511,
+"p_top3": 0.1629,
+"rank": 13,
+"time_s": null,
+"initial_p_win": 0.0511
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 3,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 11,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 12,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 13,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 3,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 2.2046,
+"parse_ok": true,
+"_market_fav": 9
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_2",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 2,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "ROULETTE (FR)",
+"p_win": 0.1406,
+"p_top3": 0.398,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.1406
+},
+{
+"horse_no": 10,
+"horse_name": "DREAM IN BROOKE (FR)",
+"p_win": 0.1403,
+"p_top3": 0.4011,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1403
+},
+{
+"horse_no": 11,
+"horse_name": "SONNAZ (FR)",
+"p_win": 0.1298,
+"p_top3": 0.3741,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1298
+},
+{
+"horse_no": 4,
+"horse_name": "PINK MONDAY (FR)",
+"p_win": 0.1192,
+"p_top3": 0.3494,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1192
+},
+{
+"horse_no": 2,
+"horse_name": "SAINT AQUILIN (GB)",
+"p_win": 0.0931,
+"p_top3": 0.2824,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0931
+},
+{
+"horse_no": 3,
+"horse_name": "ONKEL VOLLI (GER)",
+"p_win": 0.0818,
+"p_top3": 0.2572,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0818
+},
+{
+"horse_no": 9,
+"horse_name": "KAPANI (FR)",
+"p_win": 0.0725,
+"p_top3": 0.2268,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0725
+},
+{
+"horse_no": 5,
+"horse_name": "I AM PARADOU (FR)",
+"p_win": 0.0648,
+"p_top3": 0.207,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0648
+},
+{
+"horse_no": 1,
+"horse_name": "BOOGIE (FR)",
+"p_win": 0.0593,
+"p_top3": 0.1867,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0593
+},
+{
+"horse_no": 6,
+"horse_name": "ZILYA (FR)",
+"p_win": 0.0501,
+"p_top3": 0.1597,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0501
+},
+{
+"horse_no": 8,
+"horse_name": "MACHETE (FR)",
+"p_win": 0.0483,
+"p_top3": 0.1575,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0483
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 7,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 11,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 7,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.9616,
+"parse_ok": true,
+"_market_fav": 7
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_3",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 3,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T16:31:42+03:00",
+"note": "13 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "SPIRIT GREY (FR)",
+"p_win": 0.1668,
+"p_top3": 0.4588,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.1375
+},
+{
+"horse_no": 6,
+"horse_name": "COGOLIN (FR)",
+"p_win": 0.1257,
+"p_top3": 0.361,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1225
+},
+{
+"horse_no": 3,
+"horse_name": "J'AURAIS DU (FR)",
+"p_win": 0.1115,
+"p_top3": 0.3293,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.133
+},
+{
+"horse_no": 8,
+"horse_name": "MASINDHAL (FR)",
+"p_win": 0.0873,
+"p_top3": 0.2642,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.086
+},
+{
+"horse_no": 5,
+"horse_name": "REDSIA FAL (FR)",
+"p_win": 0.0866,
+"p_top3": 0.2605,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0692
+},
+{
+"horse_no": 2,
+"horse_name": "ZENBATI (FR)",
+"p_win": 0.0803,
+"p_top3": 0.245,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0669
+},
+{
+"horse_no": 11,
+"horse_name": "BUISSON ROND (FR)",
+"p_win": 0.0756,
+"p_top3": 0.2305,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0686
+},
+{
+"horse_no": 12,
+"horse_name": "MR RIEM (FR)",
+"p_win": 0.0638,
+"p_top3": 0.198,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0514
+},
+{
+"horse_no": 1,
+"horse_name": "CANET DE SALARS (FR)",
+"p_win": 0.0586,
+"p_top3": 0.1894,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0491
+},
+{
+"horse_no": 4,
+"horse_name": "ANTICIPATION ZERO (FR)",
+"p_win": 0.0509,
+"p_top3": 0.1678,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0528
+},
+{
+"horse_no": 9,
+"horse_name": "CANDY CHERIE (FR)",
+"p_win": 0.0481,
+"p_top3": 0.1484,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0476
+},
+{
+"horse_no": 10,
+"horse_name": "THE CHARMER (FR)",
+"p_win": 0.0448,
+"p_top3": 0.1472,
+"rank": 12,
+"time_s": null,
+"initial_p_win": 0.05
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 6,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 11,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 12,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 13,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 6,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 2.0739,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_4",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 4,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 7,
+"horse_name": "BERINGIA (IRE)",
+"p_win": 0.1649,
+"p_top3": 0.4546,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.1649
+},
+{
+"horse_no": 4,
+"horse_name": "BIG ENERGY (FR)",
+"p_win": 0.1242,
+"p_top3": 0.3646,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1242
+},
+{
+"horse_no": 10,
+"horse_name": "TEPITO (FR)",
+"p_win": 0.1108,
+"p_top3": 0.3271,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1108
+},
+{
+"horse_no": 2,
+"horse_name": "MAPLE GIRL (FR)",
+"p_win": 0.0899,
+"p_top3": 0.2682,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0899
+},
+{
+"horse_no": 5,
+"horse_name": "TIME TO GALI (FR)",
+"p_win": 0.0805,
+"p_top3": 0.2434,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0805
+},
+{
+"horse_no": 11,
+"horse_name": "MIEUX QUE PAPA (FR)",
+"p_win": 0.0793,
+"p_top3": 0.2404,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0793
+},
+{
+"horse_no": 1,
+"horse_name": "GALIMIX (FR)",
+"p_win": 0.0688,
+"p_top3": 0.2178,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0688
+},
+{
+"horse_no": 3,
+"horse_name": "BELLO LEO (FR)",
+"p_win": 0.062,
+"p_top3": 0.1955,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.062
+},
+{
+"horse_no": 8,
+"horse_name": "ILLOIS (IRE)",
+"p_win": 0.0606,
+"p_top3": 0.1926,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0606
+},
+{
+"horse_no": 6,
+"horse_name": "PAS DE VELOURS (FR)",
+"p_win": 0.0589,
+"p_top3": 0.1845,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0589
+},
+{
+"horse_no": 12,
+"horse_name": "TICKLISH (FR)",
+"p_win": 0.0565,
+"p_top3": 0.1769,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0565
+},
+{
+"horse_no": 9,
+"horse_name": "GRACEHILL (FR)",
+"p_win": 0.0436,
+"p_top3": 0.1341,
+"rank": 12,
+"time_s": null,
+"initial_p_win": 0.0436
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 8,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 11,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 12,
+"pos": 12,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 8,
+"winner_model_rank": 9,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": null,
+"log_loss": 2.8035,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_5",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 5,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": true,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T16:31:42+03:00",
+"note": "8 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 5,
+"horse_name": "DSCHINGIS HEIGHTS (FR)",
+"p_win": 0.1943,
+"p_top3": 0.5298,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.179
+},
+{
+"horse_no": 2,
+"horse_name": "LADY MANA (FR)",
+"p_win": 0.1362,
+"p_top3": 0.3973,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1089
+},
+{
+"horse_no": 3,
+"horse_name": "BONNY WAY (FR)",
+"p_win": 0.1314,
+"p_top3": 0.3923,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1325
+},
+{
+"horse_no": 4,
+"horse_name": "VOILA POURQUOI (FR)",
+"p_win": 0.1262,
+"p_top3": 0.3869,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1121
+},
+{
+"horse_no": 6,
+"horse_name": "JUPITER DES ROCS (FR)",
+"p_win": 0.1165,
+"p_top3": 0.3527,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0722
+},
+{
+"horse_no": 7,
+"horse_name": "JOEY UP (FR)",
+"p_win": 0.1165,
+"p_top3": 0.3629,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0919
+},
+{
+"horse_no": 1,
+"horse_name": "GWO KA (FR)",
+"p_win": 0.0863,
+"p_top3": 0.2742,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.085
+},
+{
+"horse_no": 10,
+"horse_name": "ALYAQUT (FR)",
+"p_win": 0.0586,
+"p_top3": 0.1905,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0509
+},
+{
+"horse_no": 9,
+"horse_name": "REGINA LILLIE (FR)",
+"p_win": 0.0339,
+"p_top3": 0.1134,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0356
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 5,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 5,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.6383,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_6",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 6,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "BINOTTO (FR)",
+"p_win": 0.2098,
+"p_top3": 0.5413,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2098
+},
+{
+"horse_no": 1,
+"horse_name": "REGAL CHOP (FR)",
+"p_win": 0.1089,
+"p_top3": 0.3224,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1089
+},
+{
+"horse_no": 11,
+"horse_name": "AMORE BELLA (FR)",
+"p_win": 0.1007,
+"p_top3": 0.308,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1007
+},
+{
+"horse_no": 6,
+"horse_name": "MINX (FR)",
+"p_win": 0.0925,
+"p_top3": 0.2825,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0925
+},
+{
+"horse_no": 3,
+"horse_name": "EMPEREURDAVIGNON (FR)",
+"p_win": 0.084,
+"p_top3": 0.266,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.084
+},
+{
+"horse_no": 4,
+"horse_name": "YOU GOT GLORY (FR)",
+"p_win": 0.0839,
+"p_top3": 0.2591,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0839
+},
+{
+"horse_no": 5,
+"horse_name": "CHOUPY TREZY (FR)",
+"p_win": 0.0814,
+"p_top3": 0.2596,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0814
+},
+{
+"horse_no": 8,
+"horse_name": "PAJERO (FR)",
+"p_win": 0.0725,
+"p_top3": 0.2321,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0725
+},
+{
+"horse_no": 10,
+"horse_name": "ILES VANILLE (FR)",
+"p_win": 0.0697,
+"p_top3": 0.2203,
+"rank": 9,
+"time_s": null,
+"initial_p_win": 0.0697
+},
+{
+"horse_no": 7,
+"horse_name": "CERERE (FR)",
+"p_win": 0.0548,
+"p_top3": 0.1721,
+"rank": 10,
+"time_s": null,
+"initial_p_win": 0.0548
+},
+{
+"horse_no": 9,
+"horse_name": "MAKA DES GRANGES (FR)",
+"p_win": 0.0419,
+"p_top3": 0.1369,
+"rank": 11,
+"time_s": null,
+"initial_p_win": 0.0419
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 11,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 8,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 9,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 10,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 10,
+"pos": 11,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 2,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.5617,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_LYONLASOIEFRANSA_7",
+"track": "Lyon La Soie (Fransa)",
+"race_no": 7,
+"country": "Fransa",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 4,
+"horse_name": "NINA'S VICTORIA (GER)",
+"p_win": 0.3304,
+"p_top3": 0.7579,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.3304
+},
+{
+"horse_no": 6,
+"horse_name": "NONNABELLA (FR)",
+"p_win": 0.1791,
+"p_top3": 0.5413,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1791
+},
+{
+"horse_no": 8,
+"horse_name": "ZENATA (FR)",
+"p_win": 0.1099,
+"p_top3": 0.373,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1099
+},
+{
+"horse_no": 7,
+"horse_name": "LATE NIGHT (GER)",
+"p_win": 0.1095,
+"p_top3": 0.3713,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1095
+},
+{
+"horse_no": 1,
+"horse_name": "SHANVICTUS (FR)",
+"p_win": 0.0834,
+"p_top3": 0.287,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0834
+},
+{
+"horse_no": 3,
+"horse_name": "GAITA (GER)",
+"p_win": 0.0807,
+"p_top3": 0.2832,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0807
+},
+{
+"horse_no": 2,
+"horse_name": "CROHNE (FR)",
+"p_win": 0.0719,
+"p_top3": 0.2555,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0719
+},
+{
+"horse_no": 5,
+"horse_name": "PRINCESS ALICE (FR)",
+"p_win": 0.0351,
+"p_top3": 0.131,
+"rank": 8,
+"time_s": null,
+"initial_p_win": 0.0351
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 6,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 8,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 6,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.7198,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_1",
+"track": "Mahoning Valley (ABD)",
+"race_no": 1,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 4,
+"horse_name": "CINDERBELLA (USA)",
+"p_win": 0.3549,
+"p_top3": 0.8295,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.3549
+},
+{
+"horse_no": 1,
+"horse_name": "JAMMER INSURANCE (USA)",
+"p_win": 0.2324,
+"p_top3": 0.698,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2324
+},
+{
+"horse_no": 2,
+"horse_name": "RUN ON CANDY (USA)",
+"p_win": 0.1634,
+"p_top3": 0.5609,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1634
+},
+{
+"horse_no": 5,
+"horse_name": "ELECTA (USA)",
+"p_win": 0.1259,
+"p_top3": 0.4596,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1259
+},
+{
+"horse_no": 3,
+"horse_name": "EL BARRIO (USA)",
+"p_win": 0.1235,
+"p_top3": 0.452,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.1235
+}
+],
+"late_scratches": [
+2,
+5
+],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+},
+{
+"horse_no": 5,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 4,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 0.6946,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_2",
+"track": "Mahoning Valley (ABD)",
+"race_no": 2,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 4,
+"horse_name": "AUTHENTIC COWTOWN (USA)",
+"p_win": 0.2894,
+"p_top3": 0.7421,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2894
+},
+{
+"horse_no": 1,
+"horse_name": "DR. ZARNETT (USA)",
+"p_win": 0.246,
+"p_top3": 0.6867,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.246
+},
+{
+"horse_no": 6,
+"horse_name": "REDDEN (USA)",
+"p_win": 0.1633,
+"p_top3": 0.5273,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1633
+},
+{
+"horse_no": 2,
+"horse_name": "SWAYBACK MOBIL (USA)",
+"p_win": 0.1444,
+"p_top3": 0.4781,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1444
+},
+{
+"horse_no": 5,
+"horse_name": "C V DYNAMIC (USA)",
+"p_win": 0.0866,
+"p_top3": 0.307,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0866
+},
+{
+"horse_no": 3,
+"horse_name": "COUPLE BEERS DEEP (USA)",
+"p_win": 0.0703,
+"p_top3": 0.2589,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0703
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 4,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 6,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 4,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.2399,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_3",
+"track": "Mahoning Valley (ABD)",
+"race_no": 3,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T20:22:14+03:00",
+"note": "3, 5 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "BEAUTIFUL CRAZY (USA)",
+"p_win": 0.4071,
+"p_top3": 0.912,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2649
+},
+{
+"horse_no": 4,
+"horse_name": "THEE NEW BEGINNING (USA)",
+"p_win": 0.2425,
+"p_top3": 0.7924,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.161
+},
+{
+"horse_no": 1,
+"horse_name": "QUICK RECOVERY (USA)",
+"p_win": 0.2108,
+"p_top3": 0.7374,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1562
+},
+{
+"horse_no": 6,
+"horse_name": "QUEEN ANNA T (USA)",
+"p_win": 0.1395,
+"p_top3": 0.5581,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0825
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 1,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+},
+{
+"horse_no": 5,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 1,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.5567,
+"parse_ok": true,
+"_market_fav": 4
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_4",
+"track": "Mahoning Valley (ABD)",
+"race_no": 4,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T20:22:14+03:00",
+"note": "4, 7 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 5,
+"horse_name": "DAME MAUDE CHARDIN (USA)",
+"p_win": 0.4497,
+"p_top3": 0.9223,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2935
+},
+{
+"horse_no": 1,
+"horse_name": "RIGHT TRAPPE (USA)",
+"p_win": 0.2419,
+"p_top3": 0.7887,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1963
+},
+{
+"horse_no": 3,
+"horse_name": "MALI BALI (USA)",
+"p_win": 0.1763,
+"p_top3": 0.6848,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.0981
+},
+{
+"horse_no": 2,
+"horse_name": "SPECIAL BEACH (USA)",
+"p_win": 0.0665,
+"p_top3": 0.3042,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0531
+},
+{
+"horse_no": 6,
+"horse_name": "STEP LIGHTLY (USA)",
+"p_win": 0.0656,
+"p_top3": 0.3001,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0461
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 5,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+},
+{
+"horse_no": 7,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 5,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 0.7992,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_5",
+"track": "Mahoning Valley (ABD)",
+"race_no": 5,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T20:22:14+03:00",
+"note": "2, 5 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 8,
+"horse_name": "RECKLESS L J (USA)",
+"p_win": 0.2857,
+"p_top3": 0.7384,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2877
+},
+{
+"horse_no": 3,
+"horse_name": "GRAY DAY (USA)",
+"p_win": 0.2822,
+"p_top3": 0.7356,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2389
+},
+{
+"horse_no": 7,
+"horse_name": "SPECIALIZED (USA)",
+"p_win": 0.1764,
+"p_top3": 0.561,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1531
+},
+{
+"horse_no": 4,
+"horse_name": "BLAZING TONY (USA)",
+"p_win": 0.0995,
+"p_top3": 0.3576,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0807
+},
+{
+"horse_no": 9,
+"horse_name": "CRAFTED (USA)",
+"p_win": 0.0549,
+"p_top3": 0.2132,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.069
+},
+{
+"horse_no": 6,
+"horse_name": "I'M HIM (USA)",
+"p_win": 0.0525,
+"p_top3": 0.2045,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0501
+},
+{
+"horse_no": 1,
+"horse_name": "IT'SGOODTOBESEEN (USA)",
+"p_win": 0.0489,
+"p_top3": 0.1897,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0582
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 3,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 7,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 8,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 9,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 7,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+},
+{
+"horse_no": 5,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 3,
+"winner_model_rank": 2,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.2652,
+"parse_ok": true,
+"_market_fav": 8
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_6",
+"track": "Mahoning Valley (ABD)",
+"race_no": 6,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T20:22:14+03:00",
+"note": "3 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "THAT'S THE WAY (USA)",
+"p_win": 0.3266,
+"p_top3": 0.8384,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2016
+},
+{
+"horse_no": 6,
+"horse_name": "OLLIE'S FOLLY (USA)",
+"p_win": 0.297,
+"p_top3": 0.8166,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2076
+},
+{
+"horse_no": 5,
+"horse_name": "C V JERSEY BEE (USA)",
+"p_win": 0.2154,
+"p_top3": 0.7071,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1208
+},
+{
+"horse_no": 4,
+"horse_name": "SPIRIT OF AKRON (USA)",
+"p_win": 0.1296,
+"p_top3": 0.4997,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1106
+},
+{
+"horse_no": 1,
+"horse_name": "MUTINY (USA)",
+"p_win": 0.0314,
+"p_top3": 0.1382,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0281
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 5,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 5,
+"winner_model_rank": 3,
+"top1_hit": false,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 1.5353,
+"parse_ok": true,
+"_market_fav": 5
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_7",
+"track": "Mahoning Valley (ABD)",
+"race_no": 7,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": true,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [
+{
+"at": "2026-12-07T20:22:14+03:00",
+"note": "4 numara koşmaz; olasılıklar yeniden hesaplandı"
+}
+],
+"prediction": [
+{
+"horse_no": 2,
+"horse_name": "SILENT RULE (USA)",
+"p_win": 0.5308,
+"p_top3": 0.9628,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.456
+},
+{
+"horse_no": 1,
+"horse_name": "VESPERA (USA)",
+"p_win": 0.2531,
+"p_top3": 0.8601,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.2047
+},
+{
+"horse_no": 5,
+"horse_name": "CHARLEE MAE (USA)",
+"p_win": 0.1236,
+"p_top3": 0.6431,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.0849
+},
+{
+"horse_no": 6,
+"horse_name": "UNCHAINED SPIRIT (USA)",
+"p_win": 0.051,
+"p_top3": 0.2923,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.0304
+},
+{
+"horse_no": 3,
+"horse_name": "THE SWEATY FOX (USA)",
+"p_win": 0.0415,
+"p_top3": 0.2415,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0356
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 2,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": null,
+"time_s": null,
+"status": "Koşmaz"
+}
+],
+"winner_no": 2,
+"winner_model_rank": 1,
+"top1_hit": true,
+"top3_hit": true,
+"winner_time_in_range": null,
+"log_loss": 0.6334,
+"parse_ok": true,
+"_market_fav": 2
+},
+{
+"race_id": "2026-12-07_MAHONINGVALLEYABD_8",
+"track": "Mahoning Valley (ABD)",
+"race_no": 8,
+"country": "ABD",
+"scope": "foreign",
+"netlesen": false,
+"acik_kosu": false,
+"published_at": "2026-12-07T00:26:36+03:00",
+"revisions": [],
+"prediction": [
+{
+"horse_no": 4,
+"horse_name": "CALORESE (USA)",
+"p_win": 0.2746,
+"p_top3": 0.6968,
+"rank": 1,
+"time_s": null,
+"initial_p_win": 0.2746
+},
+{
+"horse_no": 5,
+"horse_name": "TOM'S AVATAR (USA)",
+"p_win": 0.1947,
+"p_top3": 0.5642,
+"rank": 2,
+"time_s": null,
+"initial_p_win": 0.1947
+},
+{
+"horse_no": 2,
+"horse_name": "MOR STORMY (USA)",
+"p_win": 0.1793,
+"p_top3": 0.533,
+"rank": 3,
+"time_s": null,
+"initial_p_win": 0.1793
+},
+{
+"horse_no": 6,
+"horse_name": "KILLA CREED (USA)",
+"p_win": 0.1016,
+"p_top3": 0.3396,
+"rank": 4,
+"time_s": null,
+"initial_p_win": 0.1016
+},
+{
+"horse_no": 7,
+"horse_name": "RICO SUAVE (USA)",
+"p_win": 0.0904,
+"p_top3": 0.3145,
+"rank": 5,
+"time_s": null,
+"initial_p_win": 0.0904
+},
+{
+"horse_no": 3,
+"horse_name": "KETTLE COALMINE (USA)",
+"p_win": 0.0847,
+"p_top3": 0.2878,
+"rank": 6,
+"time_s": null,
+"initial_p_win": 0.0847
+},
+{
+"horse_no": 1,
+"horse_name": "DUO (USA)",
+"p_win": 0.0747,
+"p_top3": 0.2642,
+"rank": 7,
+"time_s": null,
+"initial_p_win": 0.0747
+}
+],
+"late_scratches": [],
+"result": [
+{
+"horse_no": 7,
+"pos": 1,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 6,
+"pos": 2,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 2,
+"pos": 3,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 1,
+"pos": 4,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 4,
+"pos": 5,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 5,
+"pos": 6,
+"time_s": null,
+"status": null
+},
+{
+"horse_no": 3,
+"pos": 7,
+"time_s": null,
+"status": null
+}
+],
+"winner_no": 7,
+"winner_model_rank": 5,
+"top1_hit": false,
+"top3_hit": false,
+"winner_time_in_range": null,
+"log_loss": 2.4035,
+"parse_ok": true,
+"_market_fav": 7
+}
+]
+}
