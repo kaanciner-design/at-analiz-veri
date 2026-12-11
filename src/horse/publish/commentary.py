@@ -9,7 +9,10 @@ from __future__ import annotations
 
 import hashlib
 
-BANNED = ["kesin", "banko", "garanti", "kazandırır", "kaçmaz", "yatırım", "para kazan", "kupon", "bahis"]
+# Kumar/bahis çağrışımı yapan kelimeler (App Store 2.3.6): hiçbir şablonda geçemez.
+BANNED = ["kesin", "banko", "garanti", "kazandırır", "kaçmaz", "yatırım", "para kazan", "kupon", "bahis", "iddaa",
+          "ganyan", "favori", "sürpriz", "tahmin", "kazanma", "kazanan", "kazanç", "oran", "tüyo", "tuttu", "tutmadı",
+          "netleşen", "şans"]
 
 # Faktör grubu → kısa anahtar (JSON'daki "key")
 KEYS = {
@@ -39,9 +42,9 @@ PHRASES = {
                      "Son yarışlarında sık sık ön sıralarda bitirmiş."],
                     ["Son koşulardaki bitiriş sıraları {g} zayıf.",
                      "Son yarışlarında ön sıralara pek yaklaşamamış."]),
-    "jockey": (["Jokeyinin son bir yıldaki başarı oranı {g} yüksek.",
+    "jockey": (["Jokeyinin son bir yıldaki birincilik yüzdesi {g} yüksek.",
                 "Jokey tercihi atın lehine."],
-               ["Jokeyinin son bir yıldaki başarı oranı rakiplere göre {g} düşük.",
+               ["Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre {g} düşük.",
                 "Jokey istatistikleri rakiplerin gerisinde."]),
     "jockey_horse": (["Bu jokeyle daha önce iyi sonuçlar almış.",
                       "Jokey–at ikilisinin ortak geçmişi olumlu."],
@@ -79,20 +82,20 @@ PHRASES = {
 
 GRADE = ["biraz", "belirgin şekilde", "çok belirgin şekilde"]
 
-SUMMARY_FAV = ["Model {no} numaralı {name} atını öne çıkarıyor (kazanma olasılığı %{p}).",
-               "Modelin favorisi {no} numaralı {name} (kazanma olasılığı %{p})."]
+SUMMARY_FAV = ["Model {no} numaralı {name} atını öne çıkarıyor (birincilik olasılığı %{p}).",
+               "Modelde ilk sırada {no} numaralı {name} var (birincilik olasılığı %{p})."]
 SUMMARY_GAP_CLOSE = ["İlk iki at birbirine yakın görülüyor ({no2} numaralı {name2}: %{p2}).",
-                     "{no2} numaralı {name2} (%{p2}) favoriye yakın."]
-SUMMARY_GAP_WIDE = ["Favori ile ikinci at arasında belirgin bir fark var.",
-                    "Model favorisini rakiplerinden ayrışmış görüyor."]
-SUMMARY_NET = ["Netleşen koşu: favorinin olasılığı eşiğin üzerinde. Geçmiş testlerde bu tür koşularda favori yaklaşık %41 oranında kazandı."]
-SUMMARY_OPEN = ["Açık koşu: olasılıklar birbirine çok yakın, sürpriz ihtimali yüksek.",
-                "Açık koşu: model belirgin bir favori görmüyor, sonuç çok değişken olabilir."]
-SUMMARY_LOWDATA = ["Bazı atların yeterli geçmişi yok; tahmin belirsizliği normalden yüksek.",
-                   "Alanda az koşmuş atlar var; tahminler daha belirsiz."]
-SUMMARY_TIME = ["Kazananın derecesi büyük olasılıkla {t10} ile {t90} arasında olacak.",
-                "Model kazanan derecesini {t10} – {t90} aralığında bekliyor."]
-NOTE_UNCERTAIN = ["Az geçmişi olduğu için bu atın tahmini belirsiz.",
+                     "{no2} numaralı {name2} (%{p2}) ilk sıradaki ata yakın."]
+SUMMARY_GAP_WIDE = ["Modelde ilk iki at arasında belirgin bir fark var.",
+                    "Model ilk sıradaki atı rakiplerinden ayrışmış görüyor."]
+SUMMARY_NET = ["Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir."]
+SUMMARY_OPEN = ["Açık koşu: olasılıklar birbirine çok yakın, sonuç çok değişken olabilir.",
+                "Açık koşu: model belirgin bir at görmüyor, sonuç çok değişken olabilir."]
+SUMMARY_LOWDATA = ["Bazı atların yeterli geçmişi yok; model belirsizliği normalden yüksek.",
+                   "Alanda az koşmuş atlar var; değerler daha belirsiz."]
+SUMMARY_TIME = ["Birincinin derecesi büyük olasılıkla {t10} ile {t90} arasında olacak.",
+                "Model birincinin derecesini {t10} – {t90} aralığında bekliyor."]
+NOTE_UNCERTAIN = ["Az geçmişi olduğu için bu atın değerleri belirsiz.",
                   "Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."]
 
 
