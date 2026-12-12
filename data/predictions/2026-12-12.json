@@ -1,6 +1,6 @@
 {
 "date": "2026-12-12",
-"updated_at": "2026-12-12T16:31:26+03:00",
+"updated_at": "2026-12-12T23:55:39+03:00",
 "races": [
 {
 "race_id": "2026-12-12_ADANA_1",
@@ -33024,7 +33024,7 @@
 "conditions": "SATIŞ KOŞUSU Şartlı, 3 ve Yukarı İngilizler, kg",
 "distance_m": 1700,
 "surface": "Kum",
-"field_size": 13,
+"field_size": 12,
 "model": {
 "variant": "A",
 "version": "2026.12.07-f1"
@@ -33045,21 +33045,20 @@
 "hp": 85,
 "draw": 5,
 "age": 5,
-"p_win": 0.1787,
-"p_top3": 0.4774,
+"p_win": 0.2022,
+"p_top3": 0.5243,
 "rank": 1,
-"expected_pos": 4.2,
+"expected_pos": 3.83,
 "pos_dist": [
-0.179,
-0.16,
-0.138,
-0.124,
-0.105,
-0.087,
-0.069,
-0.053,
-0.038,
-0.024,
+0.196,
+0.181,
+0.148,
+0.128,
+0.106,
+0.083,
+0.063,
+0.046,
+0.028,
 0.015,
 0.005,
 0.002
@@ -33100,24 +33099,23 @@
 "hp": 76,
 "draw": 4,
 "age": 5,
-"p_win": 0.1147,
-"p_top3": 0.3346,
+"p_win": 0.1122,
+"p_top3": 0.3387,
 "rank": 2,
-"expected_pos": 5.41,
+"expected_pos": 5.25,
 "pos_dist": [
 0.115,
-0.11,
+0.115,
 0.109,
-0.104,
-0.106,
+0.107,
+0.109,
+0.099,
 0.092,
-0.089,
-0.077,
+0.084,
 0.07,
-0.057,
-0.039,
-0.023,
-0.008
+0.054,
+0.031,
+0.015
 ],
 "time_s": null,
 "scratched": false,
@@ -33125,15 +33123,15 @@
 "factors": [
 {
 "key": "jockey",
-"label": "Jokeyinin son bir yıldaki birincilik yüzdesi çok belirgin şekilde yüksek.",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek.",
 "impact": "+",
-"strength": 2
+"strength": 1
 },
 {
 "key": "rating",
-"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
 "impact": "+",
-"strength": 1
+"strength": 0
 },
 {
 "key": "recent_form",
@@ -33148,7 +33146,61 @@
 "strength": 0
 }
 ],
-"note": "Jokeyinin son bir yıldaki birincilik yüzdesi çok belirgin şekilde yüksek. Az geçmişi olduğu için bu atın değerleri belirsiz."
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek. Az geçmişi olduğu için bu atın değerleri belirsiz."
+},
+{
+"horse_no": 3,
+"horse_name": "ONE MOR STORY (USA)",
+"horse_id": "4098b7633777",
+"jockey": "C.A.TORRES",
+"trainer": "D.JACOBSON",
+"weight_kg": 54.5,
+"last6": "752733",
+"hp": 71,
+"draw": 3,
+"age": 4,
+"p_win": 0.1041,
+"p_top3": 0.3166,
+"rank": 3,
+"expected_pos": 5.47,
+"pos_dist": [
+0.107,
+0.104,
+0.105,
+0.107,
+0.102,
+0.099,
+0.097,
+0.085,
+0.073,
+0.06,
+0.042,
+0.019
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın biraz altında."
 },
 {
 "horse_no": 9,
@@ -33161,24 +33213,23 @@
 "hp": 70,
 "draw": 9,
 "age": 4,
-"p_win": 0.1082,
-"p_top3": 0.3175,
-"rank": 3,
-"expected_pos": 5.56,
+"p_win": 0.0987,
+"p_top3": 0.2949,
+"rank": 4,
+"expected_pos": 5.69,
 "pos_dist": [
-0.107,
-0.108,
-0.103,
-0.105,
-0.101,
-0.095,
-0.089,
+0.097,
+0.098,
+0.1,
+0.102,
+0.098,
+0.1,
+0.094,
+0.093,
 0.083,
-0.071,
-0.059,
-0.042,
-0.028,
-0.009
+0.067,
+0.047,
+0.022
 ],
 "time_s": null,
 "scratched": false,
@@ -33198,73 +33249,12 @@
 },
 {
 "key": "rating",
-"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
 "impact": "-",
-"strength": 0
+"strength": 1
 }
 ],
 "note": "Son koşulardaki bitiriş sıraları çok belirgin şekilde güçlü. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
-},
-{
-"horse_no": 3,
-"horse_name": "ONE MOR STORY (USA)",
-"horse_id": "4098b7633777",
-"jockey": "C.A.TORRES",
-"trainer": "D.JACOBSON",
-"weight_kg": 54.5,
-"last6": "752733",
-"hp": 71,
-"draw": 3,
-"age": 4,
-"p_win": 0.1019,
-"p_top3": 0.3052,
-"rank": 4,
-"expected_pos": 5.74,
-"pos_dist": [
-0.102,
-0.103,
-0.1,
-0.099,
-0.096,
-0.094,
-0.091,
-0.085,
-0.074,
-0.063,
-0.049,
-0.031,
-0.014
-],
-"time_s": null,
-"scratched": false,
-"low_data": false,
-"factors": [
-{
-"key": "jockey",
-"label": "Jokey tercihi atın lehine.",
-"impact": "+",
-"strength": 1
-},
-{
-"key": "class_change",
-"label": "Sınıf değişimi atın lehine.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "draw",
-"label": "Start kutusu bu mesafe için elverişli.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "rating",
-"label": "Handikap puanı ve son puanları alanın biraz altında.",
-"impact": "-",
-"strength": 0
-}
-],
-"note": "Jokey tercihi atın lehine. Handikap puanı ve son puanları alanın biraz altında."
 },
 {
 "horse_no": 6,
@@ -33277,40 +33267,39 @@
 "hp": 72,
 "draw": 6,
 "age": 5,
-"p_win": 0.0907,
-"p_top3": 0.2772,
+"p_win": 0.091,
+"p_top3": 0.2787,
 "rank": 5,
-"expected_pos": 6.06,
+"expected_pos": 5.87,
 "pos_dist": [
-0.094,
-0.089,
-0.094,
+0.091,
+0.09,
+0.098,
+0.098,
+0.096,
+0.096,
+0.098,
 0.092,
-0.093,
-0.091,
-0.091,
-0.088,
-0.083,
-0.071,
-0.058,
-0.04,
-0.017
+0.085,
+0.076,
+0.053,
+0.026
 ],
 "time_s": null,
 "scratched": false,
 "low_data": false,
 "factors": [
 {
-"key": "jockey",
-"label": "Jokey tercihi atın lehine.",
-"impact": "+",
-"strength": 1
-},
-{
 "key": "class_change",
 "label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
 "impact": "+",
-"strength": 1
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
 },
 {
 "key": "trainer",
@@ -33325,7 +33314,67 @@
 "strength": 0
 }
 ],
-"note": "Jokey tercihi atın lehine. Son koşulardaki bitiriş sıraları biraz zayıf."
+"note": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine. Son koşulardaki bitiriş sıraları biraz zayıf."
+},
+{
+"horse_no": 8,
+"horse_name": "AERATE (USA)",
+"horse_id": "a46c64acb88d",
+"jockey": "R.BEJARANO",
+"trainer": "K.LAROSE",
+"weight_kg": 53.0,
+"last6": "125454",
+"hp": 68,
+"draw": 8,
+"age": 4,
+"p_win": 0.0857,
+"p_top3": 0.2665,
+"rank": 6,
+"expected_pos": 6.02,
+"pos_dist": [
+0.086,
+0.09,
+0.09,
+0.092,
+0.094,
+0.093,
+0.098,
+0.096,
+0.09,
+0.078,
+0.065,
+0.029
+],
+"time_s": null,
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
 },
 {
 "horse_no": 11,
@@ -33338,24 +33387,23 @@
 "hp": 79,
 "draw": 11,
 "age": 7,
-"p_win": 0.079,
-"p_top3": 0.2426,
-"rank": 6,
-"expected_pos": 6.48,
+"p_win": 0.0848,
+"p_top3": 0.2583,
+"rank": 7,
+"expected_pos": 6.07,
 "pos_dist": [
-0.078,
-0.08,
 0.085,
-0.089,
-0.082,
-0.087,
-0.091,
-0.091,
+0.086,
+0.088,
 0.09,
+0.097,
+0.098,
+0.098,
+0.096,
+0.087,
 0.082,
-0.071,
-0.048,
-0.026
+0.062,
+0.03
 ],
 "time_s": null,
 "scratched": false,
@@ -33395,73 +33443,6 @@
 "note": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek. Yaş, cinsiyet ve takı bilgileri küçük bir eksi."
 },
 {
-"horse_no": 8,
-"horse_name": "AERATE (USA)",
-"horse_id": "a46c64acb88d",
-"jockey": "R.BEJARANO",
-"trainer": "K.LAROSE",
-"weight_kg": 53.0,
-"last6": "125454",
-"hp": 68,
-"draw": 8,
-"age": 4,
-"p_win": 0.0752,
-"p_top3": 0.2346,
-"rank": 7,
-"expected_pos": 6.59,
-"pos_dist": [
-0.075,
-0.079,
-0.08,
-0.082,
-0.085,
-0.089,
-0.088,
-0.09,
-0.089,
-0.084,
-0.072,
-0.06,
-0.026
-],
-"time_s": null,
-"scratched": false,
-"low_data": false,
-"factors": [
-{
-"key": "jockey",
-"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "class_change",
-"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "recent_form",
-"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "rating",
-"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
-"impact": "-",
-"strength": 1
-},
-{
-"key": "trainer",
-"label": "Antrenör istatistikleri rakiplerin gerisinde.",
-"impact": "-",
-"strength": 0
-}
-],
-"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
-},
-{
 "horse_no": 1,
 "horse_name": "COMES A TIME (USA)",
 "horse_id": "e3cba54e8ae8",
@@ -33472,24 +33453,23 @@
 "hp": 62,
 "draw": 1,
 "age": 4,
-"p_win": 0.0708,
-"p_top3": 0.2223,
+"p_win": 0.0698,
+"p_top3": 0.2258,
 "rank": 8,
-"expected_pos": 6.81,
+"expected_pos": 6.58,
 "pos_dist": [
-0.069,
-0.075,
-0.078,
+0.073,
+0.074,
 0.079,
-0.082,
-0.085,
+0.078,
 0.083,
+0.09,
 0.091,
-0.086,
-0.088,
-0.083,
-0.063,
-0.037
+0.098,
+0.102,
+0.096,
+0.085,
+0.052
 ],
 "time_s": null,
 "scratched": false,
@@ -33539,24 +33519,23 @@
 "hp": 83,
 "draw": 2,
 "age": 5,
-"p_win": 0.0504,
-"p_top3": 0.161,
+"p_win": 0.0569,
+"p_top3": 0.1835,
 "rank": 9,
-"expected_pos": 7.85,
+"expected_pos": 7.15,
 "pos_dist": [
-0.052,
-0.052,
 0.057,
-0.056,
-0.064,
-0.071,
-0.078,
-0.083,
-0.092,
-0.1,
+0.06,
+0.066,
+0.07,
+0.075,
+0.079,
+0.086,
+0.091,
 0.109,
-0.105,
-0.081
+0.116,
+0.11,
+0.08
 ],
 "time_s": null,
 "scratched": false,
@@ -33571,12 +33550,6 @@
 {
 "key": "recent_form",
 "label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "draw",
-"label": "Start pozisyonu küçük bir artı.",
 "impact": "+",
 "strength": 0
 },
@@ -33606,24 +33579,23 @@
 "hp": 67,
 "draw": 7,
 "age": 6,
-"p_win": 0.0369,
-"p_top3": 0.1218,
+"p_win": 0.0354,
+"p_top3": 0.1206,
 "rank": 10,
-"expected_pos": 8.69,
+"expected_pos": 8.39,
 "pos_dist": [
-0.038,
-0.041,
-0.043,
+0.037,
+0.039,
+0.045,
 0.046,
-0.053,
-0.06,
-0.064,
-0.068,
-0.083,
+0.05,
+0.061,
+0.066,
+0.077,
 0.097,
-0.116,
-0.141,
-0.151
+0.124,
+0.163,
+0.197
 ],
 "time_s": null,
 "scratched": false,
@@ -33651,61 +33623,6 @@
 "note": "Son koşulardaki bitiriş sıraları biraz güçlü. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük."
 },
 {
-"horse_no": 13,
-"horse_name": "WARRIOR WAYNE (USA)",
-"horse_id": "97cb27035ccb",
-"jockey": "G.MEDRANO",
-"trainer": "W..POTTS",
-"weight_kg": 51.5,
-"last6": "021245",
-"hp": 68,
-"draw": 13,
-"age": 4,
-"p_win": 0.0362,
-"p_top3": 0.1197,
-"rank": 11,
-"expected_pos": 8.75,
-"pos_dist": [
-0.035,
-0.041,
-0.044,
-0.049,
-0.051,
-0.053,
-0.064,
-0.071,
-0.081,
-0.098,
-0.111,
-0.145,
-0.158
-],
-"time_s": null,
-"scratched": false,
-"low_data": false,
-"factors": [
-{
-"key": "recent_form",
-"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "rating",
-"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
-"impact": "-",
-"strength": 1
-},
-{
-"key": "class_change",
-"label": "Daha kolay koşulardan geliyor; sınıf yükseliyor.",
-"impact": "-",
-"strength": 0
-}
-],
-"note": "Son koşulardaki bitiriş sıraları biraz güçlü. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
-},
-{
 "horse_no": 12,
 "horse_name": "GA MO TAK (CHI)",
 "horse_id": "fbebb248eb01",
@@ -33716,24 +33633,23 @@
 "hp": 73,
 "draw": 12,
 "age": 5,
-"p_win": 0.0304,
-"p_top3": 0.0975,
-"rank": 12,
-"expected_pos": 9.28,
+"p_win": 0.0302,
+"p_top3": 0.0976,
+"rank": 11,
+"expected_pos": 8.81,
 "pos_dist": [
 0.03,
-0.031,
-0.037,
+0.032,
+0.035,
 0.04,
-0.043,
-0.05,
-0.054,
-0.064,
-0.076,
-0.089,
-0.12,
-0.152,
-0.214
+0.049,
+0.052,
+0.058,
+0.073,
+0.088,
+0.118,
+0.166,
+0.258
 ],
 "time_s": null,
 "scratched": false,
@@ -33771,35 +33687,28 @@
 "hp": 65,
 "draw": 10,
 "age": 4,
-"p_win": 0.027,
-"p_top3": 0.0885,
-"rank": 13,
-"expected_pos": 9.58,
+"p_win": 0.029,
+"p_top3": 0.0945,
+"rank": 12,
+"expected_pos": 8.89,
 "pos_dist": [
-0.026,
-0.03,
-0.033,
-0.035,
-0.038,
-0.046,
-0.05,
-0.057,
+0.027,
+0.031,
+0.036,
+0.042,
+0.043,
+0.051,
+0.058,
 0.069,
-0.087,
-0.115,
-0.16,
-0.255
+0.089,
+0.114,
+0.17,
+0.27
 ],
 "time_s": null,
 "scratched": false,
 "low_data": false,
 "factors": [
-{
-"key": "trainer",
-"label": "Antrenörünün son dönem başarısı biraz yüksek.",
-"impact": "+",
-"strength": 0
-},
 {
 "key": "rating",
 "label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
@@ -33813,12 +33722,18 @@
 "strength": 1
 }
 ],
-"note": "Antrenörünün son dönem başarısı biraz yüksek. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+"note": "Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 13,
+"horse_name": "WARRIOR WAYNE (USA)",
+"horse_id": "97cb27035ccb",
+"jockey": "G.MEDRANO",
+"scratched": true
 }
 ],
-"summary": "Model 5 numaralı GAZA HEROICO (CHI) atını öne çıkarıyor (birincilik olasılığı %18). Açık koşu: olasılıklar birbirine çok yakın, sonuç çok değişken olabilir.",
+"summary": "Model 5 numaralı GAZA HEROICO (CHI) atını öne çıkarıyor (birincilik olasılığı %20). Açık koşu: olasılıklar birbirine çok yakın, sonuç çok değişken olabilir.",
 "published_at": "2026-12-12T00:35:07+03:00",
-"revisions": [],
 "initial_p": {
 "5": 0.1787,
 "4": 0.1147,
@@ -33833,7 +33748,13 @@
 "13": 0.0362,
 "12": 0.0304,
 "10": 0.027
+},
+"revisions": [
+{
+"at": "2026-12-12T23:55:39+03:00",
+"note": "13 numara koşmaz; olasılıklar yeniden hesaplandı"
 }
+]
 },
 {
 "race_id": "2026-12-12_OAKLAWNPARKABD_6",
