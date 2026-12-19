@@ -1,6 +1,6 @@
 {
 "date": "2026-12-19",
-"updated_at": "2026-12-19T13:55:14+03:00",
+"updated_at": "2026-12-19T16:31:47+03:00",
 "races": [
 {
 "race_id": "2026-12-19_ADANA_1",
@@ -5212,7 +5212,7 @@
 "conditions": "Maiden, 2 Yaşlı İngilizler, 57.00 kg",
 "distance_m": 1300,
 "surface": "Sentetik",
-"field_size": 13,
+"field_size": 12,
 "model": {
 "variant": "A",
 "version": "2026.12.14-a1"
@@ -5222,9 +5222,9 @@
 "netlesen": false,
 "acik_kosu": false,
 "winner_time": {
-"p10": 76.95,
-"p50": 78.69,
-"p90": 80.37
+"p10": 77.09,
+"p50": 78.76,
+"p90": 80.49
 },
 "runners": [
 {
@@ -5238,29 +5238,28 @@
 "hp": null,
 "draw": 10,
 "age": 2,
-"p_win": 0.2367,
-"p_top3": 0.5977,
+"p_win": 0.2484,
+"p_top3": 0.627,
 "rank": 1,
-"expected_pos": 3.35,
+"expected_pos": 3.16,
 "pos_dist": [
-0.233,
-0.198,
-0.167,
-0.131,
-0.103,
-0.07,
-0.05,
-0.028,
-0.014,
-0.005,
-0.001,
+0.248,
+0.21,
+0.168,
+0.136,
+0.096,
+0.071,
+0.04,
+0.02,
+0.008,
+0.002,
 0.0,
 0.0
 ],
 "time_s": {
-"p10": 78.02,
-"p50": 80.0,
-"p90": 82.03
+"p10": 78.03,
+"p50": 80.02,
+"p90": 82.05
 },
 "scratched": false,
 "low_data": false,
@@ -5276,9 +5275,15 @@
 "label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
 "impact": "+",
 "strength": 0
+},
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline pek uymuyor.",
+"impact": "-",
+"strength": 0
 }
 ],
-"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Koşu koşulları atın profiline pek uymuyor."
 },
 {
 "horse_no": 6,
@@ -5291,29 +5296,28 @@
 "hp": null,
 "draw": 5,
 "age": 2,
-"p_win": 0.1345,
-"p_top3": 0.4031,
+"p_win": 0.1569,
+"p_top3": 0.458,
 "rank": 2,
-"expected_pos": 4.56,
+"expected_pos": 4.08,
 "pos_dist": [
-0.137,
-0.133,
-0.133,
-0.124,
-0.117,
-0.108,
-0.091,
-0.071,
-0.048,
+0.155,
+0.153,
+0.15,
+0.139,
+0.123,
+0.106,
+0.083,
+0.053,
 0.026,
-0.01,
+0.009,
 0.002,
 0.0
 ],
 "time_s": {
-"p10": 78.41,
-"p50": 80.31,
-"p90": 82.25
+"p10": 78.4,
+"p50": 80.28,
+"p90": 82.19
 },
 "scratched": false,
 "low_data": false,
@@ -5327,6 +5331,12 @@
 {
 "key": "surface_distance",
 "label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
 "impact": "+",
 "strength": 0
 }
@@ -5344,29 +5354,28 @@
 "hp": null,
 "draw": 8,
 "age": 2,
-"p_win": 0.1067,
-"p_top3": 0.3349,
+"p_win": 0.1231,
+"p_top3": 0.3815,
 "rank": 3,
-"expected_pos": 5.11,
+"expected_pos": 4.6,
 "pos_dist": [
-0.109,
-0.113,
-0.114,
+0.122,
+0.127,
+0.133,
+0.129,
+0.123,
 0.115,
-0.112,
-0.107,
-0.105,
-0.089,
-0.071,
-0.043,
-0.018,
+0.103,
+0.079,
+0.045,
+0.019,
 0.005,
-0.001
+0.0
 ],
 "time_s": {
-"p10": 78.42,
-"p50": 80.43,
-"p90": 82.5
+"p10": 78.46,
+"p50": 80.44,
+"p90": 82.47
 },
 "scratched": false,
 "low_data": false,
@@ -5387,59 +5396,6 @@
 "note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde."
 },
 {
-"horse_no": 8,
-"horse_name": "MACAPA",
-"horse_id": "1025f31796ca",
-"jockey": "S.BOYRAZ",
-"trainer": "H.ÇAKMAK",
-"weight_kg": 57.0,
-"last6": "84943",
-"hp": null,
-"draw": 9,
-"age": 2,
-"p_win": 0.1034,
-"p_top3": 0.3218,
-"rank": 4,
-"expected_pos": 5.18,
-"pos_dist": [
-0.102,
-0.112,
-0.108,
-0.11,
-0.117,
-0.117,
-0.103,
-0.093,
-0.069,
-0.044,
-0.019,
-0.005,
-0.0
-],
-"time_s": {
-"p10": 78.33,
-"p50": 80.31,
-"p90": 82.34
-},
-"scratched": false,
-"low_data": false,
-"factors": [
-{
-"key": "jockey",
-"label": "Jokey tercihi atın lehine.",
-"impact": "+",
-"strength": 0
-},
-{
-"key": "speed_figs",
-"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
-"impact": "+",
-"strength": 0
-}
-],
-"note": "Jokey tercihi atın lehine."
-},
-{
 "horse_no": 13,
 "horse_name": "WIND OF FEAR",
 "horse_id": "6d0ae4308f28",
@@ -5450,29 +5406,28 @@
 "hp": null,
 "draw": 4,
 "age": 2,
-"p_win": 0.0989,
-"p_top3": 0.3105,
-"rank": 5,
-"expected_pos": 5.32,
+"p_win": 0.1131,
+"p_top3": 0.3537,
+"rank": 4,
+"expected_pos": 4.8,
 "pos_dist": [
-0.098,
-0.106,
-0.106,
-0.113,
-0.107,
+0.112,
+0.119,
+0.122,
+0.122,
+0.125,
+0.12,
 0.109,
-0.108,
-0.094,
-0.079,
-0.051,
-0.023,
-0.005,
+0.084,
+0.054,
+0.025,
+0.006,
 0.001
 ],
 "time_s": {
-"p10": 78.19,
-"p50": 80.39,
-"p90": 82.65
+"p10": 78.23,
+"p50": 80.37,
+"p90": 82.58
 },
 "scratched": false,
 "low_data": false,
@@ -5488,15 +5443,67 @@
 "label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
 "impact": "+",
 "strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu."
 },
 {
+"horse_no": 8,
+"horse_name": "MACAPA",
+"horse_id": "1025f31796ca",
+"jockey": "S.BOYRAZ",
+"trainer": "H.ÇAKMAK",
+"weight_kg": 57.0,
+"last6": "84943",
+"hp": null,
+"draw": 9,
+"age": 2,
+"p_win": 0.1014,
+"p_top3": 0.3259,
+"rank": 5,
+"expected_pos": 5.0,
+"pos_dist": [
+0.106,
+0.108,
+0.112,
+0.116,
+0.122,
+0.125,
+0.117,
+0.094,
+0.062,
+0.028,
+0.009,
+0.001
+],
+"time_s": {
+"p10": 78.38,
+"p50": 80.32,
+"p90": 82.3
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
 "key": "jockey",
-"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline pek uymuyor.",
 "impact": "-",
 "strength": 0
 }
 ],
-"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+"note": "Jokey tercihi atın lehine. Koşu koşulları atın profiline pek uymuyor."
 },
 {
 "horse_no": 10,
@@ -5509,29 +5516,28 @@
 "hp": null,
 "draw": 3,
 "age": 2,
-"p_win": 0.096,
-"p_top3": 0.2999,
+"p_win": 0.0999,
+"p_top3": 0.314,
 "rank": 6,
-"expected_pos": 5.4,
+"expected_pos": 5.1,
 "pos_dist": [
 0.097,
-0.097,
 0.105,
-0.108,
-0.11,
 0.112,
-0.105,
-0.102,
-0.082,
-0.051,
-0.023,
-0.006,
-0.0
+0.115,
+0.124,
+0.122,
+0.119,
+0.099,
+0.064,
+0.033,
+0.009,
+0.001
 ],
 "time_s": {
-"p10": 78.32,
-"p50": 80.93,
-"p90": 83.62
+"p10": 78.4,
+"p50": 80.95,
+"p90": 83.58
 },
 "scratched": false,
 "low_data": false,
@@ -5552,53 +5558,6 @@
 "note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Resmî puanları rakiplerinin biraz gerisinde."
 },
 {
-"horse_no": 3,
-"horse_name": "FLAME OF FOREST",
-"horse_id": "71ea28894f7c",
-"jockey": "A.KURŞUN",
-"trainer": "H.YÜZBAŞI",
-"weight_kg": 57.0,
-"last6": "6",
-"hp": null,
-"draw": 11,
-"age": 2,
-"p_win": 0.0845,
-"p_top3": 0.267,
-"rank": 7,
-"expected_pos": 5.74,
-"pos_dist": [
-0.084,
-0.09,
-0.093,
-0.099,
-0.103,
-0.11,
-0.11,
-0.106,
-0.092,
-0.067,
-0.033,
-0.011,
-0.001
-],
-"time_s": {
-"p10": 78.57,
-"p50": 80.57,
-"p90": 82.61
-},
-"scratched": false,
-"low_data": true,
-"factors": [
-{
-"key": "jockey",
-"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
-"impact": "+",
-"strength": 0
-}
-],
-"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
-},
-{
 "horse_no": 1,
 "horse_name": "BOLT NONSTOP",
 "horse_id": "16295097f524",
@@ -5609,29 +5568,28 @@
 "hp": null,
 "draw": 6,
 "age": 2,
-"p_win": 0.0459,
-"p_top3": 0.1535,
-"rank": 8,
-"expected_pos": 7.28,
+"p_win": 0.0503,
+"p_top3": 0.1755,
+"rank": 7,
+"expected_pos": 6.65,
 "pos_dist": [
-0.045,
-0.05,
-0.058,
-0.065,
+0.052,
+0.057,
+0.066,
 0.073,
-0.081,
-0.09,
-0.115,
-0.136,
-0.135,
-0.098,
-0.045,
-0.008
+0.084,
+0.095,
+0.119,
+0.143,
+0.144,
+0.107,
+0.05,
+0.009
 ],
 "time_s": {
-"p10": 78.97,
-"p50": 81.25,
-"p90": 83.61
+"p10": 79.03,
+"p50": 81.24,
+"p90": 83.51
 },
 "scratched": false,
 "low_data": false,
@@ -5662,28 +5620,27 @@
 "hp": null,
 "draw": 7,
 "age": 2,
-"p_win": 0.0439,
-"p_top3": 0.1457,
-"rank": 9,
-"expected_pos": 7.41,
+"p_win": 0.0502,
+"p_top3": 0.1678,
+"rank": 8,
+"expected_pos": 6.67,
 "pos_dist": [
-0.046,
-0.047,
-0.053,
-0.058,
-0.069,
-0.078,
-0.096,
-0.115,
-0.139,
-0.137,
+0.05,
+0.057,
+0.061,
+0.077,
+0.086,
+0.098,
+0.118,
+0.145,
+0.143,
 0.106,
-0.048,
-0.009
+0.049,
+0.01
 ],
 "time_s": {
-"p10": 78.91,
-"p50": 80.94,
+"p10": 78.96,
+"p50": 80.97,
 "p90": 83.02
 },
 "scratched": false,
@@ -5692,6 +5649,12 @@
 {
 "key": "speed_figs",
 "label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
 "impact": "+",
 "strength": 0
 }
@@ -5709,29 +5672,28 @@
 "hp": null,
 "draw": 2,
 "age": 2,
-"p_win": 0.0177,
-"p_top3": 0.0588,
-"rank": 10,
-"expected_pos": 9.53,
+"p_win": 0.0201,
+"p_top3": 0.0691,
+"rank": 9,
+"expected_pos": 8.66,
 "pos_dist": [
-0.018,
-0.019,
+0.021,
 0.022,
-0.028,
-0.031,
-0.038,
-0.048,
-0.066,
-0.091,
+0.027,
+0.036,
+0.04,
+0.051,
+0.064,
+0.096,
 0.152,
-0.21,
-0.202,
-0.076
+0.206,
+0.209,
+0.077
 ],
 "time_s": {
-"p10": 79.45,
-"p50": 81.83,
-"p90": 84.29
+"p10": 79.42,
+"p50": 81.76,
+"p90": 84.17
 },
 "scratched": false,
 "low_data": false,
@@ -5756,29 +5718,28 @@
 "hp": null,
 "draw": 13,
 "age": 2,
-"p_win": 0.0176,
-"p_top3": 0.0587,
-"rank": 11,
-"expected_pos": 9.53,
+"p_win": 0.0198,
+"p_top3": 0.0679,
+"rank": 10,
+"expected_pos": 8.7,
 "pos_dist": [
-0.018,
-0.019,
-0.021,
-0.027,
+0.02,
+0.022,
+0.026,
 0.031,
-0.037,
-0.051,
-0.065,
-0.092,
-0.148,
+0.042,
+0.05,
+0.068,
+0.095,
+0.15,
 0.209,
-0.208,
-0.073
+0.207,
+0.081
 ],
 "time_s": {
-"p10": 79.28,
-"p50": 82.14,
-"p90": 85.11
+"p10": 79.25,
+"p50": 82.1,
+"p90": 85.07
 },
 "scratched": false,
 "low_data": false,
@@ -5815,47 +5776,46 @@
 "hp": null,
 "draw": 1,
 "age": 2,
-"p_win": 0.0105,
-"p_top3": 0.0357,
-"rank": 12,
-"expected_pos": 10.53,
+"p_win": 0.0127,
+"p_top3": 0.0459,
+"rank": 11,
+"expected_pos": 9.51,
 "pos_dist": [
-0.009,
-0.013,
 0.014,
-0.016,
-0.019,
+0.015,
+0.017,
+0.021,
 0.025,
-0.029,
-0.041,
-0.066,
-0.101,
-0.178,
-0.306,
-0.183
+0.034,
+0.044,
+0.068,
+0.111,
+0.18,
+0.298,
+0.172
 ],
 "time_s": {
-"p10": 79.96,
-"p50": 82.53,
-"p90": 85.19
+"p10": 79.83,
+"p50": 82.41,
+"p90": 85.08
 },
 "scratched": false,
 "low_data": false,
 "factors": [
 {
-"key": "jockey",
-"label": "Jokey istatistikleri rakiplerin gerisinde.",
-"impact": "-",
-"strength": 1
-},
-{
 "key": "surface_distance",
 "label": "Zemin ve mesafe uyumu belirgin şekilde olumsuz.",
 "impact": "-",
 "strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
 }
 ],
-"note": "Jokey istatistikleri rakiplerin gerisinde."
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumsuz."
 },
 {
 "horse_no": 5,
@@ -5868,29 +5828,28 @@
 "hp": null,
 "draw": 12,
 "age": 2,
-"p_win": 0.0036,
-"p_top3": 0.0128,
-"rank": 13,
-"expected_pos": 12.04,
+"p_win": 0.0041,
+"p_top3": 0.0137,
+"rank": 12,
+"expected_pos": 11.08,
 "pos_dist": [
 0.003,
 0.005,
-0.005,
 0.006,
-0.008,
+0.006,
 0.009,
-0.011,
-0.013,
-0.022,
+0.012,
+0.016,
+0.024,
 0.041,
-0.072,
-0.159,
+0.077,
+0.155,
 0.647
 ],
 "time_s": {
-"p10": 80.25,
-"p50": 82.98,
-"p90": 85.79
+"p10": 80.2,
+"p50": 83.02,
+"p90": 85.95
 },
 "scratched": false,
 "low_data": false,
@@ -5909,11 +5868,17 @@
 }
 ],
 "note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde altında."
+},
+{
+"horse_no": 3,
+"horse_name": "FLAME OF FOREST",
+"horse_id": "71ea28894f7c",
+"jockey": "A.KURŞUN",
+"scratched": true
 }
 ],
-"summary": "Model 12 numaralı VIZCAYA atını öne çıkarıyor (birincilik olasılığı %24). Model birincinin derecesini 1.16.95 – 1.20.37 aralığında bekliyor.",
+"summary": "Model 12 numaralı VIZCAYA atını öne çıkarıyor (birincilik olasılığı %25). Model birincinin derecesini 1.17.09 – 1.20.49 aralığında bekliyor.",
 "published_at": "2026-12-18T08:31:26+03:00",
-"revisions": [],
 "initial_p": {
 "12": 0.2367,
 "6": 0.1345,
@@ -5928,7 +5893,13 @@
 "11": 0.0176,
 "4": 0.0105,
 "5": 0.0036
+},
+"revisions": [
+{
+"at": "2026-12-19T16:31:47+03:00",
+"note": "3 numara koşmaz; olasılıklar yeniden hesaplandı"
 }
+]
 },
 {
 "race_id": "2026-12-19_ISTANBUL_5",
