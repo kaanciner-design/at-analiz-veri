@@ -1,0 +1,8166 @@
+{
+"date": "2026-12-20",
+"updated_at": "2026-12-19T08:31:34+03:00",
+"races": [
+{
+"race_id": "2026-12-20_ADANA_1",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 1,
+"post_time": "17:45",
+"breed": "Arap",
+"race_type": "Maiden/DHÖW",
+"conditions": "Maiden/DHÖW, 3 Yaşlı Araplar, 57.00 kg",
+"distance_m": 1900,
+"surface": "Sentetik",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 132.03,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 128.82,
+"p50": 132.14,
+"p90": 135.12
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "RACİH",
+"horse_id": "4d987566f7a7",
+"jockey": "S.ÇELİK",
+"trainer": "M.ÇELİK",
+"weight_kg": 59.0,
+"last6": "45223",
+"hp": null,
+"draw": 3,
+"age": 3,
+"p_win": 0.3132,
+"p_top3": 0.7444,
+"rank": 1,
+"expected_pos": 2.58,
+"pos_dist": [
+0.31,
+0.249,
+0.186,
+0.129,
+0.077,
+0.037,
+0.011,
+0.002
+],
+"time_s": {
+"p10": 131.02,
+"p50": 134.3,
+"p90": 137.67
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "GÜNDOĞMUŞ",
+"horse_id": "7a9c146e45a7",
+"jockey": "A.ÇELİK",
+"trainer": "Y.MİSDİK",
+"weight_kg": 57.0,
+"last6": "089746",
+"hp": null,
+"draw": 8,
+"age": 3,
+"p_win": 0.1925,
+"p_top3": 0.577,
+"rank": 2,
+"expected_pos": 3.3,
+"pos_dist": [
+0.194,
+0.189,
+0.194,
+0.164,
+0.128,
+0.082,
+0.04,
+0.01
+],
+"time_s": {
+"p10": 131.11,
+"p50": 135.0,
+"p90": 139.01
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 2,
+"horse_name": "ASLANIN RÜZGARI",
+"horse_id": "d79aa7b318bb",
+"jockey": "E.ÇİZİK",
+"trainer": "B.GÖRMEZ",
+"weight_kg": 57.0,
+"last6": "7682",
+"hp": null,
+"draw": 6,
+"age": 3,
+"p_win": 0.1572,
+"p_top3": 0.4973,
+"rank": 3,
+"expected_pos": 3.63,
+"pos_dist": [
+0.155,
+0.172,
+0.171,
+0.175,
+0.146,
+0.104,
+0.059,
+0.018
+],
+"time_s": {
+"p10": 131.45,
+"p50": 135.43,
+"p90": 139.54
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 7,
+"horse_name": "ESLİNA DEFNE",
+"horse_id": "29ccc9cef83e",
+"jockey": "V.ABİŞ",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 55.0,
+"last6": "770752",
+"hp": null,
+"draw": 7,
+"age": 3,
+"p_win": 0.1431,
+"p_top3": 0.4688,
+"rank": 4,
+"expected_pos": 3.79,
+"pos_dist": [
+0.146,
+0.153,
+0.17,
+0.168,
+0.149,
+0.117,
+0.071,
+0.026
+],
+"time_s": {
+"p10": 131.88,
+"p50": 135.05,
+"p90": 138.3
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 3,
+"horse_name": "ÇELİK KALE",
+"horse_id": "7662d2d086b0",
+"jockey": "M.KESKİN",
+"trainer": "Y.MİSDİK",
+"weight_kg": 57.0,
+"last6": "984",
+"hp": null,
+"draw": 1,
+"age": 3,
+"p_win": 0.0639,
+"p_top3": 0.2306,
+"rank": 5,
+"expected_pos": 5.19,
+"pos_dist": [
+0.065,
+0.078,
+0.088,
+0.114,
+0.149,
+0.18,
+0.184,
+0.143
+],
+"time_s": {
+"p10": 132.26,
+"p50": 136.78,
+"p90": 141.45
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "DOKTOR MEMO",
+"horse_id": "9deb128f36ca",
+"jockey": "M.AKYAVUZ",
+"trainer": "C.KATI",
+"weight_kg": 57.0,
+"last6": "5280",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.0472,
+"p_top3": 0.1745,
+"rank": 6,
+"expected_pos": 5.7,
+"pos_dist": [
+0.047,
+0.058,
+0.07,
+0.088,
+0.122,
+0.17,
+0.213,
+0.232
+],
+"time_s": {
+"p10": 132.8,
+"p50": 141.97,
+"p90": 151.76
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "pedigree",
+"label": "Pedigrisi bu zemine uygun.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Pedigrisi bu zemine uygun. Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "GÖKÇE OVA",
+"horse_id": "d103a69ea243",
+"jockey": "M.UYAR",
+"trainer": "V.TEKİN",
+"weight_kg": 51.0,
+"last6": "67964",
+"hp": null,
+"draw": 5,
+"age": 3,
+"p_win": 0.0443,
+"p_top3": 0.1624,
+"rank": 7,
+"expected_pos": 5.8,
+"pos_dist": [
+0.043,
+0.054,
+0.065,
+0.087,
+0.121,
+0.162,
+0.211,
+0.257
+],
+"time_s": {
+"p10": 132.02,
+"p50": 136.8,
+"p90": 141.76
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu biraz olumlu. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 5,
+"horse_name": "GİRGİN EFE",
+"horse_id": "be7f57e23a1e",
+"jockey": "H.ÇİZİK",
+"trainer": "Y.MİSDİK",
+"weight_kg": 57.0,
+"last6": "9",
+"hp": null,
+"draw": 2,
+"age": 3,
+"p_win": 0.0386,
+"p_top3": 0.145,
+"rank": 8,
+"expected_pos": 6.02,
+"pos_dist": [
+0.04,
+0.047,
+0.058,
+0.075,
+0.108,
+0.15,
+0.211,
+0.312
+],
+"time_s": {
+"p10": 132.97,
+"p50": 138.64,
+"p90": 144.56
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumsuz.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+}
+],
+"summary": "Modelde ilk sırada 1 numaralı RACİH var (birincilik olasılığı %31). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 2.08.82 – 2.15.12 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.3132,
+"6": 0.1925,
+"2": 0.1572,
+"7": 0.1431,
+"3": 0.0639,
+"4": 0.0472,
+"8": 0.0443,
+"5": 0.0386
+}
+},
+{
+"race_id": "2026-12-20_ADANA_2",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 2,
+"post_time": "18:30",
+"breed": "İngiliz",
+"race_type": "ŞARTLI 3",
+"conditions": "ŞARTLI 3, 2 Yaşlı İngilizler, 57.00 kg",
+"distance_m": 1300,
+"surface": "Kum",
+"field_size": 5,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 82.39,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 80.48,
+"p50": 82.25,
+"p90": 83.98
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "BANKO MEHMET",
+"horse_id": "dbe498612e79",
+"jockey": "V.ABİŞ",
+"trainer": "İ.TEKİNALP",
+"weight_kg": 60.0,
+"last6": "511",
+"hp": null,
+"draw": 1,
+"age": 2,
+"p_win": 0.4127,
+"p_top3": 0.9351,
+"rank": 1,
+"expected_pos": 1.9,
+"pos_dist": [
+0.413,
+0.348,
+0.174,
+0.056,
+0.009
+],
+"time_s": {
+"p10": 80.86,
+"p50": 82.89,
+"p90": 84.96
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 3,
+"horse_name": "BABYFACED ASSASSIN",
+"horse_id": "c8f06cd67d2a",
+"jockey": "M.AKYAVUZ",
+"trainer": "S.DEMİR",
+"weight_kg": 59.0,
+"last6": "1",
+"hp": null,
+"draw": 5,
+"age": 2,
+"p_win": 0.3832,
+"p_top3": 0.929,
+"rank": 2,
+"expected_pos": 1.96,
+"pos_dist": [
+0.386,
+0.354,
+0.19,
+0.061,
+0.01
+],
+"time_s": {
+"p10": 81.32,
+"p50": 83.22,
+"p90": 85.15
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Antrenörünün son dönem başarısı biraz yüksek. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "PIPO DAYI",
+"horse_id": "e7b6d9d9a1a0",
+"jockey": "H.ÇİZİK",
+"trainer": "M.GÜNEŞ",
+"weight_kg": 60.0,
+"last6": "344031",
+"hp": null,
+"draw": 2,
+"age": 2,
+"p_win": 0.0864,
+"p_top3": 0.4711,
+"rank": 3,
+"expected_pos": 3.43,
+"pos_dist": [
+0.086,
+0.123,
+0.261,
+0.335,
+0.194
+],
+"time_s": {
+"p10": 81.6,
+"p50": 83.6,
+"p90": 85.65
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "STREMTSİ",
+"horse_id": "b5e8425a12a3",
+"jockey": "E.CANKILIÇ",
+"trainer": "M.KAYA",
+"weight_kg": 57.0,
+"last6": "45155",
+"hp": null,
+"draw": null,
+"age": 2,
+"p_win": 0.0817,
+"p_top3": 0.4553,
+"rank": 4,
+"expected_pos": 3.48,
+"pos_dist": [
+0.08,
+0.12,
+0.255,
+0.331,
+0.214
+],
+"time_s": {
+"p10": 82.35,
+"p50": 84.55,
+"p90": 86.8
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumsuz.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Zemin ve mesafe uyumu belirgin şekilde olumsuz."
+},
+{
+"horse_no": 5,
+"horse_name": "VICTORY ADDICT",
+"horse_id": "9679d336d893",
+"jockey": "F.R.BEBEK",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 57.0,
+"last6": "627320",
+"hp": null,
+"draw": 4,
+"age": 2,
+"p_win": 0.036,
+"p_top3": 0.2096,
+"rank": 5,
+"expected_pos": 4.24,
+"pos_dist": [
+0.035,
+0.055,
+0.12,
+0.217,
+0.573
+],
+"time_s": {
+"p10": 81.87,
+"p50": 84.04,
+"p90": 86.28
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu biraz olumlu. Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde."
+}
+],
+"summary": "Model 1 numaralı BANKO MEHMET atını öne çıkarıyor (birincilik olasılığı %41). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 1.20.48 – 1.23.98 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.4127,
+"3": 0.3832,
+"2": 0.0864,
+"4": 0.0817,
+"5": 0.036
+}
+},
+{
+"race_id": "2026-12-20_ADANA_3",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 3,
+"post_time": "19:00",
+"breed": "Arap",
+"race_type": "ŞARTLI 4/DHÖ",
+"conditions": "ŞARTLI 4/DHÖ, 4 ve Yukarı Araplar, 58.00 58.50 kg",
+"distance_m": 1200,
+"surface": "Sentetik",
+"field_size": 9,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 81.78,
+"netlesen": false,
+"acik_kosu": true,
+"winner_time": {
+"p10": 78.84,
+"p50": 80.35,
+"p90": 81.95
+},
+"runners": [
+{
+"horse_no": 3,
+"horse_name": "ERDİ BEY",
+"horse_id": "867fe809c669",
+"jockey": "A.ÇELİK",
+"trainer": "M.Ş.KILINÇ",
+"weight_kg": 58.5,
+"last6": "693196",
+"hp": null,
+"draw": 2,
+"age": 6,
+"p_win": 0.2236,
+"p_top3": 0.606,
+"rank": 1,
+"expected_pos": 3.16,
+"pos_dist": [
+0.225,
+0.201,
+0.18,
+0.154,
+0.119,
+0.075,
+0.036,
+0.009,
+0.0
+],
+"time_s": {
+"p10": 79.39,
+"p50": 81.03,
+"p90": 82.71
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 2,
+"horse_name": "CANCANER",
+"horse_id": "75364b9bb244",
+"jockey": "H.ÇİZİK",
+"trainer": "H.TEKİNALP",
+"weight_kg": 58.5,
+"last6": "314061",
+"hp": null,
+"draw": 9,
+"age": 7,
+"p_win": 0.1928,
+"p_top3": 0.5411,
+"rank": 2,
+"expected_pos": 3.44,
+"pos_dist": [
+0.186,
+0.184,
+0.171,
+0.16,
+0.133,
+0.102,
+0.052,
+0.012,
+0.0
+],
+"time_s": {
+"p10": 79.62,
+"p50": 81.44,
+"p90": 83.29
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde."
+},
+{
+"horse_no": 7,
+"horse_name": "DELİKANLI POYRAZ",
+"horse_id": "96f5825c74b1",
+"jockey": "E.ÇİZİK",
+"trainer": "Y.TUNCAY",
+"weight_kg": 54.5,
+"last6": "796428",
+"hp": null,
+"draw": 3,
+"age": 5,
+"p_win": 0.1715,
+"p_top3": 0.5138,
+"rank": 3,
+"expected_pos": 3.58,
+"pos_dist": [
+0.176,
+0.169,
+0.168,
+0.154,
+0.142,
+0.112,
+0.06,
+0.017,
+0.001
+],
+"time_s": {
+"p10": 79.63,
+"p50": 81.37,
+"p90": 83.15
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi."
+},
+{
+"horse_no": 8,
+"horse_name": "ZEYBEK YAVUZ",
+"horse_id": "810b2dfd24ff",
+"jockey": "V.ABİŞ",
+"trainer": "M.ARSLAN",
+"weight_kg": 54.5,
+"last6": "967207",
+"hp": null,
+"draw": 8,
+"age": 5,
+"p_win": 0.1333,
+"p_top3": 0.4157,
+"rank": 4,
+"expected_pos": 4.06,
+"pos_dist": [
+0.134,
+0.136,
+0.146,
+0.153,
+0.155,
+0.145,
+0.097,
+0.033,
+0.002
+],
+"time_s": {
+"p10": 79.84,
+"p50": 81.62,
+"p90": 83.44
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 4,
+"horse_name": "BÜYÜK YÜREKLİ",
+"horse_id": "f5f5df0f7533",
+"jockey": "S.ÇELİK",
+"trainer": "Y.TUNCAY",
+"weight_kg": 56.5,
+"last6": "037383",
+"hp": null,
+"draw": 4,
+"age": 5,
+"p_win": 0.1262,
+"p_top3": 0.4042,
+"rank": 5,
+"expected_pos": 4.13,
+"pos_dist": [
+0.127,
+0.136,
+0.141,
+0.146,
+0.156,
+0.151,
+0.104,
+0.036,
+0.002
+],
+"time_s": {
+"p10": 79.74,
+"p50": 81.57,
+"p90": 83.45
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi."
+},
+{
+"horse_no": 1,
+"horse_name": "ASİL MİR",
+"horse_id": "4043db066d0e",
+"jockey": "E.CANKILIÇ",
+"trainer": "M.A.CANPOLATLINUS.",
+"weight_kg": 58.5,
+"last6": "436294",
+"hp": null,
+"draw": 6,
+"age": 5,
+"p_win": 0.0913,
+"p_top3": 0.3044,
+"rank": 6,
+"expected_pos": 4.72,
+"pos_dist": [
+0.089,
+0.107,
+0.108,
+0.127,
+0.148,
+0.186,
+0.153,
+0.077,
+0.006
+],
+"time_s": {
+"p10": 79.93,
+"p50": 81.69,
+"p90": 83.48
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde."
+},
+{
+"horse_no": 6,
+"horse_name": "BABA SELAH",
+"horse_id": "8fdcc71b25bf",
+"jockey": "K.C.ABİŞ",
+"trainer": "O.GİRİŞKİN",
+"weight_kg": 53.0,
+"last6": "880936",
+"hp": null,
+"draw": 5,
+"age": 4,
+"p_win": 0.0317,
+"p_top3": 0.1086,
+"rank": 7,
+"expected_pos": 6.49,
+"pos_dist": [
+0.033,
+0.035,
+0.041,
+0.055,
+0.074,
+0.115,
+0.25,
+0.345,
+0.053
+],
+"time_s": {
+"p10": 79.97,
+"p50": 82.22,
+"p90": 84.53
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi. Jokey–at ikilisinin ortak geçmişi olumsuz."
+},
+{
+"horse_no": 5,
+"horse_name": "ÇALIŞTAY",
+"horse_id": "e5f7164a0861",
+"jockey": "M.A.AKGÖBEK",
+"trainer": "M.A.CANPOLATLIABD.",
+"weight_kg": 56.5,
+"last6": "081095",
+"hp": null,
+"draw": 7,
+"age": 5,
+"p_win": 0.0269,
+"p_top3": 0.0965,
+"rank": 8,
+"expected_pos": 6.69,
+"pos_dist": [
+0.026,
+0.029,
+0.041,
+0.047,
+0.065,
+0.103,
+0.221,
+0.401,
+0.067
+],
+"time_s": {
+"p10": 80.36,
+"p50": 82.14,
+"p90": 83.95
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu biraz olumlu. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 9,
+"horse_name": "TAMADE",
+"horse_id": "70fa09152c96",
+"jockey": "Ç.TAŞ",
+"trainer": "S.POLAT",
+"weight_kg": 58.0,
+"last6": "7",
+"hp": null,
+"draw": 1,
+"age": 4,
+"p_win": 0.0027,
+"p_top3": 0.0096,
+"rank": 9,
+"expected_pos": 8.72,
+"pos_dist": [
+0.003,
+0.003,
+0.003,
+0.005,
+0.008,
+0.011,
+0.027,
+0.07,
+0.869
+],
+"time_s": {
+"p10": 83.28,
+"p50": 86.53,
+"p90": 89.92
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline uyuyor.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rest",
+"label": "Uzun aradan dönüyor ya da çok sık koşuyor.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Koşu koşulları atın profiline uyuyor. Az geçmişi olduğu için bu atın değerleri belirsiz."
+}
+],
+"summary": "Modelde ilk sırada 3 numaralı ERDİ BEY var (birincilik olasılığı %22). Açık koşu: olasılıklar birbirine çok yakın, sonuç çok değişken olabilir. Birincinin derecesi büyük olasılıkla 1.18.84 ile 1.21.95 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"3": 0.2236,
+"2": 0.1928,
+"7": 0.1715,
+"8": 0.1333,
+"4": 0.1262,
+"1": 0.0913,
+"6": 0.0317,
+"5": 0.0269,
+"9": 0.0027
+}
+},
+{
+"race_id": "2026-12-20_ADANA_4",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 4,
+"post_time": "19:30",
+"breed": "Arap",
+"race_type": "Handikap 15/DHÖW/Dişi /H1",
+"conditions": "Handikap 15/DHÖW/Dişi /H1, 4 ve Yukarı Araplar, kg",
+"distance_m": 1300,
+"surface": "Kum",
+"field_size": 13,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 92.25,
+"netlesen": false,
+"acik_kosu": false,
+"winner_time": {
+"p10": 88.28,
+"p50": 90.77,
+"p90": 92.98
+},
+"runners": [
+{
+"horse_no": 2,
+"horse_name": "GÜZELMİNE",
+"horse_id": "d9ad5453aa76",
+"jockey": "H.ÇİZİK",
+"trainer": "S.KARAKEÇİLİ",
+"weight_kg": 61.0,
+"last6": "047318",
+"hp": null,
+"draw": 12,
+"age": 4,
+"p_win": 0.2388,
+"p_top3": 0.609,
+"rank": 1,
+"expected_pos": 3.33,
+"pos_dist": [
+0.238,
+0.199,
+0.171,
+0.128,
+0.097,
+0.069,
+0.046,
+0.027,
+0.015,
+0.006,
+0.002,
+0.001,
+0.0
+],
+"time_s": {
+"p10": 90.28,
+"p50": 94.08,
+"p90": 98.05
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 5,
+"horse_name": "İYİMSER",
+"horse_id": "1184c295f889",
+"jockey": "M.UYAR",
+"trainer": "S.CEYLAN",
+"weight_kg": 55.0,
+"last6": "633127",
+"hp": null,
+"draw": 3,
+"age": 4,
+"p_win": 0.1852,
+"p_top3": 0.5118,
+"rank": 2,
+"expected_pos": 3.86,
+"pos_dist": [
+0.187,
+0.171,
+0.154,
+0.133,
+0.113,
+0.088,
+0.064,
+0.045,
+0.027,
+0.012,
+0.005,
+0.001,
+0.0
+],
+"time_s": {
+"p10": 90.12,
+"p50": 92.54,
+"p90": 95.02
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde."
+},
+{
+"horse_no": 3,
+"horse_name": "KIZIL DORU",
+"horse_id": "c2d7ee5ccb55",
+"jockey": "İ.AKYAVUZ",
+"trainer": "O.DEMİR",
+"weight_kg": 61.5,
+"last6": "172525",
+"hp": null,
+"draw": 5,
+"age": 6,
+"p_win": 0.0975,
+"p_top3": 0.3066,
+"rank": 3,
+"expected_pos": 5.43,
+"pos_dist": [
+0.095,
+0.107,
+0.104,
+0.108,
+0.112,
+0.108,
+0.1,
+0.09,
+0.074,
+0.053,
+0.033,
+0.014,
+0.002
+],
+"time_s": {
+"p10": 90.85,
+"p50": 93.96,
+"p90": 97.18
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek. Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 7,
+"horse_name": "TERKEN HATUN",
+"horse_id": "dc53cf18ecd5",
+"jockey": "M.A.SOLMAZ",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 54.5,
+"last6": "090054",
+"hp": null,
+"draw": 11,
+"age": 4,
+"p_win": 0.0878,
+"p_top3": 0.2832,
+"rank": 4,
+"expected_pos": 5.67,
+"pos_dist": [
+0.088,
+0.094,
+0.101,
+0.107,
+0.101,
+0.105,
+0.104,
+0.093,
+0.083,
+0.061,
+0.041,
+0.017,
+0.003
+],
+"time_s": {
+"p10": 90.81,
+"p50": 94.13,
+"p90": 97.57
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden belirgin şekilde iyi.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinden belirgin şekilde iyi."
+},
+{
+"horse_no": 4,
+"horse_name": "SEVDA MEVSİMİ",
+"horse_id": "a98d29ed0017",
+"jockey": "K.C.ABİŞ",
+"trainer": "R.KAYA",
+"weight_kg": 60.0,
+"last6": "444031",
+"hp": null,
+"draw": 10,
+"age": 4,
+"p_win": 0.0776,
+"p_top3": 0.2477,
+"rank": 5,
+"expected_pos": 6.06,
+"pos_dist": [
+0.077,
+0.084,
+0.087,
+0.095,
+0.1,
+0.103,
+0.103,
+0.105,
+0.09,
+0.074,
+0.051,
+0.027,
+0.004
+],
+"time_s": {
+"p10": 91.13,
+"p50": 94.28,
+"p90": 97.53
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde. Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 6,
+"horse_name": "EFRUZKIZI",
+"horse_id": "addad0054cbb",
+"jockey": "M.T.COŞKUN",
+"trainer": "A.DİNÇ",
+"weight_kg": 53.5,
+"last6": "897157",
+"hp": null,
+"draw": 8,
+"age": 4,
+"p_win": 0.0719,
+"p_top3": 0.2355,
+"rank": 6,
+"expected_pos": 6.22,
+"pos_dist": [
+0.074,
+0.078,
+0.084,
+0.092,
+0.094,
+0.101,
+0.106,
+0.097,
+0.1,
+0.082,
+0.06,
+0.028,
+0.005
+],
+"time_s": {
+"p10": 91.04,
+"p50": 94.77,
+"p90": 98.66
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 9,
+"horse_name": "VARTO ESİNTİSİ",
+"horse_id": "c6ecd35f2959",
+"jockey": "E.ÇİZİK",
+"trainer": "H.GÜNKURUSU",
+"weight_kg": 53.0,
+"last6": "155506",
+"hp": null,
+"draw": 4,
+"age": 4,
+"p_win": 0.0717,
+"p_top3": 0.233,
+"rank": 7,
+"expected_pos": 6.25,
+"pos_dist": [
+0.073,
+0.078,
+0.082,
+0.089,
+0.096,
+0.103,
+0.101,
+0.1,
+0.098,
+0.085,
+0.058,
+0.031,
+0.006
+],
+"time_s": {
+"p10": 91.11,
+"p50": 94.16,
+"p90": 97.32
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 12,
+"horse_name": "KİRAZLI",
+"horse_id": "bae8f1937634",
+"jockey": "M.BAYIR",
+"trainer": "Y.KAYA",
+"weight_kg": 52.0,
+"last6": "060956",
+"hp": null,
+"draw": 2,
+"age": 4,
+"p_win": 0.0513,
+"p_top3": 0.168,
+"rank": 8,
+"expected_pos": 7.17,
+"pos_dist": [
+0.051,
+0.055,
+0.062,
+0.071,
+0.08,
+0.086,
+0.093,
+0.107,
+0.11,
+0.108,
+0.095,
+0.068,
+0.015
+],
+"time_s": {
+"p10": 91.23,
+"p50": 94.45,
+"p90": 97.79
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 1,
+"horse_name": "ÇAĞLAYANŞELALE",
+"horse_id": "7e8b5c4cf3d6",
+"jockey": "N.ALTIN",
+"trainer": "A.AKBABA",
+"weight_kg": 63.0,
+"last6": "040687",
+"hp": null,
+"draw": 6,
+"age": 9,
+"p_win": 0.0344,
+"p_top3": 0.1195,
+"rank": 9,
+"expected_pos": 8.21,
+"pos_dist": [
+0.035,
+0.039,
+0.046,
+0.051,
+0.057,
+0.068,
+0.074,
+0.092,
+0.102,
+0.127,
+0.142,
+0.13,
+0.039
+],
+"time_s": {
+"p10": 92.16,
+"p50": 96.49,
+"p90": 101.03
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "race_conditions",
+"label": "Koşu koşulları atın profiline uyuyor.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre belirgin şekilde dezavantajlı.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu. Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 11,
+"horse_name": "SUSAM",
+"horse_id": "9b318ae6dbbc",
+"jockey": "F.S.M.SANSAR",
+"trainer": "E.YILDIRIM",
+"weight_kg": 52.0,
+"last6": "45180",
+"hp": null,
+"draw": 7,
+"age": 4,
+"p_win": 0.0302,
+"p_top3": 0.1007,
+"rank": 10,
+"expected_pos": 8.57,
+"pos_dist": [
+0.03,
+0.032,
+0.038,
+0.044,
+0.055,
+0.058,
+0.071,
+0.082,
+0.101,
+0.127,
+0.151,
+0.161,
+0.048
+],
+"time_s": {
+"p10": 91.76,
+"p50": 94.86,
+"p90": 98.05
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu. Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında."
+},
+{
+"horse_no": 8,
+"horse_name": "ZULEMA",
+"horse_id": "b0076b62949c",
+"jockey": "E.ATLAMAZ",
+"trainer": "T.TURAN",
+"weight_kg": 53.0,
+"last6": "000069",
+"hp": null,
+"draw": 1,
+"age": 6,
+"p_win": 0.0285,
+"p_top3": 0.0978,
+"rank": 11,
+"expected_pos": 8.69,
+"pos_dist": [
+0.027,
+0.034,
+0.037,
+0.042,
+0.051,
+0.057,
+0.069,
+0.081,
+0.098,
+0.126,
+0.152,
+0.168,
+0.059
+],
+"time_s": {
+"p10": 91.6,
+"p50": 96.71,
+"p90": 102.1
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Taşıdığı kilo rakiplerine göre avantajlı. Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 10,
+"horse_name": "YERYÜZÜ",
+"horse_id": "5e1af1dbdd6b",
+"jockey": "M.KESKİN",
+"trainer": "R.KAYA",
+"weight_kg": 52.0,
+"last6": "2",
+"hp": null,
+"draw": 13,
+"age": 4,
+"p_win": 0.0206,
+"p_top3": 0.0717,
+"rank": 12,
+"expected_pos": 9.5,
+"pos_dist": [
+0.02,
+0.024,
+0.028,
+0.032,
+0.035,
+0.043,
+0.056,
+0.064,
+0.08,
+0.106,
+0.154,
+0.25,
+0.109
+],
+"time_s": {
+"p10": 94.12,
+"p50": 100.11,
+"p90": 106.49
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son koşulardaki bitiriş sıraları belirgin şekilde güçlü. Resmî puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 13,
+"horse_name": "ÖRNEKKIZ",
+"horse_id": "40c5f26f20ca",
+"jockey": "R.KURT",
+"trainer": "Y.TUNCAY",
+"weight_kg": 52.0,
+"last6": "653480",
+"hp": null,
+"draw": 9,
+"age": 4,
+"p_win": 0.0044,
+"p_top3": 0.0155,
+"rank": 13,
+"expected_pos": 12.05,
+"pos_dist": [
+0.005,
+0.005,
+0.006,
+0.007,
+0.009,
+0.011,
+0.014,
+0.017,
+0.023,
+0.031,
+0.057,
+0.105,
+0.711
+],
+"time_s": {
+"p10": 95.99,
+"p50": 101.92,
+"p90": 108.21
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+}
+],
+"summary": "Model 2 numaralı GÜZELMİNE atını öne çıkarıyor (birincilik olasılığı %24). Model birincinin derecesini 1.28.28 – 1.32.98 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"2": 0.2388,
+"5": 0.1852,
+"3": 0.0975,
+"7": 0.0878,
+"4": 0.0776,
+"6": 0.0719,
+"9": 0.0717,
+"12": 0.0513,
+"1": 0.0344,
+"11": 0.0302,
+"8": 0.0285,
+"10": 0.0206,
+"13": 0.0044
+}
+},
+{
+"race_id": "2026-12-20_ADANA_5",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 5,
+"post_time": "20:00",
+"breed": "İngiliz",
+"race_type": "Handikap 15/Dişi /H1",
+"conditions": "Handikap 15/Dişi /H1, 3 Yaşlı İngilizler, kg",
+"distance_m": 1400,
+"surface": "Sentetik",
+"field_size": 10,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 86.29,
+"netlesen": false,
+"acik_kosu": false,
+"winner_time": {
+"p10": 83.85,
+"p50": 85.5,
+"p90": 87.25
+},
+"runners": [
+{
+"horse_no": 6,
+"horse_name": "ROYAL ROMANCE",
+"horse_id": "870599e82fc3",
+"jockey": "M.S.ÇELİK",
+"trainer": "İ.TEMEL",
+"weight_kg": 54.0,
+"last6": "532130",
+"hp": null,
+"draw": 7,
+"age": 3,
+"p_win": 0.241,
+"p_top3": 0.6285,
+"rank": 1,
+"expected_pos": 3.12,
+"pos_dist": [
+0.239,
+0.214,
+0.175,
+0.14,
+0.104,
+0.071,
+0.038,
+0.016,
+0.003,
+0.0
+],
+"time_s": {
+"p10": 84.6,
+"p50": 86.45,
+"p90": 88.34
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek."
+},
+{
+"horse_no": 5,
+"horse_name": "QUEEN AZRA",
+"horse_id": "bfbcf0672897",
+"jockey": "H.ÇİZİK",
+"trainer": "H.YILDIRIM",
+"weight_kg": 55.0,
+"last6": "823797",
+"hp": null,
+"draw": 2,
+"age": 3,
+"p_win": 0.1899,
+"p_top3": 0.5316,
+"rank": 2,
+"expected_pos": 3.56,
+"pos_dist": [
+0.186,
+0.183,
+0.163,
+0.153,
+0.124,
+0.096,
+0.061,
+0.027,
+0.007,
+0.0
+],
+"time_s": {
+"p10": 84.91,
+"p50": 86.78,
+"p90": 88.7
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde. Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 1,
+"horse_name": "SILLAGE",
+"horse_id": "86421b48bf0e",
+"jockey": "R.KURT",
+"trainer": "V.YILDIRIM",
+"weight_kg": 59.5,
+"last6": "635513",
+"hp": null,
+"draw": 5,
+"age": 3,
+"p_win": 0.1441,
+"p_top3": 0.4415,
+"rank": 3,
+"expected_pos": 4.05,
+"pos_dist": [
+0.145,
+0.144,
+0.152,
+0.146,
+0.139,
+0.118,
+0.088,
+0.053,
+0.014,
+0.001
+],
+"time_s": {
+"p10": 84.78,
+"p50": 86.78,
+"p90": 88.84
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 7,
+"horse_name": "O PAPATYA",
+"horse_id": "cbf9621f6cdf",
+"jockey": "E.ÇİZİK",
+"trainer": "Y.TUNCAY",
+"weight_kg": 52.0,
+"last6": "455130",
+"hp": null,
+"draw": 8,
+"age": 3,
+"p_win": 0.1225,
+"p_top3": 0.3813,
+"rank": 4,
+"expected_pos": 4.39,
+"pos_dist": [
+0.125,
+0.123,
+0.133,
+0.141,
+0.139,
+0.134,
+0.11,
+0.071,
+0.021,
+0.003
+],
+"time_s": {
+"p10": 84.9,
+"p50": 86.74,
+"p90": 88.61
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde."
+},
+{
+"horse_no": 4,
+"horse_name": "QUEEN SEÇİL",
+"horse_id": "d6e05ee251c1",
+"jockey": "V.ABİŞ",
+"trainer": "M.KILIÇSEREN",
+"weight_kg": 55.5,
+"last6": "396179",
+"hp": null,
+"draw": 1,
+"age": 3,
+"p_win": 0.1116,
+"p_top3": 0.3549,
+"rank": 5,
+"expected_pos": 4.57,
+"pos_dist": [
+0.109,
+0.12,
+0.126,
+0.13,
+0.141,
+0.139,
+0.124,
+0.084,
+0.025,
+0.003
+],
+"time_s": {
+"p10": 85.18,
+"p50": 87.0,
+"p90": 88.86
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek. Son yarışlardaki hız puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "GOOD LUCK CHARM",
+"horse_id": "8a8b8465495d",
+"jockey": "F.S.M.SANSAR",
+"trainer": "A.CİĞER",
+"weight_kg": 52.0,
+"last6": "884780",
+"hp": null,
+"draw": null,
+"age": 3,
+"p_win": 0.0721,
+"p_top3": 0.2479,
+"rank": 6,
+"expected_pos": 5.41,
+"pos_dist": [
+0.074,
+0.083,
+0.091,
+0.104,
+0.117,
+0.139,
+0.167,
+0.149,
+0.065,
+0.011
+],
+"time_s": {
+"p10": 84.77,
+"p50": 86.83,
+"p90": 88.95
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu biraz olumlu."
+},
+{
+"horse_no": 10,
+"horse_name": "DEEP GIRL",
+"horse_id": "672c1eabfa34",
+"jockey": "M.A.SOLMAZ",
+"trainer": "Ö.ALAÇAM",
+"weight_kg": 52.0,
+"last6": "605685",
+"hp": null,
+"draw": 3,
+"age": 3,
+"p_win": 0.0587,
+"p_top3": 0.2031,
+"rank": 7,
+"expected_pos": 5.82,
+"pos_dist": [
+0.058,
+0.068,
+0.078,
+0.09,
+0.105,
+0.133,
+0.166,
+0.193,
+0.092,
+0.019
+],
+"time_s": {
+"p10": 85.34,
+"p50": 87.3,
+"p90": 89.3
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Taşıdığı kilo rakiplerine göre avantajlı."
+},
+{
+"horse_no": 3,
+"horse_name": "SYRENA",
+"horse_id": "061d772c7990",
+"jockey": "K.C.ABİŞ",
+"trainer": "S.ALTUNDAĞ",
+"weight_kg": 53.0,
+"last6": "806338",
+"hp": null,
+"draw": 10,
+"age": 3,
+"p_win": 0.0427,
+"p_top3": 0.1505,
+"rank": 8,
+"expected_pos": 6.43,
+"pos_dist": [
+0.045,
+0.046,
+0.06,
+0.066,
+0.087,
+0.113,
+0.157,
+0.235,
+0.151,
+0.04
+],
+"time_s": {
+"p10": 85.23,
+"p50": 87.52,
+"p90": 89.87
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumsuz.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Zemin ve mesafe uyumu belirgin şekilde olumsuz."
+},
+{
+"horse_no": 2,
+"horse_name": "FEMALE WARRIOR",
+"horse_id": "2a8f7c1055ea",
+"jockey": "M.UYAR",
+"trainer": "V.YILDIRIM",
+"weight_kg": 59.0,
+"last6": "331367",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.0107,
+"p_top3": 0.0374,
+"rank": 9,
+"expected_pos": 8.56,
+"pos_dist": [
+0.012,
+0.011,
+0.014,
+0.018,
+0.029,
+0.036,
+0.053,
+0.105,
+0.374,
+0.348
+],
+"time_s": {
+"p10": 86.85,
+"p50": 89.14,
+"p90": 91.5
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 9,
+"horse_name": "TIMETEX",
+"horse_id": "d05eeb86a9a8",
+"jockey": "M.KESKİN",
+"trainer": "Ö.F.TAN",
+"weight_kg": 52.0,
+"last6": "256880",
+"hp": null,
+"draw": 6,
+"age": 3,
+"p_win": 0.0067,
+"p_top3": 0.0233,
+"rank": 10,
+"expected_pos": 9.09,
+"pos_dist": [
+0.007,
+0.008,
+0.008,
+0.011,
+0.015,
+0.022,
+0.037,
+0.068,
+0.248,
+0.575
+],
+"time_s": {
+"p10": 86.28,
+"p50": 89.37,
+"p90": 92.58
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "race_conditions",
+"label": "Koşu şartları lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Koşu şartları lehine. Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+}
+],
+"summary": "Model 6 numaralı ROYAL ROMANCE atını öne çıkarıyor (birincilik olasılığı %24). Birincinin derecesi büyük olasılıkla 1.23.85 ile 1.27.25 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"6": 0.241,
+"5": 0.1899,
+"1": 0.1441,
+"7": 0.1225,
+"4": 0.1116,
+"8": 0.0721,
+"10": 0.0587,
+"3": 0.0427,
+"2": 0.0107,
+"9": 0.0067
+}
+},
+{
+"race_id": "2026-12-20_ADANA_6",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 6,
+"post_time": "20:30",
+"breed": "İngiliz",
+"race_type": "KV-7",
+"conditions": "KV-7, 3 ve Yukarı İngilizler, 58.50 60.00 60.00kg",
+"distance_m": 1900,
+"surface": "Kum",
+"field_size": 9,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 125.12,
+"netlesen": false,
+"acik_kosu": true,
+"winner_time": {
+"p10": 120.54,
+"p50": 123.15,
+"p90": 125.87
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "JOHN ABRUZZI",
+"horse_id": "d76b7c4f9cc2",
+"jockey": "H.ÇİZİK",
+"trainer": "N.ESEN",
+"weight_kg": 63.0,
+"last6": "112332",
+"hp": null,
+"draw": 8,
+"age": 5,
+"p_win": 0.2149,
+"p_top3": 0.5818,
+"rank": 1,
+"expected_pos": 3.33,
+"pos_dist": [
+0.214,
+0.198,
+0.17,
+0.144,
+0.116,
+0.085,
+0.049,
+0.021,
+0.004
+],
+"time_s": {
+"p10": 122.61,
+"p50": 125.48,
+"p90": 128.42
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 4,
+"horse_name": "GALLOON",
+"horse_id": "342889aa2775",
+"jockey": "V.ABİŞ",
+"trainer": "E.KOÇAK",
+"weight_kg": 60.0,
+"last6": "127092",
+"hp": null,
+"draw": 5,
+"age": 4,
+"p_win": 0.1735,
+"p_top3": 0.5046,
+"rank": 2,
+"expected_pos": 3.7,
+"pos_dist": [
+0.176,
+0.164,
+0.164,
+0.152,
+0.128,
+0.102,
+0.071,
+0.034,
+0.008
+],
+"time_s": {
+"p10": 122.04,
+"p50": 125.61,
+"p90": 129.28
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+},
+{
+"horse_no": 7,
+"horse_name": "SEQUOIA",
+"horse_id": "c6b9240f8e64",
+"jockey": "M.BAYIR",
+"trainer": "S.GÜRKAN",
+"weight_kg": 59.5,
+"last6": "241131",
+"hp": null,
+"draw": 7,
+"age": 3,
+"p_win": 0.1674,
+"p_top3": 0.4962,
+"rank": 3,
+"expected_pos": 3.76,
+"pos_dist": [
+0.171,
+0.167,
+0.158,
+0.143,
+0.134,
+0.105,
+0.075,
+0.035,
+0.011
+],
+"time_s": {
+"p10": 122.82,
+"p50": 125.9,
+"p90": 129.06
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 6,
+"horse_name": "TYWIN LANNISTER",
+"horse_id": "75a60e3b6f88",
+"jockey": "M.S.ÇELİK",
+"trainer": "E.KARATAŞ",
+"weight_kg": 60.0,
+"last6": "144833",
+"hp": null,
+"draw": 6,
+"age": 4,
+"p_win": 0.1561,
+"p_top3": 0.4631,
+"rank": 4,
+"expected_pos": 3.92,
+"pos_dist": [
+0.152,
+0.157,
+0.155,
+0.147,
+0.137,
+0.113,
+0.085,
+0.043,
+0.011
+],
+"time_s": {
+"p10": 122.06,
+"p50": 125.21,
+"p90": 128.44
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış."
+},
+{
+"horse_no": 2,
+"horse_name": "MARTİNA",
+"horse_id": "df007526af6f",
+"jockey": "E.CANKILIÇ",
+"trainer": "U.KULAK",
+"weight_kg": 61.0,
+"last6": "554163",
+"hp": null,
+"draw": 4,
+"age": 5,
+"p_win": 0.091,
+"p_top3": 0.2925,
+"rank": 5,
+"expected_pos": 5.01,
+"pos_dist": [
+0.089,
+0.097,
+0.106,
+0.114,
+0.13,
+0.151,
+0.151,
+0.115,
+0.048
+],
+"time_s": {
+"p10": 122.98,
+"p50": 126.31,
+"p90": 129.72
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 5,
+"horse_name": "SELANİK PRENSİ",
+"horse_id": "449a1fe465bc",
+"jockey": "İ.AKYAVUZ",
+"trainer": "E.AKYAVUZ",
+"weight_kg": 60.0,
+"last6": "320151",
+"hp": null,
+"draw": 1,
+"age": 5,
+"p_win": 0.0724,
+"p_top3": 0.2418,
+"rank": 6,
+"expected_pos": 5.42,
+"pos_dist": [
+0.071,
+0.079,
+0.091,
+0.106,
+0.118,
+0.143,
+0.166,
+0.15,
+0.076
+],
+"time_s": {
+"p10": 122.65,
+"p50": 126.67,
+"p90": 130.81
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 8,
+"horse_name": "ESCAPE PATH",
+"horse_id": "c72bd1177926",
+"jockey": "E.ÇİZİK",
+"trainer": "D.DEMİRKAPU",
+"weight_kg": 58.0,
+"last6": "871144",
+"hp": null,
+"draw": 2,
+"age": 4,
+"p_win": 0.0703,
+"p_top3": 0.2306,
+"rank": 7,
+"expected_pos": 5.5,
+"pos_dist": [
+0.072,
+0.074,
+0.085,
+0.102,
+0.118,
+0.139,
+0.173,
+0.154,
+0.083
+],
+"time_s": {
+"p10": 123.16,
+"p50": 127.13,
+"p90": 131.23
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu çok belirgin şekilde olumsuz.",
+"impact": "-",
+"strength": 2
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde. Zemin ve mesafe uyumu çok belirgin şekilde olumsuz."
+},
+{
+"horse_no": 3,
+"horse_name": "EL LORD",
+"horse_id": "78527c65c8a0",
+"jockey": "M.AKYAVUZ",
+"trainer": "E.AKYAVUZ",
+"weight_kg": 60.0,
+"last6": "113324",
+"hp": null,
+"draw": 3,
+"age": 5,
+"p_win": 0.0303,
+"p_top3": 0.1066,
+"rank": 8,
+"expected_pos": 7.0,
+"pos_dist": [
+0.03,
+0.036,
+0.041,
+0.051,
+0.065,
+0.089,
+0.123,
+0.242,
+0.324
+],
+"time_s": {
+"p10": 123.38,
+"p50": 127.2,
+"p90": 131.13
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 9,
+"horse_name": "EXPRESS",
+"horse_id": "fb083b62706a",
+"jockey": "S.ÇELİK",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 58.0,
+"last6": "665041",
+"hp": null,
+"draw": 9,
+"age": 5,
+"p_win": 0.0242,
+"p_top3": 0.0829,
+"rank": 9,
+"expected_pos": 7.36,
+"pos_dist": [
+0.025,
+0.028,
+0.03,
+0.041,
+0.055,
+0.074,
+0.108,
+0.206,
+0.435
+],
+"time_s": {
+"p10": 123.69,
+"p50": 127.14,
+"p90": 130.69
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde."
+}
+],
+"summary": "Modelde ilk sırada 1 numaralı JOHN ABRUZZI var (birincilik olasılığı %21). Açık koşu: olasılıklar birbirine çok yakın, sonuç çok değişken olabilir. Birincinin derecesi büyük olasılıkla 2.00.54 ile 2.05.87 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2149,
+"4": 0.1735,
+"7": 0.1674,
+"6": 0.1561,
+"2": 0.091,
+"5": 0.0724,
+"8": 0.0703,
+"3": 0.0303,
+"9": 0.0242
+}
+},
+{
+"race_id": "2026-12-20_ADANA_7",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 7,
+"post_time": "21:00",
+"breed": "Arap",
+"race_type": "Maiden/DHÖW",
+"conditions": "Maiden/DHÖW, 3 Yaşlı Araplar, 57.00 kg",
+"distance_m": 1900,
+"surface": "Sentetik",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 132.03,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 128.4,
+"p50": 132.29,
+"p90": 135.53
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "ALPLİ",
+"horse_id": "7b3f3a77aaf4",
+"jockey": "V.ABİŞ",
+"trainer": "S.CEYLAN",
+"weight_kg": 61.0,
+"last6": "438332",
+"hp": null,
+"draw": 5,
+"age": 3,
+"p_win": 0.3767,
+"p_top3": 0.8367,
+"rank": 1,
+"expected_pos": 2.23,
+"pos_dist": [
+0.374,
+0.279,
+0.184,
+0.098,
+0.047,
+0.015,
+0.003,
+0.0
+],
+"time_s": {
+"p10": 130.99,
+"p50": 134.84,
+"p90": 138.79
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde üzerinde. Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 6,
+"horse_name": "KATI HANIM",
+"horse_id": "2f0a50243af4",
+"jockey": "H.ÇİZİK",
+"trainer": "Y.TUNCAY",
+"weight_kg": 58.0,
+"last6": "227333",
+"hp": null,
+"draw": 8,
+"age": 3,
+"p_win": 0.2659,
+"p_top3": 0.7389,
+"rank": 2,
+"expected_pos": 2.64,
+"pos_dist": [
+0.267,
+0.264,
+0.208,
+0.141,
+0.077,
+0.035,
+0.009,
+0.001
+],
+"time_s": {
+"p10": 131.68,
+"p50": 135.25,
+"p90": 138.92
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde üstünde. Yaş ve takı durumu aleyhine."
+},
+{
+"horse_no": 4,
+"horse_name": "HAKASYA",
+"horse_id": "852b3d7ae6e1",
+"jockey": "F.S.M.SANSAR",
+"trainer": "S.KAN",
+"weight_kg": 57.0,
+"last6": "06",
+"hp": null,
+"draw": 1,
+"age": 3,
+"p_win": 0.0996,
+"p_top3": 0.3836,
+"rank": 3,
+"expected_pos": 4.11,
+"pos_dist": [
+0.101,
+0.124,
+0.158,
+0.181,
+0.179,
+0.147,
+0.09,
+0.02
+],
+"time_s": {
+"p10": 131.04,
+"p50": 137.3,
+"p90": 143.86
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 2,
+"horse_name": "BEYÇIKMAZ",
+"horse_id": "76c78567ac79",
+"jockey": "K.C.ABİŞ",
+"trainer": "Y.TUNCAY",
+"weight_kg": 53.0,
+"last6": "050790",
+"hp": null,
+"draw": 7,
+"age": 3,
+"p_win": 0.09,
+"p_top3": 0.3523,
+"rank": 4,
+"expected_pos": 4.28,
+"pos_dist": [
+0.086,
+0.113,
+0.152,
+0.178,
+0.182,
+0.157,
+0.104,
+0.026
+],
+"time_s": {
+"p10": 132.3,
+"p50": 136.73,
+"p90": 141.31
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son koşulardaki bitiriş sıraları biraz zayıf."
+},
+{
+"horse_no": 5,
+"horse_name": "KARASİS",
+"horse_id": "aaa66c18e6d0",
+"jockey": "M.G.ARSLAN",
+"trainer": "R.ATLI",
+"weight_kg": 57.0,
+"last6": "07",
+"hp": null,
+"draw": 3,
+"age": 3,
+"p_win": 0.0659,
+"p_top3": 0.2651,
+"rank": 5,
+"expected_pos": 4.78,
+"pos_dist": [
+0.069,
+0.087,
+0.11,
+0.148,
+0.178,
+0.189,
+0.169,
+0.051
+],
+"time_s": {
+"p10": 133.6,
+"p50": 137.66,
+"p90": 141.85
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 7,
+"horse_name": "KAPIKULELİ",
+"horse_id": "78ee5fc47a89",
+"jockey": "F.R.BEBEK",
+"trainer": "V.TEKİN",
+"weight_kg": 55.0,
+"last6": "860665",
+"hp": null,
+"draw": 6,
+"age": 3,
+"p_win": 0.0494,
+"p_top3": 0.204,
+"rank": 6,
+"expected_pos": 5.23,
+"pos_dist": [
+0.052,
+0.064,
+0.088,
+0.121,
+0.154,
+0.201,
+0.23,
+0.09
+],
+"time_s": {
+"p10": 132.52,
+"p50": 137.16,
+"p90": 141.97
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Yaş ve takı durumu aleyhine."
+},
+{
+"horse_no": 3,
+"horse_name": "EFSANE YILMAZ",
+"horse_id": "035c08901377",
+"jockey": "N.ALTIN",
+"trainer": "S.KARAKEÇİLİ",
+"weight_kg": 57.0,
+"last6": "348900",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.0426,
+"p_top3": 0.179,
+"rank": 7,
+"expected_pos": 5.46,
+"pos_dist": [
+0.043,
+0.056,
+0.08,
+0.106,
+0.143,
+0.191,
+0.266,
+0.116
+],
+"time_s": {
+"p10": 131.41,
+"p50": 139.24,
+"p90": 147.55
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "SABRİNİN RÜZGARI",
+"horse_id": "b3ad6152c5bf",
+"jockey": "E.ATLAMAZ",
+"trainer": "C.KATI",
+"weight_kg": 53.0,
+"last6": "489890",
+"hp": null,
+"draw": 2,
+"age": 3,
+"p_win": 0.0098,
+"p_top3": 0.0403,
+"rank": 8,
+"expected_pos": 7.27,
+"pos_dist": [
+0.008,
+0.013,
+0.019,
+0.028,
+0.042,
+0.065,
+0.129,
+0.696
+],
+"time_s": {
+"p10": 134.34,
+"p50": 140.42,
+"p90": 146.77
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+}
+],
+"summary": "Modelde ilk sırada 1 numaralı ALPLİ var (birincilik olasılığı %38). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 2.08.40 – 2.15.53 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.3767,
+"6": 0.2659,
+"4": 0.0996,
+"2": 0.09,
+"5": 0.0659,
+"7": 0.0494,
+"3": 0.0426,
+"8": 0.0098
+}
+},
+{
+"race_id": "2026-12-20_ADANA_8",
+"date": "2026-12-20",
+"track": "Adana",
+"track_key": "ADANA",
+"country": "TR",
+"race_no": 8,
+"post_time": "21:30",
+"breed": "Arap",
+"race_type": "ŞARTLI 5/DHÖW",
+"conditions": "ŞARTLI 5/DHÖW, 3 Yaşlı Araplar, 57.00 kg",
+"distance_m": 1500,
+"surface": "Sentetik",
+"field_size": 15,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 101.65,
+"netlesen": false,
+"acik_kosu": true,
+"winner_time": {
+"p10": 97.12,
+"p50": 99.48,
+"p90": 101.83
+},
+"runners": [
+{
+"horse_no": 12,
+"horse_name": "BALTIMORE",
+"horse_id": "1559fb9293e4",
+"jockey": "A.ÇELİK",
+"trainer": "A.DİNÇ",
+"weight_kg": 55.0,
+"last6": "310812",
+"hp": null,
+"draw": 5,
+"age": 3,
+"p_win": 0.1219,
+"p_top3": 0.3523,
+"rank": 1,
+"expected_pos": 5.38,
+"pos_dist": [
+0.124,
+0.117,
+0.111,
+0.106,
+0.099,
+0.092,
+0.082,
+0.071,
+0.061,
+0.053,
+0.038,
+0.024,
+0.015,
+0.005,
+0.002
+],
+"time_s": {
+"p10": 99.26,
+"p50": 102.93,
+"p90": 106.73
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş, cinsiyet ve takı bilgileri küçük bir eksi.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Yaş, cinsiyet ve takı bilgileri küçük bir eksi."
+},
+{
+"horse_no": 13,
+"horse_name": "ÖZMİRDAS",
+"horse_id": "0ae3e840713f",
+"jockey": "E.ÇİZİK",
+"trainer": "S.CEYLAN",
+"weight_kg": 57.0,
+"last6": "231",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.119,
+"p_top3": 0.3465,
+"rank": 2,
+"expected_pos": 5.42,
+"pos_dist": [
+0.12,
+0.116,
+0.111,
+0.106,
+0.101,
+0.093,
+0.082,
+0.073,
+0.063,
+0.049,
+0.04,
+0.026,
+0.016,
+0.005,
+0.001
+],
+"time_s": {
+"p10": 99.51,
+"p50": 102.09,
+"p90": 104.74
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 3,
+"horse_name": "PİSİFORMİS",
+"horse_id": "e6fac2a45b41",
+"jockey": "K.C.ABİŞ",
+"trainer": "C.DEMİR",
+"weight_kg": 56.0,
+"last6": "273146",
+"hp": null,
+"draw": 10,
+"age": 3,
+"p_win": 0.1189,
+"p_top3": 0.3453,
+"rank": 3,
+"expected_pos": 5.41,
+"pos_dist": [
+0.12,
+0.116,
+0.109,
+0.105,
+0.101,
+0.091,
+0.086,
+0.074,
+0.062,
+0.051,
+0.038,
+0.026,
+0.014,
+0.005,
+0.001
+],
+"time_s": {
+"p10": 99.41,
+"p50": 102.1,
+"p90": 104.86
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "ÖZ GÜMÜŞ",
+"horse_id": "2523c4cd4a5d",
+"jockey": "N.ALTIN",
+"trainer": "S.KARAKEÇİLİ",
+"weight_kg": 60.0,
+"last6": "423131",
+"hp": null,
+"draw": 11,
+"age": 3,
+"p_win": 0.1114,
+"p_top3": 0.3216,
+"rank": 4,
+"expected_pos": 5.67,
+"pos_dist": [
+0.111,
+0.106,
+0.105,
+0.101,
+0.096,
+0.093,
+0.086,
+0.074,
+0.069,
+0.061,
+0.044,
+0.03,
+0.015,
+0.007,
+0.001
+],
+"time_s": {
+"p10": 99.58,
+"p50": 102.45,
+"p90": 105.39
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 1,
+"horse_name": "BERKALİ",
+"horse_id": "8d28135dbf64",
+"jockey": "V.ABİŞ",
+"trainer": "K.TAŞDEMİR",
+"weight_kg": 60.0,
+"last6": "11101",
+"hp": null,
+"draw": 7,
+"age": 3,
+"p_win": 0.1102,
+"p_top3": 0.3239,
+"rank": 5,
+"expected_pos": 5.69,
+"pos_dist": [
+0.107,
+0.11,
+0.108,
+0.101,
+0.097,
+0.089,
+0.085,
+0.073,
+0.067,
+0.058,
+0.046,
+0.032,
+0.018,
+0.008,
+0.002
+],
+"time_s": {
+"p10": 99.42,
+"p50": 103.01,
+"p90": 106.74
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi belirgin şekilde yüksek. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 7,
+"horse_name": "TUNA ASLANI",
+"horse_id": "ce1d8e4a4b4d",
+"jockey": "M.S.ÇELİK",
+"trainer": "C.DEMİR",
+"weight_kg": 59.0,
+"last6": "151",
+"hp": null,
+"draw": 6,
+"age": 3,
+"p_win": 0.0775,
+"p_top3": 0.2369,
+"rank": 6,
+"expected_pos": 6.8,
+"pos_dist": [
+0.08,
+0.08,
+0.077,
+0.083,
+0.081,
+0.077,
+0.085,
+0.085,
+0.082,
+0.077,
+0.067,
+0.055,
+0.039,
+0.024,
+0.006
+],
+"time_s": {
+"p10": 99.8,
+"p50": 103.1,
+"p90": 106.51
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Resmî puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 5,
+"horse_name": "KRAL LAMİ",
+"horse_id": "be4cc9e77749",
+"jockey": "H.ÇİZİK",
+"trainer": "H.TEKİNALP",
+"weight_kg": 59.0,
+"last6": "221326",
+"hp": null,
+"draw": 8,
+"age": 3,
+"p_win": 0.0632,
+"p_top3": 0.1918,
+"rank": 7,
+"expected_pos": 7.54,
+"pos_dist": [
+0.064,
+0.061,
+0.067,
+0.066,
+0.071,
+0.077,
+0.078,
+0.081,
+0.084,
+0.084,
+0.082,
+0.077,
+0.059,
+0.035,
+0.011
+],
+"time_s": {
+"p10": 100.23,
+"p50": 103.51,
+"p90": 106.89
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+},
+{
+"horse_no": 14,
+"horse_name": "AHVES",
+"horse_id": "b23f960903b9",
+"jockey": "M.T.COŞKUN",
+"trainer": "Y.UÇAR",
+"weight_kg": 53.0,
+"last6": "2154",
+"hp": null,
+"draw": 12,
+"age": 3,
+"p_win": 0.0617,
+"p_top3": 0.1908,
+"rank": 8,
+"expected_pos": 7.59,
+"pos_dist": [
+0.061,
+0.065,
+0.065,
+0.067,
+0.07,
+0.075,
+0.077,
+0.082,
+0.08,
+0.086,
+0.083,
+0.075,
+0.066,
+0.036,
+0.013
+],
+"time_s": {
+"p10": 99.86,
+"p50": 102.89,
+"p90": 106.0
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "ŞARK AYAZI",
+"horse_id": "b46b08133f43",
+"jockey": "F.S.M.SANSAR",
+"trainer": "G.KÖSE",
+"weight_kg": 60.0,
+"last6": "855001",
+"hp": null,
+"draw": 3,
+"age": 3,
+"p_win": 0.0586,
+"p_top3": 0.1856,
+"rank": 9,
+"expected_pos": 7.67,
+"pos_dist": [
+0.056,
+0.065,
+0.065,
+0.068,
+0.068,
+0.075,
+0.076,
+0.081,
+0.084,
+0.082,
+0.083,
+0.074,
+0.066,
+0.042,
+0.014
+],
+"time_s": {
+"p10": 99.6,
+"p50": 103.48,
+"p90": 107.51
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 6,
+"horse_name": "TOYGARLI",
+"horse_id": "0c005582f7c9",
+"jockey": "M.AKYAVUZ",
+"trainer": "R.KAYA",
+"weight_kg": 59.0,
+"last6": "376157",
+"hp": null,
+"draw": 13,
+"age": 3,
+"p_win": 0.0334,
+"p_top3": 0.1074,
+"rank": 10,
+"expected_pos": 9.58,
+"pos_dist": [
+0.034,
+0.034,
+0.039,
+0.04,
+0.046,
+0.049,
+0.053,
+0.061,
+0.069,
+0.078,
+0.091,
+0.102,
+0.12,
+0.117,
+0.066
+],
+"time_s": {
+"p10": 100.63,
+"p50": 104.52,
+"p90": 108.57
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 10,
+"horse_name": "METSO",
+"horse_id": "1c8f67a367b8",
+"jockey": "M.G.ARSLAN",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 57.0,
+"last6": "311",
+"hp": null,
+"draw": null,
+"age": 3,
+"p_win": 0.0331,
+"p_top3": 0.1069,
+"rank": 11,
+"expected_pos": 9.62,
+"pos_dist": [
+0.033,
+0.037,
+0.037,
+0.04,
+0.044,
+0.047,
+0.053,
+0.063,
+0.067,
+0.079,
+0.091,
+0.106,
+0.116,
+0.118,
+0.071
+],
+"time_s": {
+"p10": 100.48,
+"p50": 104.92,
+"p90": 109.55
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde. Resmî puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 15,
+"horse_name": "KADERİ GÜZEL",
+"horse_id": "8bb82e2cdd42",
+"jockey": "M.A.SOLMAZ",
+"trainer": "M.ÖZYİĞİT",
+"weight_kg": 55.0,
+"last6": "715430",
+"hp": null,
+"draw": 1,
+"age": 3,
+"p_win": 0.0294,
+"p_top3": 0.0958,
+"rank": 12,
+"expected_pos": 9.97,
+"pos_dist": [
+0.03,
+0.031,
+0.035,
+0.036,
+0.039,
+0.044,
+0.05,
+0.055,
+0.069,
+0.072,
+0.088,
+0.104,
+0.12,
+0.139,
+0.089
+],
+"time_s": {
+"p10": 100.52,
+"p50": 104.1,
+"p90": 107.8
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Handikap puanı ve son puanları alanın biraz üzerinde. Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 9,
+"horse_name": "ETMAN",
+"horse_id": "eb1e41f6e32f",
+"jockey": "E.CANKILIÇ",
+"trainer": "U.KULAK",
+"weight_kg": 57.0,
+"last6": "882210",
+"hp": null,
+"draw": 14,
+"age": 3,
+"p_win": 0.0267,
+"p_top3": 0.0818,
+"rank": 13,
+"expected_pos": 10.33,
+"pos_dist": [
+0.025,
+0.026,
+0.03,
+0.034,
+0.037,
+0.041,
+0.047,
+0.052,
+0.062,
+0.068,
+0.083,
+0.105,
+0.125,
+0.154,
+0.11
+],
+"time_s": {
+"p10": 100.64,
+"p50": 104.39,
+"p90": 108.29
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "trainer",
+"label": "Antrenör istatistikleri atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Antrenör istatistikleri atın lehine. Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 11,
+"horse_name": "SERVER BEYİM",
+"horse_id": "9b1e1ee17aab",
+"jockey": "F.R.BEBEK",
+"trainer": "F.DEMİR",
+"weight_kg": 57.0,
+"last6": "524568",
+"hp": null,
+"draw": 2,
+"age": 3,
+"p_win": 0.0259,
+"p_top3": 0.0826,
+"rank": 14,
+"expected_pos": 10.39,
+"pos_dist": [
+0.026,
+0.026,
+0.03,
+0.034,
+0.036,
+0.037,
+0.043,
+0.054,
+0.056,
+0.07,
+0.084,
+0.107,
+0.127,
+0.157,
+0.112
+],
+"time_s": {
+"p10": 100.48,
+"p50": 104.17,
+"p90": 107.99
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "AFRİKA ATEŞİ",
+"horse_id": "57795a6af1ad",
+"jockey": "M.KIYAK",
+"trainer": "U.ÇİÇEK",
+"weight_kg": 54.0,
+"last6": "175006",
+"hp": null,
+"draw": 9,
+"age": 3,
+"p_win": 0.0091,
+"p_top3": 0.0308,
+"rank": 15,
+"expected_pos": 12.93,
+"pos_dist": [
+0.009,
+0.011,
+0.011,
+0.013,
+0.013,
+0.017,
+0.018,
+0.021,
+0.025,
+0.032,
+0.043,
+0.057,
+0.084,
+0.148,
+0.5
+],
+"time_s": {
+"p10": 101.61,
+"p50": 105.49,
+"p90": 109.51
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinden biraz iyi.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları belirgin şekilde zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Resmî puanları rakiplerinden biraz iyi. Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde."
+}
+],
+"summary": "Model 12 numaralı BALTIMORE atını öne çıkarıyor (birincilik olasılığı %12). Açık koşu: model belirgin bir at görmüyor, sonuç çok değişken olabilir. Model birincinin derecesini 1.37.12 – 1.41.83 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"12": 0.1219,
+"13": 0.119,
+"3": 0.1189,
+"2": 0.1114,
+"1": 0.1102,
+"7": 0.0775,
+"5": 0.0632,
+"14": 0.0617,
+"4": 0.0586,
+"6": 0.0334,
+"10": 0.0331,
+"15": 0.0294,
+"9": 0.0267,
+"11": 0.0259,
+"8": 0.0091
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_1",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 1,
+"post_time": "14:30",
+"breed": "İngiliz",
+"race_type": "Maiden",
+"conditions": "Maiden, 2 Yaşlı İngilizler, 57.00 kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 9,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 75.06,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 73.62,
+"p50": 75.32,
+"p90": 77.12
+},
+"runners": [
+{
+"horse_no": 5,
+"horse_name": "FUATHAN BEY",
+"horse_id": "6aff20f3ee36",
+"jockey": "M.KAYA",
+"trainer": "S.C.GÖZÜNGÜ",
+"weight_kg": 57.0,
+"last6": "72",
+"hp": null,
+"draw": 9,
+"age": 2,
+"p_win": 0.3143,
+"p_top3": 0.7365,
+"rank": 1,
+"expected_pos": 2.63,
+"pos_dist": [
+0.314,
+0.244,
+0.179,
+0.121,
+0.079,
+0.04,
+0.018,
+0.005,
+0.0
+],
+"time_s": {
+"p10": 74.8,
+"p50": 76.81,
+"p90": 78.87
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 6,
+"horse_name": "KARA BAKLA",
+"horse_id": "facd490710ff",
+"jockey": "M.ÇİÇEK",
+"trainer": "Y.ERDEMİR",
+"weight_kg": 57.0,
+"last6": "773",
+"hp": null,
+"draw": 7,
+"age": 2,
+"p_win": 0.1715,
+"p_top3": 0.5133,
+"rank": 2,
+"expected_pos": 3.65,
+"pos_dist": [
+0.169,
+0.17,
+0.175,
+0.154,
+0.132,
+0.101,
+0.067,
+0.027,
+0.006
+],
+"time_s": {
+"p10": 74.8,
+"p50": 77.15,
+"p90": 79.57
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 1,
+"horse_name": "AEGEAN POWER",
+"horse_id": "233f4b8543cf",
+"jockey": "A.SÖZEN",
+"trainer": "A.BEKTAŞ",
+"weight_kg": 59.0,
+"last6": "32349",
+"hp": null,
+"draw": 2,
+"age": 2,
+"p_win": 0.114,
+"p_top3": 0.3793,
+"rank": 3,
+"expected_pos": 4.39,
+"pos_dist": [
+0.115,
+0.128,
+0.137,
+0.138,
+0.142,
+0.136,
+0.121,
+0.066,
+0.018
+],
+"time_s": {
+"p10": 74.8,
+"p50": 77.47,
+"p90": 80.23
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek."
+},
+{
+"horse_no": 9,
+"horse_name": "VICTORY DRUNKEN",
+"horse_id": "6140a1a594e9",
+"jockey": "B.M.MIRIK",
+"trainer": "Y.ERDEMİR",
+"weight_kg": 57.0,
+"last6": "6265",
+"hp": null,
+"draw": 1,
+"age": 2,
+"p_win": 0.0983,
+"p_top3": 0.3271,
+"rank": 4,
+"expected_pos": 4.71,
+"pos_dist": [
+0.095,
+0.111,
+0.121,
+0.134,
+0.14,
+0.142,
+0.135,
+0.093,
+0.028
+],
+"time_s": {
+"p10": 75.09,
+"p50": 77.2,
+"p90": 79.37
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış."
+},
+{
+"horse_no": 7,
+"horse_name": "MAGIC SPEED",
+"horse_id": "f96b7eb7c3fb",
+"jockey": "G.GÖKÇE",
+"trainer": "S.GÖKÇE",
+"weight_kg": 57.0,
+"last6": "65",
+"hp": null,
+"draw": 5,
+"age": 2,
+"p_win": 0.0969,
+"p_top3": 0.3337,
+"rank": 5,
+"expected_pos": 4.68,
+"pos_dist": [
+0.102,
+0.112,
+0.12,
+0.131,
+0.14,
+0.143,
+0.135,
+0.087,
+0.03
+],
+"time_s": {
+"p10": 75.05,
+"p50": 77.32,
+"p90": 79.67
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Son yarışlardaki hız puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "DRAGON BLAZE",
+"horse_id": "84c0775f4ca4",
+"jockey": "N.AVCİ",
+"trainer": "M.BULUT",
+"weight_kg": 57.0,
+"last6": "57",
+"hp": null,
+"draw": 6,
+"age": 2,
+"p_win": 0.085,
+"p_top3": 0.2923,
+"rank": 6,
+"expected_pos": 4.95,
+"pos_dist": [
+0.086,
+0.1,
+0.106,
+0.127,
+0.133,
+0.15,
+0.149,
+0.108,
+0.041
+],
+"time_s": {
+"p10": 75.33,
+"p50": 77.46,
+"p90": 79.66
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Son yarışlardaki hız puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "AĞAM ŞAHİN",
+"horse_id": "a20beeb99321",
+"jockey": "A.KÜRÜNDÜK",
+"trainer": "M.TEZEL",
+"weight_kg": 57.0,
+"last6": "5055",
+"hp": null,
+"draw": 3,
+"age": 2,
+"p_win": 0.0773,
+"p_top3": 0.2614,
+"rank": 7,
+"expected_pos": 5.2,
+"pos_dist": [
+0.076,
+0.083,
+0.102,
+0.114,
+0.128,
+0.149,
+0.168,
+0.129,
+0.05
+],
+"time_s": {
+"p10": 75.6,
+"p50": 77.87,
+"p90": 80.22
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey–at ikilisinin ortak geçmişi olumlu. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 3,
+"horse_name": "BAY KALP",
+"horse_id": "375b2eec29eb",
+"jockey": "B.BÜLBÜL",
+"trainer": "O.AKTAŞ",
+"weight_kg": 53.0,
+"last6": "60",
+"hp": null,
+"draw": 4,
+"age": 2,
+"p_win": 0.0253,
+"p_top3": 0.0912,
+"rank": 8,
+"expected_pos": 7.13,
+"pos_dist": [
+0.025,
+0.03,
+0.036,
+0.047,
+0.061,
+0.084,
+0.119,
+0.275,
+0.323
+],
+"time_s": {
+"p10": 75.61,
+"p50": 78.56,
+"p90": 81.62
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Kilo durumu biraz lehine. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 8,
+"horse_name": "SEROL HAN",
+"horse_id": "7bf1c9e9ece2",
+"jockey": "B.ÇETİN",
+"trainer": "T.VATANSEVER",
+"weight_kg": 53.0,
+"last6": "76",
+"hp": null,
+"draw": 8,
+"age": 2,
+"p_win": 0.0174,
+"p_top3": 0.0651,
+"rank": 9,
+"expected_pos": 7.66,
+"pos_dist": [
+0.019,
+0.021,
+0.025,
+0.033,
+0.044,
+0.056,
+0.087,
+0.21,
+0.504
+],
+"time_s": {
+"p10": 76.17,
+"p50": 78.55,
+"p90": 80.99
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük."
+}
+],
+"summary": "Model 5 numaralı FUATHAN BEY atını öne çıkarıyor (birincilik olasılığı %31). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 1.13.62 – 1.17.12 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"5": 0.3143,
+"6": 0.1715,
+"1": 0.114,
+"9": 0.0983,
+"7": 0.0969,
+"4": 0.085,
+"2": 0.0773,
+"3": 0.0253,
+"8": 0.0174
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_2",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 2,
+"post_time": "15:00",
+"breed": "İngiliz",
+"race_type": "Handikap 15 /H1",
+"conditions": "Handikap 15 /H1, 3 ve Yukarı İngilizler, kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 102.42,
+"netlesen": false,
+"acik_kosu": false,
+"winner_time": {
+"p10": 99.55,
+"p50": 101.79,
+"p90": 103.96
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "ROSİLDA",
+"horse_id": "69288d8fda95",
+"jockey": "B.BÜLBÜL",
+"trainer": "S.ŞAHYAZICI",
+"weight_kg": 59.5,
+"last6": "424521",
+"hp": null,
+"draw": 6,
+"age": 3,
+"p_win": 0.2537,
+"p_top3": 0.7164,
+"rank": 1,
+"expected_pos": 2.65,
+"pos_dist": [
+0.256,
+0.243,
+0.218,
+0.179,
+0.087,
+0.018
+],
+"time_s": {
+"p10": 100.96,
+"p50": 103.22,
+"p90": 105.53
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde. Kilo durumu biraz aleyhine."
+},
+{
+"horse_no": 5,
+"horse_name": "CAPTAIN ROVER",
+"horse_id": "4278c0aa8d4a",
+"jockey": "Ö.F.ÖZEN",
+"trainer": "M.TEZEL",
+"weight_kg": 52.0,
+"last6": null,
+"hp": null,
+"draw": 1,
+"age": 4,
+"p_win": 0.2506,
+"p_top3": 0.7043,
+"rank": 2,
+"expected_pos": 2.69,
+"pos_dist": [
+0.245,
+0.24,
+0.219,
+0.187,
+0.09,
+0.019
+],
+"time_s": {
+"p10": 100.28,
+"p50": 103.62,
+"p90": 107.07
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Kilo durumu biraz lehine. Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 4,
+"horse_name": "MIDNIGHT BLUE",
+"horse_id": "8cf2184ebc34",
+"jockey": "A.SÖZEN",
+"trainer": "M.TEZEL",
+"weight_kg": 59.0,
+"last6": "543283",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.2413,
+"p_top3": 0.7,
+"rank": 3,
+"expected_pos": 2.7,
+"pos_dist": [
+0.248,
+0.232,
+0.22,
+0.192,
+0.088,
+0.02
+],
+"time_s": {
+"p10": 100.66,
+"p50": 103.15,
+"p90": 105.7
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu biraz olumlu."
+},
+{
+"horse_no": 2,
+"horse_name": "MERCİA",
+"horse_id": "f6deb2ca4e99",
+"jockey": "E.AKPINAR",
+"trainer": "S.ŞAHYAZICI",
+"weight_kg": 60.0,
+"last6": "232314",
+"hp": null,
+"draw": 5,
+"age": 4,
+"p_win": 0.1782,
+"p_top3": 0.5825,
+"rank": 4,
+"expected_pos": 3.09,
+"pos_dist": [
+0.176,
+0.194,
+0.213,
+0.233,
+0.146,
+0.038
+],
+"time_s": {
+"p10": 101.24,
+"p50": 103.71,
+"p90": 106.23
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 3,
+"horse_name": "SABALENKA",
+"horse_id": "aaa996510542",
+"jockey": "B.M.MIRIK",
+"trainer": "F.CEYLAN",
+"weight_kg": 59.0,
+"last6": "412000",
+"hp": null,
+"draw": null,
+"age": 3,
+"p_win": 0.0422,
+"p_top3": 0.1654,
+"rank": 5,
+"expected_pos": 4.82,
+"pos_dist": [
+0.043,
+0.05,
+0.073,
+0.112,
+0.325,
+0.397
+],
+"time_s": {
+"p10": 102.37,
+"p50": 105.76,
+"p90": 109.25
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde altında."
+},
+{
+"horse_no": 6,
+"horse_name": "WINGS OF FREEDOM",
+"horse_id": "3dfe448b6f8e",
+"jockey": "B.ÇETİN",
+"trainer": "A.ATAŞ",
+"weight_kg": 52.0,
+"last6": "707010",
+"hp": null,
+"draw": 2,
+"age": 4,
+"p_win": 0.034,
+"p_top3": 0.1315,
+"rank": 6,
+"expected_pos": 5.04,
+"pos_dist": [
+0.032,
+0.042,
+0.057,
+0.096,
+0.264,
+0.509
+],
+"time_s": {
+"p10": 101.59,
+"p50": 104.33,
+"p90": 107.16
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+}
+],
+"summary": "Modelde ilk sırada 1 numaralı ROSİLDA var (birincilik olasılığı %25). 5 numaralı CAPTAIN ROVER (%25) ilk sıradaki ata yakın. Birincinin derecesi büyük olasılıkla 1.39.55 ile 1.43.96 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2537,
+"5": 0.2506,
+"4": 0.2413,
+"2": 0.1782,
+"3": 0.0422,
+"6": 0.034
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_3",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 3,
+"post_time": "15:30",
+"breed": "İngiliz",
+"race_type": "Maiden",
+"conditions": "Maiden, 2 Yaşlı İngilizler, 57.00 kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "az_veri",
+"base_time_s": 75.06,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 73.3,
+"p50": 74.98,
+"p90": 76.63
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "HEART OF ÖNER",
+"horse_id": "608a3164dd2b",
+"jockey": "B.BÜLBÜL",
+"trainer": "N.GÖNÜLTAŞ",
+"weight_kg": 57.0,
+"last6": "547322",
+"hp": null,
+"draw": 1,
+"age": 2,
+"p_win": 0.2937,
+"p_top3": 0.7238,
+"rank": 1,
+"expected_pos": 2.65,
+"pos_dist": [
+0.291,
+0.238,
+0.195,
+0.137,
+0.089,
+0.041,
+0.008,
+0.001
+],
+"time_s": {
+"p10": 73.99,
+"p50": 76.04,
+"p90": 78.14
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 6,
+"horse_name": "FINAL BLOW",
+"horse_id": "019704bc7495",
+"jockey": "M.KAYA",
+"trainer": "E.ATEŞ",
+"weight_kg": 57.0,
+"last6": "2",
+"hp": null,
+"draw": 3,
+"age": 2,
+"p_win": 0.1977,
+"p_top3": 0.5806,
+"rank": 2,
+"expected_pos": 3.22,
+"pos_dist": [
+0.197,
+0.199,
+0.185,
+0.169,
+0.136,
+0.088,
+0.024,
+0.003
+],
+"time_s": {
+"p10": 74.41,
+"p50": 76.43,
+"p90": 78.49
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Az geçmişi olduğu için bu atın değerleri belirsiz."
+},
+{
+"horse_no": 4,
+"horse_name": "EGE FIRTINASI",
+"horse_id": "0b6ad27d4abf",
+"jockey": "A.M.ALTIN",
+"trainer": "H.DURMUŞ",
+"weight_kg": 57.0,
+"last6": "2",
+"hp": null,
+"draw": 2,
+"age": 2,
+"p_win": 0.1434,
+"p_top3": 0.4597,
+"rank": 3,
+"expected_pos": 3.73,
+"pos_dist": [
+0.145,
+0.154,
+0.161,
+0.172,
+0.17,
+0.143,
+0.05,
+0.006
+],
+"time_s": {
+"p10": 74.6,
+"p50": 76.61,
+"p90": 78.68
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 5,
+"horse_name": "ERRAYN",
+"horse_id": "d8601faba4aa",
+"jockey": "N.AVCİ",
+"trainer": "M.KAYA",
+"weight_kg": 57.0,
+"last6": "44",
+"hp": null,
+"draw": 8,
+"age": 2,
+"p_win": 0.1317,
+"p_top3": 0.4344,
+"rank": 4,
+"expected_pos": 3.85,
+"pos_dist": [
+0.133,
+0.145,
+0.156,
+0.169,
+0.174,
+0.158,
+0.058,
+0.007
+],
+"time_s": {
+"p10": 74.78,
+"p50": 76.72,
+"p90": 78.7
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 3,
+"horse_name": "DJUMBO",
+"horse_id": "c03ded27d3ef",
+"jockey": "Ö.YILDIRIM",
+"trainer": "Ş.ÖZDENİZ",
+"weight_kg": 57.0,
+"last6": "3",
+"hp": null,
+"draw": 7,
+"age": 2,
+"p_win": 0.1277,
+"p_top3": 0.4218,
+"rank": 5,
+"expected_pos": 3.91,
+"pos_dist": [
+0.129,
+0.141,
+0.152,
+0.165,
+0.18,
+0.162,
+0.062,
+0.009
+],
+"time_s": {
+"p10": 74.73,
+"p50": 76.74,
+"p90": 78.79
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 8,
+"horse_name": "VOOMİRVAH",
+"horse_id": "07aaafa55279",
+"jockey": "İ.S.SÖĞÜT",
+"trainer": "S.C.GÖZÜNGÜ",
+"weight_kg": 57.0,
+"last6": "2",
+"hp": null,
+"draw": 4,
+"age": 2,
+"p_win": 0.0802,
+"p_top3": 0.2858,
+"rank": 6,
+"expected_pos": 4.63,
+"pos_dist": [
+0.08,
+0.093,
+0.113,
+0.135,
+0.169,
+0.255,
+0.129,
+0.027
+],
+"time_s": {
+"p10": 74.96,
+"p50": 77.1,
+"p90": 79.31
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "trainer",
+"label": "Antrenörünün son dönem başarısı rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 2,
+"horse_name": "CAN AYDINIM",
+"horse_id": "b3e694743e08",
+"jockey": "B.M.MIRIK",
+"trainer": "Ü.BÖLEK",
+"weight_kg": 57.0,
+"last6": "95",
+"hp": null,
+"draw": null,
+"age": 2,
+"p_win": 0.0156,
+"p_top3": 0.0553,
+"rank": 7,
+"expected_pos": 6.81,
+"pos_dist": [
+0.014,
+0.017,
+0.024,
+0.033,
+0.049,
+0.092,
+0.403,
+0.368
+],
+"time_s": {
+"p10": 75.98,
+"p50": 78.76,
+"p90": 81.65
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında."
+},
+{
+"horse_no": 7,
+"horse_name": "SOLARES",
+"horse_id": "41161b51635b",
+"jockey": "Y.GÖKÇE",
+"trainer": "A.AYDOĞAN",
+"weight_kg": 54.0,
+"last6": "0",
+"hp": null,
+"draw": 6,
+"age": 2,
+"p_win": 0.0101,
+"p_top3": 0.0386,
+"rank": 8,
+"expected_pos": 7.2,
+"pos_dist": [
+0.011,
+0.013,
+0.015,
+0.021,
+0.033,
+0.062,
+0.265,
+0.58
+],
+"time_s": {
+"p10": 75.73,
+"p50": 79.37,
+"p90": 83.19
+},
+"scratched": false,
+"low_data": true,
+"factors": [
+{
+"key": "race_conditions",
+"label": "Koşu şartları lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın çok belirgin şekilde altında.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında ön sıralara pek yaklaşamamış.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Koşu şartları lehine. Az geçmişi olduğu için bu atın değerleri belirsiz."
+}
+],
+"summary": "Model 1 numaralı HEART OF ÖNER atını öne çıkarıyor (birincilik olasılığı %29). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Alanda az koşmuş atlar var; değerler daha belirsiz.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2937,
+"6": 0.1977,
+"4": 0.1434,
+"5": 0.1317,
+"3": 0.1277,
+"8": 0.0802,
+"2": 0.0156,
+"7": 0.0101
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_4",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 4,
+"post_time": "16:00",
+"breed": "Arap",
+"race_type": "KV-7/DHÖW",
+"conditions": "KV-7/DHÖW, 4 ve Yukarı Araplar, 58.00 58.50 kg",
+"distance_m": 1200,
+"surface": "Kum",
+"field_size": 10,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 83.31,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 78.51,
+"p50": 80.46,
+"p90": 82.32
+},
+"runners": [
+{
+"horse_no": 1,
+"horse_name": "NEVERLAND",
+"horse_id": "20ebc0bae1d0",
+"jockey": "N.AVCİ",
+"trainer": "Ş.GÜMÜŞ",
+"weight_kg": 61.5,
+"last6": "142231",
+"hp": null,
+"draw": 9,
+"age": 6,
+"p_win": 0.2897,
+"p_top3": 0.6874,
+"rank": 1,
+"expected_pos": 2.88,
+"pos_dist": [
+0.293,
+0.227,
+0.168,
+0.121,
+0.087,
+0.054,
+0.03,
+0.014,
+0.005,
+0.001
+],
+"time_s": {
+"p10": 80.16,
+"p50": 82.13,
+"p90": 84.15
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 6,
+"horse_name": "FIRTINA BEY",
+"horse_id": "a1ec374074f2",
+"jockey": "M.ÇİÇEK",
+"trainer": "Y.C.KAYA",
+"weight_kg": 58.5,
+"last6": "361518",
+"hp": null,
+"draw": 4,
+"age": 5,
+"p_win": 0.1344,
+"p_top3": 0.4139,
+"rank": 2,
+"expected_pos": 4.4,
+"pos_dist": [
+0.132,
+0.143,
+0.139,
+0.135,
+0.123,
+0.105,
+0.088,
+0.069,
+0.045,
+0.02
+],
+"time_s": {
+"p10": 80.22,
+"p50": 82.4,
+"p90": 84.65
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek."
+},
+{
+"horse_no": 8,
+"horse_name": "KIRKLAR DAĞI",
+"horse_id": "6eebcc75ff7a",
+"jockey": "B.M.MIRIK",
+"trainer": "Ş.GÜMÜŞ",
+"weight_kg": 58.0,
+"last6": "342521",
+"hp": null,
+"draw": 2,
+"age": 4,
+"p_win": 0.1296,
+"p_top3": 0.4005,
+"rank": 3,
+"expected_pos": 4.46,
+"pos_dist": [
+0.13,
+0.136,
+0.135,
+0.136,
+0.121,
+0.112,
+0.095,
+0.07,
+0.046,
+0.02
+],
+"time_s": {
+"p10": 80.26,
+"p50": 82.39,
+"p90": 84.57
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz güçlü.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde."
+},
+{
+"horse_no": 9,
+"horse_name": "BAD REFTAR",
+"horse_id": "3346faf7bfc1",
+"jockey": "Y.GÖKÇE",
+"trainer": "Y.GÜNDOĞDİ",
+"weight_kg": 56.5,
+"last6": "475217",
+"hp": null,
+"draw": 10,
+"age": 5,
+"p_win": 0.083,
+"p_top3": 0.2741,
+"rank": 4,
+"expected_pos": 5.48,
+"pos_dist": [
+0.085,
+0.09,
+0.099,
+0.108,
+0.112,
+0.118,
+0.114,
+0.108,
+0.096,
+0.068
+],
+"time_s": {
+"p10": 80.77,
+"p50": 83.55,
+"p90": 86.43
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey–at ikilisinin ortak geçmişi olumsuz."
+},
+{
+"horse_no": 3,
+"horse_name": "O BİR ÇELİK",
+"horse_id": "4f03d5bba690",
+"jockey": "T.YILDIZ",
+"trainer": "B.ÇAPKIN",
+"weight_kg": 60.5,
+"last6": "367375",
+"hp": null,
+"draw": 7,
+"age": 6,
+"p_win": 0.0827,
+"p_top3": 0.2751,
+"rank": 5,
+"expected_pos": 5.49,
+"pos_dist": [
+0.083,
+0.088,
+0.104,
+0.107,
+0.112,
+0.117,
+0.114,
+0.11,
+0.097,
+0.069
+],
+"time_s": {
+"p10": 80.09,
+"p50": 82.91,
+"p90": 85.83
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 5,
+"horse_name": "BASKINSOY",
+"horse_id": "cdc31381e150",
+"jockey": "A.SÖZEN",
+"trainer": "A.ÖKSÜZLER",
+"weight_kg": 58.5,
+"last6": "467355",
+"hp": null,
+"draw": 1,
+"age": 6,
+"p_win": 0.0681,
+"p_top3": 0.2243,
+"rank": 6,
+"expected_pos": 6.0,
+"pos_dist": [
+0.068,
+0.073,
+0.083,
+0.091,
+0.101,
+0.11,
+0.117,
+0.125,
+0.126,
+0.105
+],
+"time_s": {
+"p10": 80.43,
+"p50": 82.88,
+"p90": 85.4
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey–at ikilisinin ortak geçmişi olumsuz."
+},
+{
+"horse_no": 2,
+"horse_name": "TUNCER",
+"horse_id": "47fae75598c6",
+"jockey": "K.TOKAÇOĞLU",
+"trainer": "K.KAYALIK",
+"weight_kg": 61.5,
+"last6": "454190",
+"hp": null,
+"draw": 5,
+"age": 9,
+"p_win": 0.0636,
+"p_top3": 0.219,
+"rank": 7,
+"expected_pos": 6.11,
+"pos_dist": [
+0.064,
+0.074,
+0.082,
+0.085,
+0.092,
+0.113,
+0.116,
+0.125,
+0.133,
+0.117
+],
+"time_s": {
+"p10": 79.81,
+"p50": 83.18,
+"p90": 86.7
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Son yarışlardaki hız puanları rakiplerinin belirgin şekilde gerisinde."
+},
+{
+"horse_no": 4,
+"horse_name": "AKGOBAK",
+"horse_id": "121f6a5d2325",
+"jockey": "M.TEKPETEK",
+"trainer": "F.ARSLANCA",
+"weight_kg": 58.5,
+"last6": "255162",
+"hp": null,
+"draw": 8,
+"age": 7,
+"p_win": 0.0564,
+"p_top3": 0.1885,
+"rank": 8,
+"expected_pos": 6.41,
+"pos_dist": [
+0.054,
+0.066,
+0.069,
+0.08,
+0.093,
+0.1,
+0.115,
+0.129,
+0.145,
+0.15
+],
+"time_s": {
+"p10": 80.57,
+"p50": 83.01,
+"p90": 85.51
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre biraz düşük."
+},
+{
+"horse_no": 7,
+"horse_name": "RÜZGAR BARIŞ",
+"horse_id": "b601c356d672",
+"jockey": "A.M.ALTIN",
+"trainer": "H.ASLAN",
+"weight_kg": 58.5,
+"last6": "746879",
+"hp": null,
+"draw": 3,
+"age": 6,
+"p_win": 0.0546,
+"p_top3": 0.1855,
+"rank": 9,
+"expected_pos": 6.49,
+"pos_dist": [
+0.056,
+0.061,
+0.068,
+0.077,
+0.088,
+0.096,
+0.115,
+0.13,
+0.145,
+0.164
+],
+"time_s": {
+"p10": 80.28,
+"p50": 83.05,
+"p90": 85.93
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+},
+{
+"horse_no": 10,
+"horse_name": "CANIM ÇITIR",
+"horse_id": "b10bdffb34ef",
+"jockey": "A.YILDIZ",
+"trainer": "Z.TURĞUL",
+"weight_kg": 56.5,
+"last6": "121737",
+"hp": null,
+"draw": 6,
+"age": 8,
+"p_win": 0.0378,
+"p_top3": 0.1318,
+"rank": 10,
+"expected_pos": 7.26,
+"pos_dist": [
+0.037,
+0.043,
+0.052,
+0.059,
+0.071,
+0.076,
+0.095,
+0.12,
+0.162,
+0.285
+],
+"time_s": {
+"p10": 81.05,
+"p50": 83.2,
+"p90": 85.42
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Yaş ve takı durumu aleyhine."
+}
+],
+"summary": "Modelde ilk sırada 1 numaralı NEVERLAND var (birincilik olasılığı %29). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 1.18.51 – 1.22.32 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"1": 0.2897,
+"6": 0.1344,
+"8": 0.1296,
+"9": 0.083,
+"3": 0.0827,
+"5": 0.0681,
+"2": 0.0636,
+"4": 0.0564,
+"7": 0.0546,
+"10": 0.0378
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_5",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 5,
+"post_time": "16:30",
+"breed": "İngiliz",
+"race_type": "KV-9",
+"conditions": "KV-9, 2 Yaşlı İngilizler, 57.00 kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 102.42,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 99.47,
+"p50": 101.51,
+"p90": 103.48
+},
+"runners": [
+{
+"horse_no": 4,
+"horse_name": "PAŞOT",
+"horse_id": "913fc7eb4949",
+"jockey": "A.YILDIZ",
+"trainer": "G.TOKLU",
+"weight_kg": 57.0,
+"last6": "21111",
+"hp": null,
+"draw": 2,
+"age": 2,
+"p_win": 0.4948,
+"p_top3": 0.9307,
+"rank": 1,
+"expected_pos": 1.8,
+"pos_dist": [
+0.496,
+0.294,
+0.141,
+0.055,
+0.013,
+0.001
+],
+"time_s": {
+"p10": 99.98,
+"p50": 102.11,
+"p90": 104.28
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz üstünde."
+},
+{
+"horse_no": 1,
+"horse_name": "BRAVE ARES",
+"horse_id": "3ac41c163026",
+"jockey": "N.AVCİ",
+"trainer": "N.BAKIR",
+"weight_kg": 57.0,
+"last6": "213231",
+"hp": null,
+"draw": 5,
+"age": 2,
+"p_win": 0.189,
+"p_top3": 0.6907,
+"rank": 2,
+"expected_pos": 2.8,
+"pos_dist": [
+0.191,
+0.253,
+0.247,
+0.193,
+0.106,
+0.01
+],
+"time_s": {
+"p10": 100.41,
+"p50": 102.65,
+"p90": 104.94
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde."
+},
+{
+"horse_no": 6,
+"horse_name": "LILLE HAMMER",
+"horse_id": "38bb4881e6bc",
+"jockey": "A.SÖZEN",
+"trainer": "H.DURMUŞ",
+"weight_kg": 55.0,
+"last6": "32111",
+"hp": null,
+"draw": 3,
+"age": 2,
+"p_win": 0.1223,
+"p_top3": 0.5149,
+"rank": 3,
+"expected_pos": 3.34,
+"pos_dist": [
+0.119,
+0.172,
+0.224,
+0.243,
+0.217,
+0.025
+],
+"time_s": {
+"p10": 100.83,
+"p50": 103.42,
+"p90": 106.09
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "jockey_horse",
+"label": "Bu jokeyle önceki koşuları zayıf geçmiş.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde. Yaş ve takı durumu aleyhine."
+},
+{
+"horse_no": 2,
+"horse_name": "LEONTES",
+"horse_id": "d489edb53d0c",
+"jockey": "M.KAYA",
+"trainer": "F.CEYLAN",
+"weight_kg": 57.0,
+"last6": "65212",
+"hp": null,
+"draw": 6,
+"age": 2,
+"p_win": 0.1014,
+"p_top3": 0.4421,
+"rank": 4,
+"expected_pos": 3.55,
+"pos_dist": [
+0.103,
+0.144,
+0.195,
+0.248,
+0.277,
+0.033
+],
+"time_s": {
+"p10": 101.01,
+"p50": 103.46,
+"p90": 105.97
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+},
+{
+"horse_no": 3,
+"horse_name": "LUNGTA",
+"horse_id": "8422e9ae0908",
+"jockey": "M.ÇİÇEK",
+"trainer": "Y.ARSLANCA",
+"weight_kg": 57.0,
+"last6": "233614",
+"hp": null,
+"draw": 4,
+"age": 2,
+"p_win": 0.0858,
+"p_top3": 0.3874,
+"rank": 5,
+"expected_pos": 3.74,
+"pos_dist": [
+0.085,
+0.127,
+0.175,
+0.236,
+0.332,
+0.045
+],
+"time_s": {
+"p10": 100.76,
+"p50": 103.23,
+"p90": 105.76
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 5,
+"horse_name": "STEEL WINGS",
+"horse_id": "1dd4beaccc17",
+"jockey": "M.TURAN",
+"trainer": "G.TAŞDELEN",
+"weight_kg": 57.0,
+"last6": "232302",
+"hp": null,
+"draw": 1,
+"age": 2,
+"p_win": 0.0067,
+"p_top3": 0.0343,
+"rank": 6,
+"expected_pos": 5.77,
+"pos_dist": [
+0.007,
+0.01,
+0.018,
+0.025,
+0.055,
+0.886
+],
+"time_s": {
+"p10": 102.01,
+"p50": 104.99,
+"p90": 108.07
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında."
+}
+],
+"summary": "Model 4 numaralı PAŞOT atını öne çıkarıyor (birincilik olasılığı %49). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Model birincinin derecesini 1.39.47 – 1.43.48 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"4": 0.4948,
+"1": 0.189,
+"6": 0.1223,
+"2": 0.1014,
+"3": 0.0858,
+"5": 0.0067
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_6",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 6,
+"post_time": "17:00",
+"breed": "İngiliz",
+"race_type": "ETHEM MENDERES KOŞUSU G 3",
+"conditions": "ETHEM MENDERES KOŞUSU G 3, 3 ve Yukarı İngilizler, 58.50 60.00 60.00kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 8,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 102.42,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 97.0,
+"p50": 99.22,
+"p90": 101.4
+},
+"runners": [
+{
+"horse_no": 7,
+"horse_name": "WARDENCLYFFE",
+"horse_id": "3ea30b67f426",
+"jockey": "M.KAYA",
+"trainer": "S.YANIK",
+"weight_kg": 60.0,
+"last6": null,
+"hp": null,
+"draw": 3,
+"age": 7,
+"p_win": 0.4217,
+"p_top3": 0.888,
+"rank": 1,
+"expected_pos": 2.01,
+"pos_dist": [
+0.421,
+0.305,
+0.162,
+0.075,
+0.028,
+0.008,
+0.001,
+0.0
+],
+"time_s": {
+"p10": 98.04,
+"p50": 100.64,
+"p90": 103.31
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Sınıf değişimi atın lehine."
+},
+{
+"horse_no": 3,
+"horse_name": "KLEIN",
+"horse_id": "3971dc00fd4c",
+"jockey": "Ö.YILDIRIM",
+"trainer": "Ş.ÖZDENİZ",
+"weight_kg": 60.0,
+"last6": "221113",
+"hp": null,
+"draw": 8,
+"age": 4,
+"p_win": 0.2896,
+"p_top3": 0.8014,
+"rank": 2,
+"expected_pos": 2.43,
+"pos_dist": [
+0.289,
+0.3,
+0.212,
+0.119,
+0.055,
+0.019,
+0.005,
+0.001
+],
+"time_s": {
+"p10": 97.99,
+"p50": 100.54,
+"p90": 103.15
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "class_change",
+"label": "Daha zorlu koşulardan geliyor; sınıf düşüşü lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "rating",
+"label": "Resmî puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Zemin ve mesafe uyumu belirgin şekilde olumlu. Resmî puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 8,
+"horse_name": "KARA BERELİ",
+"horse_id": "547626d21c15",
+"jockey": "M.ÇİÇEK",
+"trainer": "M.TÜRKOĞLU",
+"weight_kg": 58.5,
+"last6": "113412",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.0891,
+"p_top3": 0.3934,
+"rank": 3,
+"expected_pos": 4.1,
+"pos_dist": [
+0.091,
+0.12,
+0.183,
+0.194,
+0.171,
+0.131,
+0.077,
+0.033
+],
+"time_s": {
+"p10": 99.37,
+"p50": 101.71,
+"p90": 104.11
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlarında sık sık ön sıralarda bitirmiş."
+},
+{
+"horse_no": 5,
+"horse_name": "RED STORM",
+"horse_id": "2afe823d3884",
+"jockey": "N.AVCİ",
+"trainer": "S.GÖKÇE",
+"weight_kg": 60.0,
+"last6": "157143",
+"hp": null,
+"draw": 7,
+"age": 4,
+"p_win": 0.0559,
+"p_top3": 0.2542,
+"rank": 4,
+"expected_pos": 4.89,
+"pos_dist": [
+0.059,
+0.073,
+0.122,
+0.157,
+0.178,
+0.168,
+0.147,
+0.096
+],
+"time_s": {
+"p10": 99.49,
+"p50": 102.26,
+"p90": 105.11
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Geçmiş derecelerinden hesaplanan hız puanı alanın biraz altında."
+},
+{
+"horse_no": 6,
+"horse_name": "SELLY SON",
+"horse_id": "96ff91317bf2",
+"jockey": "C.ALTUN",
+"trainer": "A.MANTAŞ",
+"weight_kg": 60.0,
+"last6": "142364",
+"hp": null,
+"draw": 5,
+"age": 4,
+"p_win": 0.0444,
+"p_top3": 0.2042,
+"rank": 5,
+"expected_pos": 5.27,
+"pos_dist": [
+0.044,
+0.062,
+0.098,
+0.135,
+0.162,
+0.176,
+0.176,
+0.147
+],
+"time_s": {
+"p10": 99.04,
+"p50": 102.12,
+"p90": 105.29
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Jokeyinin son bir yıldaki birincilik yüzdesi rakiplere göre belirgin şekilde düşük."
+},
+{
+"horse_no": 1,
+"horse_name": "FLEXIMAN",
+"horse_id": "a802507bdc6d",
+"jockey": "A.SÖZEN",
+"trainer": "H.ŞİMŞEK",
+"weight_kg": 60.0,
+"last6": "257766",
+"hp": null,
+"draw": 6,
+"age": 4,
+"p_win": 0.0357,
+"p_top3": 0.1618,
+"rank": 6,
+"expected_pos": 5.66,
+"pos_dist": [
+0.035,
+0.049,
+0.078,
+0.111,
+0.144,
+0.169,
+0.198,
+0.217
+],
+"time_s": {
+"p10": 98.89,
+"p50": 102.47,
+"p90": 106.18
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 2,
+"horse_name": "INEVITABLE",
+"horse_id": "a4fcd9ed821e",
+"jockey": "A.YILDIZ",
+"trainer": "D.TEKELİ",
+"weight_kg": 60.0,
+"last6": "278865",
+"hp": null,
+"draw": 1,
+"age": 5,
+"p_win": 0.0326,
+"p_top3": 0.1488,
+"rank": 7,
+"expected_pos": 5.78,
+"pos_dist": [
+0.032,
+0.044,
+0.074,
+0.107,
+0.137,
+0.166,
+0.198,
+0.243
+],
+"time_s": {
+"p10": 99.88,
+"p50": 103.33,
+"p90": 106.89
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafedeki önceki dereceleri zayıf.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafedeki önceki dereceleri zayıf."
+},
+{
+"horse_no": 4,
+"horse_name": "MY STAR",
+"horse_id": "3b6f16b03325",
+"jockey": "G.GÖKÇE",
+"trainer": "İ.ALTINÖZ",
+"weight_kg": 60.0,
+"last6": "463228",
+"hp": null,
+"draw": 2,
+"age": 5,
+"p_win": 0.0311,
+"p_top3": 0.1482,
+"rank": 8,
+"expected_pos": 5.84,
+"pos_dist": [
+0.031,
+0.046,
+0.071,
+0.102,
+0.126,
+0.163,
+0.197,
+0.264
+],
+"time_s": {
+"p10": 99.5,
+"p50": 102.38,
+"p90": 105.35
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "class_change",
+"label": "Sınıf değişimi atın aleyhine.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Sınıf değişimi atın aleyhine."
+}
+],
+"summary": "Modelde ilk sırada 7 numaralı WARDENCLYFFE var (birincilik olasılığı %42). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Birincinin derecesi büyük olasılıkla 1.37.00 ile 1.41.40 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"7": 0.4217,
+"3": 0.2896,
+"8": 0.0891,
+"5": 0.0559,
+"6": 0.0444,
+"1": 0.0357,
+"2": 0.0326,
+"4": 0.0311
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_7",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 7,
+"post_time": "17:30",
+"breed": "İngiliz",
+"race_type": "Handikap 15 /H1",
+"conditions": "Handikap 15 /H1, 3 Yaşlı İngilizler, kg",
+"distance_m": 1600,
+"surface": "Kum",
+"field_size": 6,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 102.42,
+"netlesen": true,
+"acik_kosu": false,
+"winner_time": {
+"p10": 99.54,
+"p50": 101.72,
+"p90": 103.89
+},
+"runners": [
+{
+"horse_no": 4,
+"horse_name": "CALL ME FREE",
+"horse_id": "9696c4f15b51",
+"jockey": "M.ÇİÇEK",
+"trainer": "S.GÖKDEMİR",
+"weight_kg": 57.0,
+"last6": "222847",
+"hp": null,
+"draw": 2,
+"age": 3,
+"p_win": 0.2943,
+"p_top3": 0.751,
+"rank": 1,
+"expected_pos": 2.53,
+"pos_dist": [
+0.298,
+0.248,
+0.205,
+0.147,
+0.08,
+0.022
+],
+"time_s": {
+"p10": 100.99,
+"p50": 103.31,
+"p90": 105.69
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 3,
+"horse_name": "DREAM FOR VICTORY",
+"horse_id": "ae79d7e9877c",
+"jockey": "M.KAYA",
+"trainer": "F.CEYLAN",
+"weight_kg": 61.0,
+"last6": "229512",
+"hp": null,
+"draw": null,
+"age": 3,
+"p_win": 0.2341,
+"p_top3": 0.6705,
+"rank": 2,
+"expected_pos": 2.82,
+"pos_dist": [
+0.235,
+0.229,
+0.207,
+0.175,
+0.121,
+0.034
+],
+"time_s": {
+"p10": 101.08,
+"p50": 103.47,
+"p90": 105.91
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "age_sex_equipment",
+"label": "Yaş ve takı durumu aleyhine.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine. Yaş ve takı durumu aleyhine."
+},
+{
+"horse_no": 2,
+"horse_name": "WALTZ WITH DREAMS",
+"horse_id": "e6cac046f2a5",
+"jockey": "H.GÖKÇE",
+"trainer": "S.GÖKÇE",
+"weight_kg": 59.5,
+"last6": "505642",
+"hp": null,
+"draw": null,
+"age": 3,
+"p_win": 0.1829,
+"p_top3": 0.5776,
+"rank": 3,
+"expected_pos": 3.15,
+"pos_dist": [
+0.179,
+0.196,
+0.203,
+0.195,
+0.169,
+0.059
+],
+"time_s": {
+"p10": 100.41,
+"p50": 102.94,
+"p90": 105.55
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 5,
+"horse_name": "KARPATINO",
+"horse_id": "348b954d2e9a",
+"jockey": "Ö.F.ÖZEN",
+"trainer": "İ.H.BAYDAN",
+"weight_kg": 52.5,
+"last6": "955829",
+"hp": null,
+"draw": 4,
+"age": 3,
+"p_win": 0.1305,
+"p_top3": 0.4419,
+"rank": 4,
+"expected_pos": 3.63,
+"pos_dist": [
+0.13,
+0.143,
+0.169,
+0.2,
+0.239,
+0.119
+],
+"time_s": {
+"p10": 100.85,
+"p50": 103.96,
+"p90": 107.17
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Taşıdığı kilo rakiplerine göre avantajlı. Son yarışlardaki hız puanları rakiplerinin biraz gerisinde."
+},
+{
+"horse_no": 1,
+"horse_name": "PHANTOM STRIKE",
+"horse_id": "095c75477cd6",
+"jockey": "B.BÜLBÜL",
+"trainer": "S.GÖKÇE",
+"weight_kg": 59.0,
+"last6": "303235",
+"hp": null,
+"draw": 5,
+"age": 3,
+"p_win": 0.1229,
+"p_top3": 0.4284,
+"rank": 5,
+"expected_pos": 3.68,
+"pos_dist": [
+0.126,
+0.141,
+0.162,
+0.198,
+0.245,
+0.129
+],
+"time_s": {
+"p10": 101.28,
+"p50": 103.88,
+"p90": 106.55
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 6,
+"horse_name": "SPEEDY WINNER",
+"horse_id": "893972f707ff",
+"jockey": "A.M.ALTIN",
+"trainer": "M.TEZEL",
+"weight_kg": 52.0,
+"last6": "354090",
+"hp": null,
+"draw": 3,
+"age": 3,
+"p_win": 0.0353,
+"p_top3": 0.1306,
+"rank": 6,
+"expected_pos": 5.18,
+"pos_dist": [
+0.033,
+0.043,
+0.055,
+0.086,
+0.147,
+0.637
+],
+"time_s": {
+"p10": 101.56,
+"p50": 105.07,
+"p90": 108.69
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Taşıdığı kilo rakiplerine göre avantajlı. Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında."
+}
+],
+"summary": "Modelde ilk sırada 4 numaralı CALL ME FREE var (birincilik olasılığı %29). Belirgin koşu: ilk sıradaki atın olasılığı eşiğin üzerinde. Yine de sonuç her zaman değişkendir. Birincinin derecesi büyük olasılıkla 1.39.54 ile 1.43.89 arasında olacak.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"4": 0.2943,
+"3": 0.2341,
+"2": 0.1829,
+"5": 0.1305,
+"1": 0.1229,
+"6": 0.0353
+}
+},
+{
+"race_id": "2026-12-20_IZMIR_8",
+"date": "2026-12-20",
+"track": "İzmir",
+"track_key": "IZMIR",
+"country": "TR",
+"race_no": 8,
+"post_time": "18:00",
+"breed": "Arap",
+"race_type": "Handikap 16/DHÖW /H1",
+"conditions": "Handikap 16/DHÖW /H1, 4 ve Yukarı Araplar, kg",
+"distance_m": 1400,
+"surface": "Kum",
+"field_size": 13,
+"model": {
+"variant": "A",
+"version": "2026.12.14-a1"
+},
+"data_quality": "normal",
+"base_time_s": 98.29,
+"netlesen": false,
+"acik_kosu": true,
+"winner_time": {
+"p10": 94.16,
+"p50": 96.44,
+"p90": 98.6
+},
+"runners": [
+{
+"horse_no": 8,
+"horse_name": "CABİRE SULTAN",
+"horse_id": "9670ab8140f5",
+"jockey": "N.AVCİ",
+"trainer": "S.GÖKÇE",
+"weight_kg": 57.0,
+"last6": "830011",
+"hp": null,
+"draw": 13,
+"age": 4,
+"p_win": 0.1505,
+"p_top3": 0.4247,
+"rank": 1,
+"expected_pos": 4.54,
+"pos_dist": [
+0.151,
+0.141,
+0.132,
+0.119,
+0.11,
+0.099,
+0.081,
+0.065,
+0.048,
+0.031,
+0.016,
+0.005,
+0.002
+],
+"time_s": {
+"p10": 96.47,
+"p50": 98.95,
+"p90": 101.49
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokey tercihi atın lehine.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "weight",
+"label": "Kilo durumu biraz lehine.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokey tercihi atın lehine."
+},
+{
+"horse_no": 1,
+"horse_name": "KIVILCIM ATEŞİ",
+"horse_id": "0f277a660fa7",
+"jockey": "S.AKŞIN",
+"trainer": "B.ÖZGÜR",
+"weight_kg": 60.0,
+"last6": "075341",
+"hp": null,
+"draw": 5,
+"age": 4,
+"p_win": 0.1478,
+"p_top3": 0.4178,
+"rank": 2,
+"expected_pos": 4.61,
+"pos_dist": [
+0.148,
+0.141,
+0.129,
+0.118,
+0.109,
+0.096,
+0.081,
+0.066,
+0.05,
+0.036,
+0.017,
+0.007,
+0.001
+],
+"time_s": {
+"p10": 96.25,
+"p50": 98.81,
+"p90": 101.45
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son yarışlarında sık sık ön sıralarda bitirmiş.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde. Jokey istatistikleri rakiplerin gerisinde."
+},
+{
+"horse_no": 2,
+"horse_name": "BER KEMAL",
+"horse_id": "4a561a1d777f",
+"jockey": "K.YILMAZ",
+"trainer": "S.C.GÖZÜNGÜ",
+"weight_kg": 61.0,
+"last6": "744692",
+"hp": null,
+"draw": 1,
+"age": 5,
+"p_win": 0.1199,
+"p_top3": 0.3464,
+"rank": 3,
+"expected_pos": 5.17,
+"pos_dist": [
+0.121,
+0.113,
+0.113,
+0.114,
+0.106,
+0.101,
+0.092,
+0.082,
+0.066,
+0.046,
+0.031,
+0.013,
+0.003
+],
+"time_s": {
+"p10": 96.19,
+"p50": 98.54,
+"p90": 100.94
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumlu.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 12,
+"horse_name": "İLBERK HAN",
+"horse_id": "bbfd94aacaaa",
+"jockey": "B.M.MIRIK",
+"trainer": "S.YANIK",
+"weight_kg": 53.5,
+"last6": "493054",
+"hp": null,
+"draw": 6,
+"age": 5,
+"p_win": 0.1067,
+"p_top3": 0.3176,
+"rank": 4,
+"expected_pos": 5.49,
+"pos_dist": [
+0.106,
+0.107,
+0.105,
+0.104,
+0.106,
+0.095,
+0.093,
+0.085,
+0.076,
+0.058,
+0.04,
+0.02,
+0.005
+],
+"time_s": {
+"p10": 96.1,
+"p50": 98.49,
+"p90": 100.94
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde.",
+"impact": "+",
+"strength": 1
+}
+],
+"note": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde üstünde."
+},
+{
+"horse_no": 11,
+"horse_name": "BENDEME",
+"horse_id": "9a6a1e8f7835",
+"jockey": "A.İNCİ",
+"trainer": "Y.AKKILIÇ",
+"weight_kg": 54.5,
+"last6": "246555",
+"hp": null,
+"draw": 8,
+"age": 5,
+"p_win": 0.0903,
+"p_top3": 0.2772,
+"rank": 5,
+"expected_pos": 5.94,
+"pos_dist": [
+0.089,
+0.091,
+0.097,
+0.094,
+0.093,
+0.096,
+0.097,
+0.092,
+0.088,
+0.074,
+0.05,
+0.029,
+0.008
+],
+"time_s": {
+"p10": 96.13,
+"p50": 98.57,
+"p90": 101.07
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumlu.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde."
+},
+{
+"horse_no": 7,
+"horse_name": "SAKIZ ADASI",
+"horse_id": "d57763fc35c5",
+"jockey": "Y.GÖKÇE",
+"trainer": "İ.H.BAYDAN",
+"weight_kg": 56.5,
+"last6": "552204",
+"hp": null,
+"draw": 7,
+"age": 4,
+"p_win": 0.09,
+"p_top3": 0.2798,
+"rank": 6,
+"expected_pos": 5.92,
+"pos_dist": [
+0.091,
+0.093,
+0.096,
+0.095,
+0.095,
+0.097,
+0.094,
+0.089,
+0.087,
+0.074,
+0.051,
+0.028,
+0.009
+],
+"time_s": {
+"p10": 96.37,
+"p50": 99.18,
+"p90": 102.07
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin biraz üzerinde."
+},
+{
+"horse_no": 3,
+"horse_name": "BABY ARYA",
+"horse_id": "1320a019018a",
+"jockey": "G.GÖKÇE",
+"trainer": "S.GÖKÇE",
+"weight_kg": 61.0,
+"last6": "364104",
+"hp": null,
+"draw": 9,
+"age": 4,
+"p_win": 0.0899,
+"p_top3": 0.2715,
+"rank": 7,
+"expected_pos": 6.0,
+"pos_dist": [
+0.09,
+0.092,
+0.09,
+0.094,
+0.094,
+0.095,
+0.098,
+0.092,
+0.084,
+0.075,
+0.054,
+0.031,
+0.011
+],
+"time_s": {
+"p10": 96.47,
+"p50": 99.11,
+"p90": 101.83
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "jockey",
+"label": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek.",
+"impact": "+",
+"strength": 0
+}
+],
+"note": "Jokeyinin son bir yıldaki birincilik yüzdesi biraz yüksek."
+},
+{
+"horse_no": 4,
+"horse_name": "RÜZGARSU",
+"horse_id": "50ec29bcf311",
+"jockey": "Ö.F.ÖZEN",
+"trainer": "M.Y.YILDIRIM",
+"weight_kg": 61.0,
+"last6": "578621",
+"hp": null,
+"draw": 11,
+"age": 4,
+"p_win": 0.0539,
+"p_top3": 0.1701,
+"rank": 8,
+"expected_pos": 7.46,
+"pos_dist": [
+0.053,
+0.056,
+0.061,
+0.065,
+0.069,
+0.079,
+0.084,
+0.092,
+0.099,
+0.11,
+0.108,
+0.086,
+0.038
+],
+"time_s": {
+"p10": 96.69,
+"p50": 99.42,
+"p90": 102.23
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Taşıdığı kilo rakiplerine göre biraz dezavantajlı."
+},
+{
+"horse_no": 13,
+"horse_name": "AĞAM URFALI",
+"horse_id": "cc9408a2f6c2",
+"jockey": "İ.S.SÖĞÜT",
+"trainer": "İ.H.BAYDAN",
+"weight_kg": 52.0,
+"last6": "003042",
+"hp": null,
+"draw": 4,
+"age": 5,
+"p_win": 0.0462,
+"p_top3": 0.1513,
+"rank": 9,
+"expected_pos": 7.85,
+"pos_dist": [
+0.046,
+0.051,
+0.055,
+0.059,
+0.065,
+0.067,
+0.077,
+0.089,
+0.1,
+0.113,
+0.117,
+0.107,
+0.056
+],
+"time_s": {
+"p10": 95.67,
+"p50": 99.25,
+"p90": 102.97
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde.",
+"impact": "+",
+"strength": 1
+},
+{
+"key": "weight",
+"label": "Taşıdığı kilo rakiplerine göre avantajlı.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "jockey_horse",
+"label": "Jokey–at ikilisinin ortak geçmişi olumlu.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu biraz olumsuz.",
+"impact": "-",
+"strength": 0
+},
+{
+"key": "jockey",
+"label": "Jokey istatistikleri rakiplerin gerisinde.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin belirgin şekilde üzerinde. Zemin ve mesafe uyumu biraz olumsuz."
+},
+{
+"horse_no": 5,
+"horse_name": "KILIÇ OSMAN",
+"horse_id": "1c80fcbfa275",
+"jockey": "M.TURAN",
+"trainer": "O.TAŞDEMİR",
+"weight_kg": 61.5,
+"last6": "077009",
+"hp": null,
+"draw": 12,
+"age": 7,
+"p_win": 0.0341,
+"p_top3": 0.1119,
+"rank": 10,
+"expected_pos": 8.71,
+"pos_dist": [
+0.034,
+0.038,
+0.039,
+0.045,
+0.047,
+0.055,
+0.064,
+0.077,
+0.092,
+0.114,
+0.139,
+0.155,
+0.102
+],
+"time_s": {
+"p10": 97.95,
+"p50": 103.18,
+"p90": 108.68
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "surface_distance",
+"label": "Zemin ve mesafe uyumu belirgin şekilde olumsuz.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+},
+{
+"horse_no": 9,
+"horse_name": "KAZANCI",
+"horse_id": "f8dfe6034151",
+"jockey": "H.ŞİMŞEK",
+"trainer": "O.TAŞDEMİR",
+"weight_kg": 58.0,
+"last6": "749834",
+"hp": null,
+"draw": 2,
+"age": 8,
+"p_win": 0.0329,
+"p_top3": 0.106,
+"rank": 11,
+"expected_pos": 8.82,
+"pos_dist": [
+0.034,
+0.034,
+0.039,
+0.043,
+0.049,
+0.054,
+0.061,
+0.073,
+0.091,
+0.11,
+0.142,
+0.161,
+0.112
+],
+"time_s": {
+"p10": 96.78,
+"p50": 99.21,
+"p90": 101.69
+},
+"scratched": false,
+"low_data": false,
+"factors": [],
+"note": ""
+},
+{
+"horse_no": 10,
+"horse_name": "ŞİFNE EFESİ",
+"horse_id": "62623bdd81fb",
+"jockey": "A.M.ALTIN",
+"trainer": "F.ŞEN",
+"weight_kg": 56.5,
+"last6": "800009",
+"hp": null,
+"draw": 3,
+"age": 10,
+"p_win": 0.0258,
+"p_top3": 0.0852,
+"rank": 12,
+"expected_pos": 9.43,
+"pos_dist": [
+0.025,
+0.029,
+0.03,
+0.033,
+0.04,
+0.043,
+0.052,
+0.065,
+0.075,
+0.1,
+0.141,
+0.197,
+0.168
+],
+"time_s": {
+"p10": 96.81,
+"p50": 100.56,
+"p90": 104.46
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "surface_distance",
+"label": "Bu zemin ve mesafede daha önce iyi dereceler yapmış.",
+"impact": "+",
+"strength": 0
+},
+{
+"key": "speed_figs",
+"label": "Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+},
+{
+"key": "recent_form",
+"label": "Son koşulardaki bitiriş sıraları biraz zayıf.",
+"impact": "-",
+"strength": 0
+}
+],
+"note": "Bu zemin ve mesafede daha önce iyi dereceler yapmış. Geçmiş derecelerinden hesaplanan hız puanı alanın belirgin şekilde altında."
+},
+{
+"horse_no": 6,
+"horse_name": "HUMAY KIZIM",
+"horse_id": "589a1d6c3f02",
+"jockey": "B.ÇETİN",
+"trainer": "S.YUDUM",
+"weight_kg": 57.0,
+"last6": "050800",
+"hp": null,
+"draw": 10,
+"age": 6,
+"p_win": 0.0119,
+"p_top3": 0.0406,
+"rank": 13,
+"expected_pos": 11.07,
+"pos_dist": [
+0.012,
+0.014,
+0.015,
+0.017,
+0.018,
+0.023,
+0.027,
+0.034,
+0.043,
+0.06,
+0.093,
+0.159,
+0.486
+],
+"time_s": {
+"p10": 99.01,
+"p50": 105.55,
+"p90": 112.52
+},
+"scratched": false,
+"low_data": false,
+"factors": [
+{
+"key": "speed_figs",
+"label": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde.",
+"impact": "-",
+"strength": 2
+},
+{
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
+"impact": "-",
+"strength": 1
+}
+],
+"note": "Son yarışlardaki hız puanları rakiplerinin çok belirgin şekilde gerisinde."
+}
+],
+"summary": "Modelde ilk sırada 8 numaralı CABİRE SULTAN var (birincilik olasılığı %15). Açık koşu: model belirgin bir at görmüyor, sonuç çok değişken olabilir. Model birincinin derecesini 1.34.16 – 1.38.60 aralığında bekliyor.",
+"published_at": "2026-12-19T08:31:34+03:00",
+"revisions": [],
+"initial_p": {
+"8": 0.1505,
+"1": 0.1478,
+"2": 0.1199,
+"12": 0.1067,
+"11": 0.0903,
+"7": 0.09,
+"3": 0.0899,
+"4": 0.0539,
+"13": 0.0462,
+"5": 0.0341,
+"9": 0.0329,
+"10": 0.0258,
+"6": 0.0119
+}
+}
+]
+}
