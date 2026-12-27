@@ -1,74 +1,74 @@
 {
  "summary": {
-  "updated_at": "2026-12-26T09:24:38+03:00",
+  "updated_at": "2026-12-27T03:31:42+03:00",
   "scopes": {
    "domestic": {
     "all_time": {
-     "races": 318,
-     "top1_hit": 0.2296,
-     "top3_hit": 0.5723,
-     "time_in_range": 0.6572,
-     "log_loss": 2.0254,
+     "races": 336,
+     "top1_hit": 0.2351,
+     "top3_hit": 0.5833,
+     "time_in_range": 0.6756,
+     "log_loss": 2.0036,
      "netlesen": {
-      "races": 129,
-      "top1_hit": 0.3256
+      "races": 139,
+      "top1_hit": 0.3453
      }
     },
     "last_30d": {
-     "races": 318,
-     "top1_hit": 0.2296,
-     "top3_hit": 0.5723,
-     "time_in_range": 0.6572,
-     "log_loss": 2.0254,
+     "races": 336,
+     "top1_hit": 0.2351,
+     "top3_hit": 0.5833,
+     "time_in_range": 0.6756,
+     "log_loss": 2.0036,
      "netlesen": {
-      "races": 129,
-      "top1_hit": 0.3256
+      "races": 139,
+      "top1_hit": 0.3453
      }
     },
     "last_90d": {
-     "races": 318,
-     "top1_hit": 0.2296,
-     "top3_hit": 0.5723,
-     "time_in_range": 0.6572,
-     "log_loss": 2.0254,
+     "races": 336,
+     "top1_hit": 0.2351,
+     "top3_hit": 0.5833,
+     "time_in_range": 0.6756,
+     "log_loss": 2.0036,
      "netlesen": {
-      "races": 129,
-      "top1_hit": 0.3256
+      "races": 139,
+      "top1_hit": 0.3453
      }
     }
    },
    "foreign": {
     "all_time": {
-     "races": 672,
-     "top1_hit": 0.2827,
-     "top3_hit": 0.6071,
+     "races": 740,
+     "top1_hit": 0.2824,
+     "top3_hit": 0.6149,
      "time_in_range": null,
-     "log_loss": 1.9414,
+     "log_loss": 1.9369,
      "netlesen": {
-      "races": 146,
-      "top1_hit": 0.3699
+      "races": 165,
+      "top1_hit": 0.3697
      }
     },
     "last_30d": {
-     "races": 672,
-     "top1_hit": 0.2827,
-     "top3_hit": 0.6071,
+     "races": 740,
+     "top1_hit": 0.2824,
+     "top3_hit": 0.6149,
      "time_in_range": null,
-     "log_loss": 1.9414,
+     "log_loss": 1.9369,
      "netlesen": {
-      "races": 146,
-      "top1_hit": 0.3699
+      "races": 165,
+      "top1_hit": 0.3697
      }
     },
     "last_90d": {
-     "races": 672,
-     "top1_hit": 0.2827,
-     "top3_hit": 0.6071,
+     "races": 740,
+     "top1_hit": 0.2824,
+     "top3_hit": 0.6149,
      "time_in_range": null,
-     "log_loss": 1.9414,
+     "log_loss": 1.9369,
      "netlesen": {
-      "races": 146,
-      "top1_hit": 0.3699
+      "races": 165,
+      "top1_hit": 0.3697
      }
     }
    }
@@ -77,8 +77,8 @@
   "note": "Yalnızca yayın tarihinden itibaren canlı yayınlanan tahminler. Geçmiş veri testi (backtest) dahil değildir."
  },
  "market": {
-  "races_with_market": 987,
-  "market_fav_top1": 0.3131,
-  "model_top1_same_races": 0.2655
+  "races_with_market": 1073,
+  "market_fav_top1": 0.315,
+  "model_top1_same_races": 0.2675
  }
 }
