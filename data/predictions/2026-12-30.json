@@ -1,6 +1,6 @@
 {
 "date": "2026-12-30",
-"updated_at": "2026-12-30T12:31:34+03:00",
+"updated_at": "2026-12-30T16:00:06+03:00",
 "races": [
 {
 "race_id": "2026-12-30_ISTANBUL_1",
@@ -12083,7 +12083,7 @@
 "conditions": "Şartlı/Erkek, 2 Yaşlı İngilizler, kg",
 "distance_m": 1400,
 "surface": "Sentetik",
-"field_size": 8,
+"field_size": 7,
 "model": {
 "variant": "A",
 "version": "2026.12.28-f1"
@@ -12104,19 +12104,18 @@
 "hp": 0,
 "draw": 5,
 "age": 2,
-"p_win": 0.228,
-"p_top3": 0.6006,
+"p_win": 0.2653,
+"p_top3": 0.6794,
 "rank": 1,
-"expected_pos": 3.25,
+"expected_pos": 2.85,
 "pos_dist": [
-0.229,
-0.199,
-0.173,
-0.139,
-0.108,
-0.082,
-0.05,
-0.02
+0.268,
+0.227,
+0.185,
+0.138,
+0.101,
+0.06,
+0.022
 ],
 "time_s": null,
 "scratched": false,
@@ -12144,48 +12143,41 @@
 "note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
 },
 {
-"horse_no": 7,
-"horse_name": "KIMAWAY (FR)",
-"horse_id": "13c445ef8d48",
-"jockey": "T.BACHELOT",
-"trainer": "S.WATTEL",
+"horse_no": 3,
+"horse_name": "MAVRYX (IRE)",
+"horse_id": "d7136a98fcc0",
+"jockey": "A.CRASTUS",
+"trainer": "A.WATTEL",
 "weight_kg": 58.0,
 "last6": null,
-"hp": null,
-"draw": 8,
+"hp": 0,
+"draw": 4,
 "age": 2,
-"p_win": 0.1507,
-"p_top3": 0.4469,
+"p_win": 0.1515,
+"p_top3": 0.4615,
 "rank": 2,
-"expected_pos": 4.01,
+"expected_pos": 3.77,
 "pos_dist": [
-0.151,
 0.149,
-0.147,
-0.142,
-0.135,
-0.119,
-0.098,
-0.059
+0.156,
+0.156,
+0.164,
+0.153,
+0.133,
+0.088
 ],
 "time_s": null,
 "scratched": false,
 "low_data": true,
 "factors": [
 {
-"key": "jockey",
-"label": "Jokey tercihi atın lehine.",
+"key": "rating",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
 "impact": "+",
 "strength": 1
-},
-{
-"key": "rating",
-"label": "Handikap puanı ve son puanları alanın biraz altında.",
-"impact": "-",
-"strength": 0
 }
 ],
-"note": "Jokey tercihi atın lehine. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
 },
 {
 "horse_no": 6,
@@ -12198,19 +12190,18 @@
 "hp": 0,
 "draw": 6,
 "age": 2,
-"p_win": 0.1315,
-"p_top3": 0.4042,
+"p_win": 0.1513,
+"p_top3": 0.4618,
 "rank": 3,
-"expected_pos": 4.26,
+"expected_pos": 3.77,
 "pos_dist": [
-0.131,
-0.134,
-0.139,
-0.136,
-0.134,
-0.133,
-0.117,
-0.077
+0.153,
+0.152,
+0.157,
+0.159,
+0.155,
+0.14,
+0.084
 ],
 "time_s": null,
 "scratched": false,
@@ -12232,44 +12223,6 @@
 "note": "Resmî puanları rakiplerinden belirgin şekilde iyi. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
 },
 {
-"horse_no": 3,
-"horse_name": "MAVRYX (IRE)",
-"horse_id": "d7136a98fcc0",
-"jockey": "A.CRASTUS",
-"trainer": "A.WATTEL",
-"weight_kg": 58.0,
-"last6": null,
-"hp": 0,
-"draw": 4,
-"age": 2,
-"p_win": 0.1255,
-"p_top3": 0.3858,
-"rank": 4,
-"expected_pos": 4.35,
-"pos_dist": [
-0.127,
-0.131,
-0.128,
-0.136,
-0.136,
-0.133,
-0.122,
-0.087
-],
-"time_s": null,
-"scratched": false,
-"low_data": true,
-"factors": [
-{
-"key": "rating",
-"label": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde.",
-"impact": "+",
-"strength": 1
-}
-],
-"note": "Handikap puanı ve son puanları alanın belirgin şekilde üzerinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
-},
-{
 "horse_no": 1,
 "horse_name": "NO MERCY (FR)",
 "horse_id": "0dfca0967ada",
@@ -12280,19 +12233,18 @@
 "hp": null,
 "draw": 7,
 "age": 2,
-"p_win": 0.1124,
-"p_top3": 0.346,
-"rank": 5,
-"expected_pos": 4.6,
+"p_win": 0.1442,
+"p_top3": 0.4433,
+"rank": 4,
+"expected_pos": 3.84,
 "pos_dist": [
-0.11,
-0.116,
-0.12,
-0.128,
-0.137,
-0.137,
-0.14,
-0.112
+0.146,
+0.148,
+0.149,
+0.161,
+0.154,
+0.149,
+0.092
 ],
 "time_s": null,
 "scratched": false,
@@ -12330,24 +12282,29 @@
 "hp": null,
 "draw": 2,
 "age": 2,
-"p_win": 0.1087,
-"p_top3": 0.3446,
-"rank": 6,
-"expected_pos": 4.62,
+"p_win": 0.1262,
+"p_top3": 0.4093,
+"rank": 5,
+"expected_pos": 4.04,
 "pos_dist": [
-0.106,
-0.117,
-0.121,
-0.125,
-0.137,
-0.135,
-0.143,
-0.115
+0.123,
+0.14,
+0.146,
+0.154,
+0.158,
+0.156,
+0.122
 ],
 "time_s": null,
 "scratched": false,
 "low_data": true,
 "factors": [
+{
+"key": "pedigree",
+"label": "Babasının yavruları bu zeminde başarılı.",
+"impact": "+",
+"strength": 0
+},
 {
 "key": "trainer",
 "label": "Antrenör istatistikleri rakiplerin gerisinde.",
@@ -12361,7 +12318,7 @@
 "strength": 0
 }
 ],
-"note": "Antrenör istatistikleri rakiplerin gerisinde. Az geçmişi olduğu için bu atın değerleri belirsiz."
+"note": "Babasının yavruları bu zeminde başarılı. Az geçmişi olduğu için bu atın değerleri belirsiz."
 },
 {
 "horse_no": 2,
@@ -12374,19 +12331,18 @@
 "hp": null,
 "draw": 1,
 "age": 2,
-"p_win": 0.0907,
-"p_top3": 0.2945,
-"rank": 7,
-"expected_pos": 4.96,
+"p_win": 0.1036,
+"p_top3": 0.3427,
+"rank": 6,
+"expected_pos": 4.41,
 "pos_dist": [
-0.09,
-0.096,
-0.108,
-0.118,
-0.122,
-0.145,
-0.161,
-0.16
+0.103,
+0.112,
+0.128,
+0.132,
+0.159,
+0.19,
+0.177
 ],
 "time_s": null,
 "scratched": false,
@@ -12424,19 +12380,18 @@
 "hp": null,
 "draw": 3,
 "age": 2,
-"p_win": 0.0524,
-"p_top3": 0.1775,
-"rank": 8,
-"expected_pos": 5.96,
+"p_win": 0.0578,
+"p_top3": 0.2021,
+"rank": 7,
+"expected_pos": 5.33,
 "pos_dist": [
-0.055,
-0.058,
-0.065,
-0.077,
-0.093,
-0.115,
-0.168,
-0.37
+0.057,
+0.066,
+0.079,
+0.092,
+0.119,
+0.172,
+0.415
 ],
 "time_s": null,
 "scratched": false,
@@ -12450,17 +12405,23 @@
 },
 {
 "key": "rating",
-"label": "Handikap puanı ve son puanları alanın biraz altında.",
+"label": "Handikap puanı ve son puanları alanın belirgin şekilde altında.",
 "impact": "-",
-"strength": 0
+"strength": 1
 }
 ],
 "note": "Jokey istatistikleri rakiplerin gerisinde. Yeterli yarış geçmişi yok; değerlendirme temkinli yapılmalı."
+},
+{
+"horse_no": 7,
+"horse_name": "KIMAWAY (FR)",
+"horse_id": "13c445ef8d48",
+"jockey": "T.BACHELOT",
+"scratched": true
 }
 ],
-"summary": "Model 4 numaralı VERTIGO (FR) atını öne çıkarıyor (birincilik olasılığı %23). Alanda az koşmuş atlar var; değerler daha belirsiz.",
+"summary": "Model 4 numaralı VERTIGO (FR) atını öne çıkarıyor (birincilik olasılığı %27). Alanda az koşmuş atlar var; değerler daha belirsiz.",
 "published_at": "2026-12-30T08:31:43+03:00",
-"revisions": [],
 "initial_p": {
 "4": 0.228,
 "7": 0.1507,
@@ -12470,7 +12431,13 @@
 "8": 0.1087,
 "2": 0.0907,
 "5": 0.0524
+},
+"revisions": [
+{
+"at": "2026-12-30T16:00:06+03:00",
+"note": "7 numara koşmaz; olasılıklar yeniden hesaplandı"
 }
+]
 },
 {
 "race_id": "2026-12-30_DEAUVILLEFRANSA_4",
